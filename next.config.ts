@@ -60,24 +60,32 @@ const nextConfig: NextConfig = {
         destination: '/features/quick-note',
         permanent: true,
       },
+      // Social bio links (/ig /tt /yt /fb /th) land on the homepage since
+      // 2026-11-28; lib/attribution.ts carries their UTMs on to the app.
+      // /sub /x /li still go straight to the demo.
       {
         source: '/ig',
-        destination: 'https://app.getshorthandapp.com?demo=true&utm_source=instagram&utm_medium=organic_social&utm_campaign=guided_demo',
+        destination: '/?utm_source=instagram&utm_medium=organic_social&utm_campaign=bio_link',
         permanent: false,
       },
       {
         source: '/tt',
-        destination: 'https://app.getshorthandapp.com?demo=true&utm_source=tiktok&utm_medium=organic_social&utm_campaign=guided_demo',
+        destination: '/?utm_source=tiktok&utm_medium=organic_social&utm_campaign=bio_link',
         permanent: false,
       },
       {
         source: '/yt',
-        destination: 'https://app.getshorthandapp.com?demo=true&utm_source=youtube&utm_medium=organic_social&utm_campaign=guided_demo',
+        destination: '/?utm_source=youtube&utm_medium=organic_social&utm_campaign=bio_link',
         permanent: false,
       },
       {
         source: '/fb',
-        destination: 'https://app.getshorthandapp.com?demo=true&utm_source=facebook&utm_medium=organic_social&utm_campaign=guided_demo',
+        destination: '/?utm_source=facebook&utm_medium=organic_social&utm_campaign=bio_link',
+        permanent: false,
+      },
+      {
+        source: '/th',
+        destination: '/?utm_source=threads&utm_medium=organic_social&utm_campaign=bio_link',
         permanent: false,
       },
       {

@@ -16,6 +16,8 @@ Three app entry links, each opening a different first screen:
 
 The demo is free play with seeded data (the guided tour was removed in 2026-10).
 
+Social bio links `/ig /tt /yt /fb /th` land on the homepage with `utm_campaign=bio_link` (since 2026-11-28, PR #204); app links carry the tab's first UTM set on to the app. `/sub /x /li` still go straight to the demo.
+
 Full list of which page uses which link, and why: docs/funnel-decisions.md.
 
 ## Plans (what the site may say)

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
+import AppLink from '../../components/AppLink';
 import AnimatedLogo from '../../components/AnimatedLogo';
 import Footer from '../../components/Footer';
 
@@ -60,7 +61,7 @@ export default function AboutPage() {
             <Link href="/#features" className="nav-link">Features</Link>
             <Link href="/blog" className="nav-link">Blog</Link>
           </div>
-          <Link href="https://app.getshorthandapp.com?demo=true" className="btn-primary">Get ShortHand</Link>
+          <AppLink href="https://app.getshorthandapp.com?demo=true" className="btn-primary">Get ShortHand</AppLink>
         </div>
       </nav>
 
@@ -139,7 +140,7 @@ export default function AboutPage() {
           </p>
 
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
-            <a href="https://app.getshorthandapp.com?demo=true" className="btn-primary">Try ShortHand Free →</a>
+            <AppLink href="https://app.getshorthandapp.com?demo=true" className="btn-primary">Try ShortHand Free →</AppLink>
             <Link href="/blog" style={{
               display: 'inline-flex',
               alignItems: 'center',

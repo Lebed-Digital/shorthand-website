@@ -11,7 +11,8 @@ import {
   type GeneratorAction,
 } from '../../lib/gtag';
 import { captureEvent } from '../../lib/posthog-events';
-import { withAttribution } from '../../lib/attribution';
+import { attributedHref, opensElsewhere } from '../../lib/attribution';
+import { useAttributedHref } from '../../lib/useAttributedHref';
 import OptionalEmailCapture from '../../components/OptionalEmailCapture';
 
 const SECTIONS = [
@@ -194,7 +195,10 @@ export default function FreeToolClient() {
   );
 }
 
+const SIGNUP_URL = 'https://app.getshorthandapp.com/?signup=1';
+
 function FreeToolInner() {
+  const signupHref = useAttributedHref(SIGNUP_URL);
   const [name, setName] = useState('');
   const [selected, setSelected] = useState<Set<string>>(new Set());
   const [extra, setExtra] = useState('');
@@ -462,11 +466,15 @@ function FreeToolInner() {
                 ShortHand lets you log quick notes on students throughout the year, then turn those notes into polished reports in one tap. No more starting from scratch each term.
               </p>
               <Link
-                href="https://app.getshorthandapp.com/?signup=1"
+                href={signupHref}
                 style={{ display: 'inline-block', background: 'var(--teal)', color: '#fff', fontWeight: 700, fontSize: 13, padding: '10px 20px', borderRadius: 10, textDecoration: 'none', boxShadow: '0 4px 14px rgba(15,118,110,0.25)' }}
                 onClick={(e) => {
+                  const destination = attributedHref(SIGNUP_URL);
+                  if (opensElsewhere(e)) {
+                    fireCtaClick({ cta_source: 'free_tool', cta_destination: 'app', link_url: destination });
+                    return;
+                  }
                   e.preventDefault();
-                  const destination = withAttribution('https://app.getshorthandapp.com/?signup=1', window.location.pathname, window.location.search);
                   fireCtaClick({ cta_source: 'free_tool', cta_destination: 'app', link_url: destination, event_callback: () => { window.location.href = destination; } });
                   setTimeout(() => { window.location.href = destination; }, 300);
                 }}

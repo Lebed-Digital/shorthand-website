@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import AppLink from '../../components/AppLink';
 import AnimatedLogo from '../../components/AnimatedLogo';
 import { getAllPosts } from '../../lib/posts';
 import BlogSearch from './BlogSearch';
@@ -37,7 +38,7 @@ export default function BlogIndex() {
             <Link href="/#features" className="nav-link">Features</Link>
             <Link href="/blog" className="nav-link">Blog</Link>
           </div>
-          <Link href="https://app.getshorthandapp.com?demo=true" className="btn-primary">Get ShortHand</Link>
+          <AppLink href="https://app.getshorthandapp.com?demo=true" className="btn-primary">Get ShortHand</AppLink>
         </div>
       </nav>
 
