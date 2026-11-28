@@ -13,8 +13,6 @@ import {
 import { captureEvent } from '../../lib/posthog-events';
 import { attributedHref, opensElsewhere } from '../../lib/attribution';
 import { useAttributedHref } from '../../lib/useAttributedHref';
-
-const SIGNUP_URL = 'https://app.getshorthandapp.com/?signup=1';
 import OptionalEmailCapture from '../../components/OptionalEmailCapture';
 
 const SECTIONS = [
@@ -196,6 +194,8 @@ export default function FreeToolClient() {
     </div>
   );
 }
+
+const SIGNUP_URL = 'https://app.getshorthandapp.com/?signup=1';
 
 function FreeToolInner() {
   const signupHref = useAttributedHref(SIGNUP_URL);

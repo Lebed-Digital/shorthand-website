@@ -1,0 +1,4287 @@
+{
+  "date": "2026-09-14",
+  "method": "Markdown links exclude images; depth is character position in markdown body, not rendered scroll depth. Injected offers are verified separately.",
+  "posts": [
+    {
+      "slug": "5-apps-that-save-me-time",
+      "title": "5 Apps That Actually Save Me Time (From a 3rd Grade Teacher's Desk)",
+      "relatedPosts": [
+        "best-classdojo-alternatives-2026",
+        "best-behavior-tracking-apps-for-teachers-2026",
+        "classdojo-vs-seesaw-2026"
+      ],
+      "links": [
+        {
+          "text": "Try it here",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 71,
+          "depth": 68
+        },
+        {
+          "text": "best behavior tracking apps for teachers in 2026",
+          "href": "/blog/best-behavior-tracking-apps-for-teachers-2026",
+          "line": 95,
+          "depth": 85
+        },
+        {
+          "text": "The Teacher's Survival Guide to Workload and Burnout",
+          "href": "/blog/teacher-workload-survival-guide",
+          "line": 110,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "5-student-behavior-patterns-teachers-should-never-ignore",
+      "title": "5 Student Behavior Patterns Teachers Should Never Ignore",
+      "relatedPosts": [
+        "teacher-behavior-documentation-guide",
+        "teacher-documentation-log-template",
+        "how-to-write-a-student-behavior-report"
+      ],
+      "links": [
+        {
+          "text": "how to track student behavior data",
+          "href": "/blog/how-to-track-student-behavior-data",
+          "line": 135,
+          "depth": 76
+        },
+        {
+          "text": "how to track student behavior in the classroom",
+          "href": "/blog/how-to-track-student-behavior-in-the-classroom",
+          "line": 135,
+          "depth": 77
+        },
+        {
+          "text": "how to document student behavior during the first 30 days",
+          "href": "/blog/how-to-document-student-behavior-first-30-days",
+          "line": 147,
+          "depth": 89
+        },
+        {
+          "text": "how to document Tier 2 interventions for MTSS",
+          "href": "/blog/how-to-document-tier-2-interventions-for-mtss",
+          "line": 147,
+          "depth": 91
+        },
+        {
+          "text": "ShortHand",
+          "href": "https://getshorthandapp.com",
+          "line": 149,
+          "depth": 93
+        },
+        {
+          "text": "The Teacher's Complete Guide to Documenting Student Behavior",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 155,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "7-reasons-classdojo-alternatives",
+      "title": "7 Reasons You're Googling \"ClassDojo Alternatives\" (From a 3rd Grade Teacher)",
+      "relatedPosts": [
+        "best-classdojo-alternatives-2026",
+        "best-behavior-tracking-apps-for-teachers-2026",
+        "classdojo-vs-seesaw-2026"
+      ],
+      "links": [
+        {
+          "text": "ClassDojo alternative built for older students",
+          "href": "/classdojo-alternative",
+          "line": 26,
+          "depth": 17
+        },
+        {
+          "text": "try it here",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 90,
+          "depth": 89
+        },
+        {
+          "text": "best ClassDojo alternatives",
+          "href": "/blog/best-classdojo-alternatives-2026",
+          "line": 90,
+          "depth": 91
+        },
+        {
+          "text": "ShortHand vs ClassDojo: An Honest Comparison",
+          "href": "/blog/classdojo-alternative",
+          "line": 99,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "behavior-intervention-plan-for-off-task-behavior",
+      "title": "Surviving a Behavior Intervention Plan for Off-Task Behavior",
+      "relatedPosts": [
+        "iep-meeting-notes-template",
+        "iep-meeting-checklist-for-teachers",
+        "how-to-document-student-behavior-for-iep"
+      ],
+      "links": [
+        {
+          "text": "this guide on MTSS documentation",
+          "href": "/blog/how-to-document-tier-2-interventions-for-mtss",
+          "line": 63,
+          "depth": 73
+        },
+        {
+          "text": "Try it free at getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 75,
+          "depth": 91
+        },
+        {
+          "text": "Behavior Intervention Plan Template",
+          "href": "/blog/behavior-intervention-plan-template",
+          "line": 80,
+          "depth": 93
+        },
+        {
+          "text": "Behavior Intervention Plan vs. IEP: What's the Difference",
+          "href": "/blog/behavior-intervention-plan-vs-iep",
+          "line": 81,
+          "depth": 94
+        },
+        {
+          "text": "Classroom Management for Disruptive Students",
+          "href": "/blog/classroom-management-for-disruptive-students",
+          "line": 82,
+          "depth": 95
+        },
+        {
+          "text": "How to Document Student Behavior as a Teacher",
+          "href": "/blog/how-to-document-student-behavior-as-a-teacher",
+          "line": 83,
+          "depth": 97
+        },
+        {
+          "text": "The Teacher's Complete Guide to Documenting Student Behavior",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 86,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "behavior-intervention-plan-template",
+      "title": "The Behavior Intervention Plan Template That Actually Works",
+      "relatedPosts": [
+        "iep-meeting-notes-template",
+        "iep-meeting-checklist-for-teachers",
+        "how-to-document-student-behavior-for-iep"
+      ],
+      "links": [
+        {
+          "text": "how to document Tier 2 interventions for MTSS",
+          "href": "/blog/how-to-document-tier-2-interventions-for-mtss",
+          "line": 59,
+          "depth": 63
+        },
+        {
+          "text": "Try it free at getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 83,
+          "depth": 92
+        },
+        {
+          "text": "Behavior Intervention Plan for Off-Task Behavior",
+          "href": "/blog/behavior-intervention-plan-for-off-task-behavior",
+          "line": 88,
+          "depth": 94
+        },
+        {
+          "text": "Behavior Intervention Plan vs. IEP: What's the Difference",
+          "href": "/blog/behavior-intervention-plan-vs-iep",
+          "line": 89,
+          "depth": 95
+        },
+        {
+          "text": "IEP Behavior Documentation Checklist for Teachers",
+          "href": "/blog/iep-behavior-documentation-checklist",
+          "line": 90,
+          "depth": 96
+        },
+        {
+          "text": "Teacher Documentation Log Template",
+          "href": "/blog/teacher-documentation-log-template",
+          "line": 91,
+          "depth": 98
+        },
+        {
+          "text": "The Teacher's Complete Guide to Documenting Student Behavior",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 94,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "behavior-intervention-plan-vs-iep",
+      "title": "Decoding the Alphabet Soup: Behavior Intervention Plan vs. IEP",
+      "relatedPosts": [
+        "iep-meeting-notes-template",
+        "iep-meeting-checklist-for-teachers",
+        "how-to-document-student-behavior-for-iep"
+      ],
+      "links": [
+        {
+          "text": "IEP meeting notes template",
+          "href": "/blog/iep-meeting-notes-template",
+          "line": 65,
+          "depth": 78
+        },
+        {
+          "text": "Try it free at getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 71,
+          "depth": 91
+        },
+        {
+          "text": "Behavior Intervention Plan Template",
+          "href": "/blog/behavior-intervention-plan-template",
+          "line": 76,
+          "depth": 93
+        },
+        {
+          "text": "Behavior Intervention Plan for Off-Task Behavior",
+          "href": "/blog/behavior-intervention-plan-for-off-task-behavior",
+          "line": 77,
+          "depth": 94
+        },
+        {
+          "text": "IEP Behavior Documentation Checklist for Teachers",
+          "href": "/blog/iep-behavior-documentation-checklist",
+          "line": 78,
+          "depth": 96
+        },
+        {
+          "text": "IEP Meeting Checklist for Teachers",
+          "href": "/blog/iep-meeting-checklist-for-teachers",
+          "line": 79,
+          "depth": 97
+        },
+        {
+          "text": "The Teacher's Complete Guide to Documenting Student Behavior",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 82,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "best-apps-for-teacher-parent-communication-2026",
+      "title": "8 Best Parent-Teacher Communication Apps in 2026: A Teacher's Honest Comparison",
+      "relatedPosts": [
+        "best-classdojo-alternatives-2026",
+        "best-behavior-tracking-apps-for-teachers-2026",
+        "classdojo-vs-seesaw-2026"
+      ],
+      "links": [
+        {
+          "text": "Try ShortHand free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 189,
+          "depth": 87
+        },
+        {
+          "text": "ShortHand",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 203,
+          "depth": 94
+        },
+        {
+          "text": "free parent communication log",
+          "href": "/blog/free-parent-communication-log-for-teachers",
+          "line": 203,
+          "depth": 94
+        },
+        {
+          "text": "how to document parent contact as a teacher",
+          "href": "/blog/how-to-document-parent-contact-as-a-teacher",
+          "line": 207,
+          "depth": 97
+        },
+        {
+          "text": "best parent communication apps for documentation",
+          "href": "/blog/best-parent-communication-apps-for-documentation-2026",
+          "line": 207,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "best-behavior-management-apps-for-teachers-2026",
+      "title": "Best Behavior Management Apps for Teachers in 2026",
+      "relatedPosts": [
+        "best-classdojo-alternatives-2026",
+        "best-behavior-tracking-apps-for-teachers-2026",
+        "classdojo-vs-seesaw-2026"
+      ],
+      "links": [
+        {
+          "text": "free parent communication log",
+          "href": "/blog/free-parent-communication-log-for-teachers",
+          "line": 92,
+          "depth": 65
+        },
+        {
+          "text": "ShortHand",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 128,
+          "depth": 94
+        },
+        {
+          "text": "best behavior tracking apps for teachers in 2026",
+          "href": "/blog/best-behavior-tracking-apps-for-teachers-2026",
+          "line": 132,
+          "depth": 97
+        },
+        {
+          "text": "ShortHand vs ClassDojo: An Honest Comparison",
+          "href": "/blog/classdojo-alternative",
+          "line": 135,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "best-behavior-tracking-apps-for-teachers-2026",
+      "title": "Best Behavior Tracking Apps for Teachers in 2026 (5 Compared, Ranked)",
+      "relatedPosts": [
+        "how-to-track-student-behavior-in-the-classroom",
+        "student-behavior-log-for-teachers",
+        "how-to-document-student-behavior-as-a-teacher"
+      ],
+      "links": [
+        {
+          "text": "special education behavior tracking software",
+          "href": "/blog/special-education-behavior-tracking-software",
+          "line": 30,
+          "depth": 7
+        },
+        {
+          "text": "printable parent communication log",
+          "href": "/tools/parent-communication-log",
+          "line": 40,
+          "depth": 19
+        },
+        {
+          "text": "teacher documentation log template",
+          "href": "/blog/teacher-documentation-log-template",
+          "line": 66,
+          "depth": 43
+        },
+        {
+          "text": "Student Observation Apps: What Actually Works",
+          "href": "/blog/best-student-observation-apps-for-teachers",
+          "line": 147,
+          "depth": 93
+        },
+        {
+          "text": "ShortHand",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 149,
+          "depth": 95
+        },
+        {
+          "text": "Digital Tools for Recording Student Incidents and Progress",
+          "href": "/blog/digital-tools-for-recording-student-incidents",
+          "line": 155,
+          "depth": 98
+        },
+        {
+          "text": "ShortHand vs ClassDojo: An Honest Comparison",
+          "href": "/blog/classdojo-alternative",
+          "line": 158,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "best-classdojo-alternatives-2026",
+      "title": "I Tested the Most Popular ClassDojo Alternatives. Here's What I Found.",
+      "relatedPosts": [
+        "classdojo-vs-seesaw-2026",
+        "why-teachers-are-switching-from-classdojo-to-shorthand",
+        "7-reasons-classdojo-alternatives"
+      ],
+      "links": [
+        {
+          "text": "teacher documentation log template",
+          "href": "/blog/teacher-documentation-log-template",
+          "line": 37,
+          "depth": 9
+        },
+        {
+          "text": "Try ShortHand free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 61,
+          "depth": 25
+        },
+        {
+          "text": "ClassDojo vs Seesaw comparison",
+          "href": "/blog/classdojo-vs-seesaw-2026",
+          "line": 111,
+          "depth": 47
+        },
+        {
+          "text": "printable parent communication log",
+          "href": "/tools/parent-communication-log",
+          "line": 137,
+          "depth": 60
+        },
+        {
+          "text": "this comparison of parent communication apps",
+          "href": "/blog/best-parent-communication-apps-for-documentation-2026",
+          "line": 141,
+          "depth": 65
+        },
+        {
+          "text": "Try ShortHand free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 189,
+          "depth": 98
+        },
+        {
+          "text": "ShortHand vs ClassDojo: An Honest Comparison",
+          "href": "/blog/classdojo-alternative",
+          "line": 192,
+          "depth": 99
+        }
+      ],
+      "markers": [
+        {
+          "marker": "CLASSDOJOPRODUCTPROOFMARKER",
+          "depth": 26
+        }
+      ]
+    },
+    {
+      "slug": "best-parent-communication-apps-for-documentation-2026",
+      "title": "Best Parent Teacher Communication Apps for Documentation (2026)",
+      "relatedPosts": [
+        "best-classdojo-alternatives-2026",
+        "best-behavior-tracking-apps-for-teachers-2026",
+        "classdojo-vs-seesaw-2026"
+      ],
+      "links": [
+        {
+          "text": "here is how to document parent contact as a teacher",
+          "href": "https://getshorthandapp.com/blog/how-to-document-parent-contact-as-a-teacher",
+          "line": 31,
+          "depth": 15
+        },
+        {
+          "text": "printable parent communication log",
+          "href": "/tools/parent-communication-log",
+          "line": 31,
+          "depth": 18
+        },
+        {
+          "text": "our full ClassDojo alternatives comparison",
+          "href": "https://getshorthandapp.com/blog/best-classdojo-alternatives-2026",
+          "line": 61,
+          "depth": 51
+        },
+        {
+          "text": "getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 101,
+          "depth": 89
+        },
+        {
+          "text": "Try ShortHand free at getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 109,
+          "depth": 94
+        },
+        {
+          "text": "How to Document Parent Contact as a Teacher",
+          "href": "/blog/how-to-document-parent-contact-as-a-teacher",
+          "line": 113,
+          "depth": 96
+        },
+        {
+          "text": "Free Parent Communication Log for Teachers",
+          "href": "/blog/free-parent-communication-log-for-teachers",
+          "line": 113,
+          "depth": 97
+        },
+        {
+          "text": "8 Best Parent-Teacher Communication Apps in 2026",
+          "href": "/blog/best-apps-for-teacher-parent-communication-2026",
+          "line": 113,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "best-student-observation-apps-for-teachers",
+      "title": "Student Observation Apps: What Actually Works for Classroom Notes in 2026",
+      "relatedPosts": [
+        "best-behavior-tracking-apps-for-teachers-2026",
+        "teacher-behavior-documentation-guide",
+        "classdojo-vs-seesaw-2026"
+      ],
+      "links": [
+        {
+          "text": "ClassDojo and Seesaw",
+          "href": "/blog/classdojo-vs-seesaw-2026",
+          "line": 78,
+          "depth": 58
+        },
+        {
+          "text": "digital tools for recording student incidents",
+          "href": "/blog/digital-tools-for-recording-student-incidents",
+          "line": 94,
+          "depth": 81
+        },
+        {
+          "text": "behavior tracking apps roundup",
+          "href": "/blog/best-behavior-tracking-apps-for-teachers-2026",
+          "line": 94,
+          "depth": 82
+        },
+        {
+          "text": "teacher's complete guide to documenting student behavior",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 104,
+          "depth": 91
+        },
+        {
+          "text": "Try it free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 110,
+          "depth": 96
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "classdojo-alternative",
+      "title": "ShortHand vs ClassDojo: An Honest Comparison From a Teacher Who Used Both",
+      "relatedPosts": [
+        "best-classdojo-alternatives-2026",
+        "best-behavior-tracking-apps-for-teachers-2026",
+        "classdojo-vs-seesaw-2026"
+      ],
+      "links": [
+        {
+          "text": "Try it here",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 127,
+          "depth": 89
+        },
+        {
+          "text": "7 Reasons You're Googling ClassDojo Alternatives",
+          "href": "/blog/7-reasons-classdojo-alternatives",
+          "line": 135,
+          "depth": 91
+        },
+        {
+          "text": "Best ClassDojo Alternatives in 2026",
+          "href": "/blog/best-classdojo-alternatives-2026",
+          "line": 136,
+          "depth": 92
+        },
+        {
+          "text": "ClassDojo vs Seesaw: Which One Is Actually Worth It?",
+          "href": "/blog/classdojo-vs-seesaw-2026",
+          "line": 137,
+          "depth": 93
+        },
+        {
+          "text": "Why Teachers Are Switching from ClassDojo to ShortHand",
+          "href": "/blog/why-teachers-are-switching-from-classdojo-to-shorthand",
+          "line": 138,
+          "depth": 94
+        },
+        {
+          "text": "ShortHand vs Bloomz",
+          "href": "/blog/shorthand-vs-bloomz",
+          "line": 139,
+          "depth": 95
+        },
+        {
+          "text": "Best Behavior Management Apps for Teachers in 2026",
+          "href": "/blog/best-behavior-management-apps-for-teachers-2026",
+          "line": 140,
+          "depth": 96
+        },
+        {
+          "text": "Best Behavior Tracking Apps for Teachers in 2026",
+          "href": "/blog/best-behavior-tracking-apps-for-teachers-2026",
+          "line": 141,
+          "depth": 97
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "classdojo-vs-seesaw-2026",
+      "title": "ClassDojo vs Seesaw (2026): Which One Is Actually Worth It?",
+      "relatedPosts": [
+        "best-classdojo-alternatives-2026",
+        "classdojo-alternative",
+        "shorthand-vs-bloomz"
+      ],
+      "links": [
+        {
+          "text": "how to document student behavior as a teacher",
+          "href": "/blog/how-to-document-student-behavior-as-a-teacher",
+          "line": 55,
+          "depth": 66
+        },
+        {
+          "text": "best ClassDojo alternatives",
+          "href": "/blog/best-classdojo-alternatives-2026",
+          "line": 63,
+          "depth": 91
+        },
+        {
+          "text": "getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 65,
+          "depth": 95
+        },
+        {
+          "text": "ShortHand vs ClassDojo: An Honest Comparison",
+          "href": "/blog/classdojo-alternative",
+          "line": 68,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "classroom-management-for-disruptive-students",
+      "title": "Classroom Management for Disruptive Students: What Actually Works",
+      "relatedPosts": [
+        "classroom-management-plan-template",
+        "classroom-management-without-yelling",
+        "how-to-redirect-student-behavior"
+      ],
+      "links": [
+        {
+          "text": "Try it free at getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 76,
+          "depth": 93
+        },
+        {
+          "text": "Classroom Management Plan Template",
+          "href": "/blog/classroom-management-plan-template",
+          "line": 81,
+          "depth": 95
+        },
+        {
+          "text": "Classroom Management Without Yelling",
+          "href": "/blog/classroom-management-without-yelling",
+          "line": 82,
+          "depth": 96
+        },
+        {
+          "text": "How to Document Student Behavior as a Teacher",
+          "href": "/blog/how-to-document-student-behavior-as-a-teacher",
+          "line": 83,
+          "depth": 97
+        },
+        {
+          "text": "How to Document Student Behavior for IEP Meetings",
+          "href": "/blog/how-to-document-student-behavior-for-iep",
+          "line": 84,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "classroom-management-plan-template",
+      "title": "Classroom Management Plan Template (Free, Editable Examples)",
+      "relatedPosts": [
+        "classroom-management-for-disruptive-students",
+        "classroom-management-without-yelling",
+        "how-to-redirect-student-behavior"
+      ],
+      "links": [
+        {
+          "text": "Elementary classroom management plan template",
+          "href": "#elementary-template",
+          "line": 31,
+          "depth": 4
+        },
+        {
+          "text": "Middle school classroom management plan template",
+          "href": "#middle-school-template",
+          "line": 32,
+          "depth": 5
+        },
+        {
+          "text": "Why most plans fail by October",
+          "href": "#why-plans-fail",
+          "line": 33,
+          "depth": 6
+        },
+        {
+          "text": "The habit that keeps your plan alive all year",
+          "href": "#the-missing-link",
+          "line": 34,
+          "depth": 6
+        },
+        {
+          "text": "Try ShortHand free at getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 173,
+          "depth": 72
+        },
+        {
+          "text": "Classroom Management for Disruptive Students",
+          "href": "/blog/classroom-management-for-disruptive-students",
+          "line": 218,
+          "depth": 95
+        },
+        {
+          "text": "Classroom Management Without Yelling",
+          "href": "/blog/classroom-management-without-yelling",
+          "line": 219,
+          "depth": 96
+        },
+        {
+          "text": "How to Document Student Behavior as a Teacher",
+          "href": "/blog/how-to-document-student-behavior-as-a-teacher",
+          "line": 220,
+          "depth": 97
+        },
+        {
+          "text": "Teacher Documentation Log Template",
+          "href": "/blog/teacher-documentation-log-template",
+          "line": 221,
+          "depth": 98
+        },
+        {
+          "text": "Behavior Intervention Plan Template",
+          "href": "/blog/behavior-intervention-plan-template",
+          "line": 222,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "classroom-management-without-yelling",
+      "title": "Classroom Management Without Yelling: How to Keep Your Cool",
+      "relatedPosts": [
+        "classroom-management-plan-template",
+        "classroom-management-for-disruptive-students",
+        "how-to-redirect-student-behavior"
+      ],
+      "links": [
+        {
+          "text": "Try it free at getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 65,
+          "depth": 90
+        },
+        {
+          "text": "Classroom Management for Disruptive Students",
+          "href": "/blog/classroom-management-for-disruptive-students",
+          "line": 70,
+          "depth": 92
+        },
+        {
+          "text": "Classroom Management Plan Template",
+          "href": "/blog/classroom-management-plan-template",
+          "line": 71,
+          "depth": 94
+        },
+        {
+          "text": "How to Document Student Behavior as a Teacher",
+          "href": "/blog/how-to-document-student-behavior-as-a-teacher",
+          "line": 72,
+          "depth": 95
+        },
+        {
+          "text": "Teacher Documentation Log Template",
+          "href": "/blog/teacher-documentation-log-template",
+          "line": 73,
+          "depth": 97
+        },
+        {
+          "text": "The Teacher's Survival Guide to Workload and Burnout",
+          "href": "/blog/teacher-workload-survival-guide",
+          "line": 76,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "digital-tools-for-recording-student-incidents",
+      "title": "Digital Tools for Recording Student Incidents and Progress",
+      "relatedPosts": [
+        "teacher-behavior-documentation-guide",
+        "teacher-documentation-log-template",
+        "how-to-write-a-student-behavior-report"
+      ],
+      "links": [
+        {
+          "text": "Try ShortHand free →",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 131,
+          "depth": 96
+        },
+        {
+          "text": "Best Behavior Tracking Apps for Teachers in 2026",
+          "href": "/blog/best-behavior-tracking-apps-for-teachers-2026",
+          "line": 135,
+          "depth": 97
+        },
+        {
+          "text": "The Teacher's Complete Guide to Documenting Student Behavior",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 138,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "email-to-parents-about-fight-at-school",
+      "title": "Email to Parents About a Fight at School: 3 Teacher Templates",
+      "relatedPosts": [
+        "sample-emails-to-parents-about-student-behavior",
+        "teacher-parent-communication-guide",
+        "how-to-write-behavior-emails-to-parents"
+      ],
+      "links": [
+        {
+          "text": "5 Sample Emails to Parents About Student Behavior",
+          "href": "/blog/sample-emails-to-parents-about-student-behavior",
+          "line": 35,
+          "depth": 25
+        },
+        {
+          "text": "5 sample emails to parents about student behavior",
+          "href": "/blog/sample-emails-to-parents-about-student-behavior",
+          "line": 122,
+          "depth": 90
+        },
+        {
+          "text": "ShortHand",
+          "href": "https://getshorthandapp.com",
+          "line": 128,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "free-behavior-log-template-for-teachers",
+      "title": "Free Behavior Log Template for Teachers",
+      "relatedPosts": [
+        "teacher-behavior-documentation-guide",
+        "teacher-documentation-log-template",
+        "how-to-write-a-student-behavior-report"
+      ],
+      "links": [
+        {
+          "text": "5 Sample Emails to Parents About Student Behavior",
+          "href": "/blog/sample-emails-to-parents-about-student-behavior",
+          "line": 35,
+          "depth": 26
+        },
+        {
+          "text": "sample emails to parents about missing homework",
+          "href": "/blog/sample-emails-to-parents-about-missing-homework",
+          "line": 60,
+          "depth": 60
+        }
+      ],
+      "markers": [
+        {
+          "marker": "RESOURCEOFFERMARKER",
+          "depth": 80
+        }
+      ]
+    },
+    {
+      "slug": "free-parent-communication-log-for-teachers",
+      "title": "Free Parent Communication Log for Teachers (Printable + Digital)",
+      "relatedPosts": [
+        "sample-emails-to-parents-about-student-behavior",
+        "teacher-parent-communication-guide",
+        "how-to-write-behavior-emails-to-parents"
+      ],
+      "links": [
+        {
+          "text": "Open the free printable log →",
+          "href": "https://getshorthandapp.com/tools/parent-communication-log",
+          "line": 51,
+          "depth": 29
+        },
+        {
+          "text": "ShortHand",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 59,
+          "depth": 35
+        },
+        {
+          "text": "ShortHand",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 118,
+          "depth": 92
+        },
+        {
+          "text": "The Ultimate Parent Phone Call Script for Teachers",
+          "href": "/blog/parent-phone-call-script",
+          "line": 120,
+          "depth": 94
+        },
+        {
+          "text": "How to Document Parent Contact as a Teacher",
+          "href": "/blog/how-to-document-parent-contact-as-a-teacher",
+          "line": 120,
+          "depth": 96
+        },
+        {
+          "text": "What to Do When a Parent Says You Never Called Them",
+          "href": "/blog/what-to-do-when-parent-says-you-never-called",
+          "line": 120,
+          "depth": 97
+        },
+        {
+          "text": "The Teacher's Complete Guide to Parent Communication",
+          "href": "/blog/teacher-parent-communication-guide",
+          "line": 122,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "free-parent-email-templates-for-teachers",
+      "title": "Free Parent Email Templates for Teachers (Copy, Paste, Done)",
+      "relatedPosts": [
+        "sample-emails-to-parents-about-student-behavior",
+        "teacher-parent-communication-guide",
+        "how-to-write-behavior-emails-to-parents"
+      ],
+      "links": [
+        {
+          "text": "ShortHand",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 215,
+          "depth": 90
+        },
+        {
+          "text": "Try ShortHand free →",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 219,
+          "depth": 94
+        },
+        {
+          "text": "Why teachers are switching from ClassDojo in 2026",
+          "href": "/blog/why-teachers-are-switching-from-classdojo-to-shorthand",
+          "line": 223,
+          "depth": 96
+        },
+        {
+          "text": "7 reasons you're Googling ClassDojo alternatives",
+          "href": "/blog/7-reasons-classdojo-alternatives",
+          "line": 223,
+          "depth": 97
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "free-report-card-comment-generator",
+      "title": "Free Report Card Comment Generator for Teachers (No Sign-Up)",
+      "relatedPosts": [
+        "report-card-comments-for-behavior",
+        "report-card-comments-for-students-with-adhd",
+        "report-card-comments-for-struggling-students"
+      ],
+      "links": [
+        {
+          "text": "free report card comment generator",
+          "href": "/report-card-comment-generator",
+          "line": 23,
+          "depth": 11
+        },
+        {
+          "text": "Report Card Comments for Behavior: 120+ Examples",
+          "href": "/blog/report-card-comments-for-behavior",
+          "line": 87,
+          "depth": 85
+        },
+        {
+          "text": "getshorthandapp.com/report-card-comment-generator",
+          "href": "/report-card-comment-generator",
+          "line": 93,
+          "depth": 90
+        },
+        {
+          "text": "Try it free.",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 99,
+          "depth": 97
+        },
+        {
+          "text": "free report card comment generator",
+          "href": "/report-card-comment-generator",
+          "line": 99,
+          "depth": 99
+        }
+      ],
+      "markers": [
+        {
+          "marker": "LIBRARYCTAMARKER",
+          "depth": 27
+        }
+      ]
+    },
+    {
+      "slug": "how-to-document-parent-contact-as-a-teacher",
+      "title": "How to Document Parent Contact as a Teacher (So You're Always Covered)",
+      "relatedPosts": [
+        "sample-emails-to-parents-about-student-behavior",
+        "teacher-parent-communication-guide",
+        "how-to-write-behavior-emails-to-parents"
+      ],
+      "links": [
+        {
+          "text": "this comparison of parent communication apps",
+          "href": "/blog/best-parent-communication-apps-for-documentation-2026",
+          "line": 31,
+          "depth": 31
+        },
+        {
+          "text": "Try ShortHand free at getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 85,
+          "depth": 92
+        },
+        {
+          "text": "The Only Teacher Documentation Log Template You Actually Need",
+          "href": "/blog/teacher-documentation-log-template",
+          "line": 89,
+          "depth": 95
+        },
+        {
+          "text": "The Ultimate Parent Phone Call Script for Teachers",
+          "href": "/blog/parent-phone-call-script",
+          "line": 89,
+          "depth": 97
+        },
+        {
+          "text": "The Teacher's Complete Guide to Parent Communication",
+          "href": "/blog/teacher-parent-communication-guide",
+          "line": 91,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "how-to-document-parent-contact-for-iep",
+      "title": "How to Document Parent Contact for IEP Students (What IDEA Expects From You)",
+      "relatedPosts": [
+        "iep-meeting-notes-template",
+        "iep-meeting-checklist-for-teachers",
+        "how-to-document-student-behavior-for-iep"
+      ],
+      "links": [
+        {
+          "text": "parent communication log",
+          "href": "/blog/free-parent-communication-log-for-teachers",
+          "line": 75,
+          "depth": 77
+        },
+        {
+          "text": "printable version",
+          "href": "/tools/parent-communication-log",
+          "line": 75,
+          "depth": 80
+        },
+        {
+          "text": "this comparison of special education behavior tracking software",
+          "href": "/blog/special-education-behavior-tracking-software",
+          "line": 75,
+          "depth": 82
+        },
+        {
+          "text": "Try ShortHand free at getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 79,
+          "depth": 91
+        },
+        {
+          "text": "How to Document Parent Contact as a Teacher",
+          "href": "/blog/how-to-document-parent-contact-as-a-teacher",
+          "line": 83,
+          "depth": 94
+        },
+        {
+          "text": "What to Do When a Parent Says You Never Called Them",
+          "href": "/blog/what-to-do-when-parent-says-you-never-called",
+          "line": 83,
+          "depth": 95
+        },
+        {
+          "text": "IEP Behavior Documentation Checklist for Teachers",
+          "href": "/blog/iep-behavior-documentation-checklist",
+          "line": 83,
+          "depth": 96
+        },
+        {
+          "text": "IEP Meeting Checklist for Teachers",
+          "href": "/blog/iep-meeting-checklist-for-teachers",
+          "line": 83,
+          "depth": 98
+        },
+        {
+          "text": "The Teacher's Complete Guide to Parent Communication",
+          "href": "/blog/teacher-parent-communication-guide",
+          "line": 85,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "how-to-document-student-behavior-as-a-teacher",
+      "title": "How to Document Student Behavior Without Losing Your Mind",
+      "relatedPosts": [
+        "teacher-behavior-documentation-guide",
+        "teacher-documentation-log-template",
+        "how-to-write-a-student-behavior-report"
+      ],
+      "links": [
+        {
+          "text": "Try it free at getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 93,
+          "depth": 92
+        },
+        {
+          "text": "The Only Teacher Documentation Log Template You Actually Need",
+          "href": "/blog/teacher-documentation-log-template",
+          "line": 98,
+          "depth": 93
+        },
+        {
+          "text": "Teacher Documentation Forms vs. Apps: What Actually Works",
+          "href": "/blog/teacher-documentation-forms-vs-apps",
+          "line": 99,
+          "depth": 95
+        },
+        {
+          "text": "How to Document Student Behavior for IEP Meetings",
+          "href": "/blog/how-to-document-student-behavior-for-iep",
+          "line": 100,
+          "depth": 96
+        },
+        {
+          "text": "Student Behavior Log for Teachers: What to Track and Why",
+          "href": "/blog/student-behavior-log-for-teachers",
+          "line": 101,
+          "depth": 97
+        },
+        {
+          "text": "Report Card Comments for Behavior: 120+ Examples",
+          "href": "/blog/report-card-comments-for-behavior",
+          "line": 102,
+          "depth": 98
+        },
+        {
+          "text": "The Teacher's Complete Guide to Documenting Student Behavior",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 105,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "how-to-document-student-behavior-first-30-days",
+      "title": "How to Document Student Behavior During the First 30 Days of School",
+      "relatedPosts": [
+        "teacher-behavior-documentation-guide",
+        "teacher-documentation-log-template",
+        "how-to-write-a-student-behavior-report"
+      ],
+      "links": [
+        {
+          "text": "how to document student behavior as a teacher",
+          "href": "/blog/how-to-document-student-behavior-as-a-teacher",
+          "line": 86,
+          "depth": 41
+        },
+        {
+          "text": "free behavior log template for teachers",
+          "href": "/blog/free-behavior-log-template-for-teachers",
+          "line": 86,
+          "depth": 42
+        },
+        {
+          "text": "why summer school is the perfect time to build this system before September",
+          "href": "/blog/summer-school-build-documentation-system-before-september",
+          "line": 86,
+          "depth": 43
+        },
+        {
+          "text": "how to track student behavior data",
+          "href": "/blog/how-to-track-student-behavior-data",
+          "line": 120,
+          "depth": 59
+        },
+        {
+          "text": "ShortHand",
+          "href": "https://getshorthandapp.com",
+          "line": 152,
+          "depth": 77
+        },
+        {
+          "text": "student behavior log for teachers",
+          "href": "/blog/student-behavior-log-for-teachers",
+          "line": 154,
+          "depth": 80
+        },
+        {
+          "text": "how to document Tier 2 interventions for MTSS",
+          "href": "/blog/how-to-document-tier-2-interventions-for-mtss",
+          "line": 166,
+          "depth": 86
+        },
+        {
+          "text": "this guide on starting your documentation system before September",
+          "href": "/blog/summer-school-build-documentation-system-before-september",
+          "line": 184,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "how-to-document-student-behavior-for-iep",
+      "title": "How to Document Student Behavior for IEP Meetings (Without Losing Your Mind)",
+      "relatedPosts": [
+        "iep-meeting-notes-template",
+        "iep-meeting-checklist-for-teachers",
+        "what-to-say-at-an-iep-meeting"
+      ],
+      "links": [
+        {
+          "text": "here is a format that works for that",
+          "href": "/blog/how-to-document-tier-2-interventions-for-mtss",
+          "line": 103,
+          "depth": 67
+        },
+        {
+          "text": "IEP meeting notes template",
+          "href": "/blog/iep-meeting-notes-template",
+          "line": 107,
+          "depth": 73
+        },
+        {
+          "text": "this comparison of special education behavior tracking software",
+          "href": "/blog/special-education-behavior-tracking-software",
+          "line": 119,
+          "depth": 85
+        },
+        {
+          "text": "try ShortHand for free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 127,
+          "depth": 95
+        },
+        {
+          "text": "The Teacher's Complete Guide to Documenting Student Behavior",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 136,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "how-to-document-student-behavior-from-day-one",
+      "title": "How to Document Student Behavior From Day One (Before Problems Start)",
+      "relatedPosts": [
+        "teacher-behavior-documentation-guide",
+        "teacher-documentation-log-template",
+        "how-to-write-a-student-behavior-report"
+      ],
+      "links": [
+        {
+          "text": "Start for free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 64,
+          "depth": 29
+        },
+        {
+          "text": "teacher behavior documentation guide",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 74,
+          "depth": 38
+        },
+        {
+          "text": "free parent communication log",
+          "href": "/blog/free-parent-communication-log-for-teachers",
+          "line": 142,
+          "depth": 59
+        },
+        {
+          "text": "Welcome Letter Generator",
+          "href": "/back-to-school-toolkit",
+          "line": 142,
+          "depth": 63
+        },
+        {
+          "text": "teacher documentation log template",
+          "href": "/blog/teacher-documentation-log-template",
+          "line": 176,
+          "depth": 74
+        },
+        {
+          "text": "IEP behavior documentation checklist",
+          "href": "/blog/iep-behavior-documentation-checklist",
+          "line": 197,
+          "depth": 86
+        },
+        {
+          "text": "bringing to a parent-teacher conference about behavior",
+          "href": "/blog/what-to-bring-to-parent-teacher-conference-about-behavior",
+          "line": 215,
+          "depth": 95
+        },
+        {
+          "text": "what I document for every student during the first week of summer school",
+          "href": "/blog/summer-school-documentation-first-week",
+          "line": 217,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "how-to-document-tier-2-interventions-for-mtss",
+      "title": "How to Document Tier 2 Interventions for MTSS Without Creating More Paperwork",
+      "relatedPosts": [
+        "iep-meeting-notes-template",
+        "iep-meeting-checklist-for-teachers",
+        "how-to-document-student-behavior-for-iep"
+      ],
+      "links": [
+        {
+          "text": "Behavior Intervention Plan Template",
+          "href": "/blog/behavior-intervention-plan-template",
+          "line": 42,
+          "depth": 20
+        },
+        {
+          "text": "How to Track Student Behavior Data",
+          "href": "/blog/how-to-track-student-behavior-data",
+          "line": 102,
+          "depth": 41
+        },
+        {
+          "text": "Download the free MTSS Tier 2 Intervention Tracking Sheet",
+          "href": "/mtss-tier-2-intervention-tracking-sheet.pdf",
+          "line": 142,
+          "depth": 54
+        },
+        {
+          "text": "free teacher documentation log template",
+          "href": "/blog/teacher-documentation-log-template",
+          "line": 144,
+          "depth": 59
+        },
+        {
+          "text": "How to Document Student Behavior for IEP Meetings",
+          "href": "/blog/how-to-document-student-behavior-for-iep",
+          "line": 155,
+          "depth": 69
+        },
+        {
+          "text": "special education behavior tracking software",
+          "href": "/blog/special-education-behavior-tracking-software",
+          "line": 159,
+          "depth": 78
+        },
+        {
+          "text": "Try it free at getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 167,
+          "depth": 90
+        },
+        {
+          "text": "The Only Teacher Documentation Log Template You Actually Need",
+          "href": "/blog/teacher-documentation-log-template",
+          "line": 172,
+          "depth": 92
+        },
+        {
+          "text": "Behavior Intervention Plan Template",
+          "href": "/blog/behavior-intervention-plan-template",
+          "line": 173,
+          "depth": 94
+        },
+        {
+          "text": "How to Document Student Behavior for IEP Meetings",
+          "href": "/blog/how-to-document-student-behavior-for-iep",
+          "line": 174,
+          "depth": 95
+        },
+        {
+          "text": "How to Track Student Behavior Data",
+          "href": "/blog/how-to-track-student-behavior-data",
+          "line": 175,
+          "depth": 96
+        },
+        {
+          "text": "IEP Meeting Checklist for Teachers",
+          "href": "/blog/iep-meeting-checklist-for-teachers",
+          "line": 176,
+          "depth": 98
+        },
+        {
+          "text": "IEP Meeting Notes Template for Teachers",
+          "href": "/blog/iep-meeting-notes-template",
+          "line": 177,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "how-to-email-parents-about-academic-concerns",
+      "title": "How to Email Parents About Academic Concerns (Without Making Them Defensive)",
+      "relatedPosts": [
+        "sample-emails-to-parents-about-student-behavior",
+        "teacher-parent-communication-guide",
+        "how-to-write-behavior-emails-to-parents"
+      ],
+      "links": [
+        {
+          "text": "sample emails to parents about student behavior",
+          "href": "https://getshorthandapp.com/blog/sample-emails-to-parents-about-student-behavior",
+          "line": 34,
+          "depth": 27
+        },
+        {
+          "text": "how to write behavior emails to parents",
+          "href": "https://getshorthandapp.com/blog/how-to-write-behavior-emails-to-parents",
+          "line": 42,
+          "depth": 41
+        },
+        {
+          "text": "email about missing assignments",
+          "href": "https://getshorthandapp.com/blog/sample-emails-to-parents-about-missing-homework",
+          "line": 48,
+          "depth": 54
+        },
+        {
+          "text": "what to say at a parent-teacher conference",
+          "href": "https://getshorthandapp.com/blog/what-to-say-at-parent-teacher-conference",
+          "line": 86,
+          "depth": 85
+        },
+        {
+          "text": "how to prepare for a parent-teacher conference",
+          "href": "https://getshorthandapp.com/blog/how-to-prepare-for-parent-teacher-conference",
+          "line": 100,
+          "depth": 93
+        },
+        {
+          "text": "parent communication log",
+          "href": "https://getshorthandapp.com/blog/free-parent-communication-log-for-teachers",
+          "line": 100,
+          "depth": 96
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "how-to-email-parents-about-bad-behavior",
+      "title": "Bad Behavior vs. Bad Day: How to Email Parents About Bad Behavior",
+      "relatedPosts": [
+        "sample-emails-to-parents-about-student-behavior",
+        "teacher-parent-communication-guide",
+        "how-to-write-behavior-emails-to-parents"
+      ],
+      "links": [
+        {
+          "text": "how to write behavior emails to parents",
+          "href": "/blog/how-to-write-behavior-emails-to-parents",
+          "line": 79,
+          "depth": 61
+        },
+        {
+          "text": "what to say when you call a parent about behavior",
+          "href": "/blog/what-to-say-when-you-call-a-parent-about-behavior",
+          "line": 99,
+          "depth": 79
+        },
+        {
+          "text": "Try ShortHand free →",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 117,
+          "depth": 97
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "how-to-politely-tell-parents-child-is-misbehaving",
+      "title": "How to Politely Tell a Parent Their Child Is Misbehaving: 5 Phrases to Drop",
+      "relatedPosts": [
+        "sample-emails-to-parents-about-student-behavior",
+        "teacher-parent-communication-guide",
+        "how-to-write-behavior-emails-to-parents"
+      ],
+      "links": [
+        {
+          "text": "how to document student behavior for an IEP",
+          "href": "/blog/how-to-document-student-behavior-for-iep",
+          "line": 65,
+          "depth": 54
+        },
+        {
+          "text": "install",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 109,
+          "depth": 92
+        },
+        {
+          "text": "Try ShortHand free →",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 111,
+          "depth": 94
+        },
+        {
+          "text": "The Teacher's Complete Guide to Parent Communication",
+          "href": "/blog/teacher-parent-communication-guide",
+          "line": 117,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "how-to-prepare-for-parent-teacher-conference",
+      "title": "How to Prepare for a Parent Teacher Conference",
+      "relatedPosts": [
+        "what-to-bring-to-parent-teacher-conference-about-behavior",
+        "what-to-say-at-parent-teacher-conference",
+        "parent-teacher-conference-comments-for-teachers"
+      ],
+      "links": [
+        {
+          "text": "what to say at parent teacher conferences",
+          "href": "/blog/what-to-say-at-parent-teacher-conference",
+          "line": 30,
+          "depth": 27
+        },
+        {
+          "text": "parent teacher conference comments for teachers",
+          "href": "/blog/parent-teacher-conference-comments-for-teachers",
+          "line": 42,
+          "depth": 46
+        },
+        {
+          "text": "sample emails to parents about student behavior",
+          "href": "/blog/sample-emails-to-parents-about-student-behavior",
+          "line": 54,
+          "depth": 69
+        },
+        {
+          "text": "documenting parent contact throughout the year",
+          "href": "/blog/how-to-document-parent-contact-as-a-teacher",
+          "line": 64,
+          "depth": 87
+        },
+        {
+          "text": "Parent Communication Log",
+          "href": "https://getshorthandapp.com/tools/parent-communication-log",
+          "line": 70,
+          "depth": 96
+        }
+      ],
+      "markers": [
+        {
+          "marker": "RESOURCEOFFERMARKER",
+          "depth": 48
+        }
+      ]
+    },
+    {
+      "slug": "how-to-redirect-student-behavior",
+      "title": "How to Redirect Student Behavior Without Stopping the Whole Class",
+      "relatedPosts": [
+        "classroom-management-plan-template",
+        "classroom-management-for-disruptive-students",
+        "classroom-management-without-yelling"
+      ],
+      "links": [
+        {
+          "text": "getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 75,
+          "depth": 92
+        },
+        {
+          "text": "Student Behavior Problems in the Classroom",
+          "href": "/blog/student-behavior-problems-in-the-classroom",
+          "line": 79,
+          "depth": 94
+        },
+        {
+          "text": "The Student Behavior Log for Teachers",
+          "href": "/blog/student-behavior-log-for-teachers",
+          "line": 79,
+          "depth": 95
+        },
+        {
+          "text": "How to Track Student Behavior in the Classroom",
+          "href": "/blog/how-to-track-student-behavior-in-the-classroom",
+          "line": 79,
+          "depth": 97
+        },
+        {
+          "text": "The Teacher's Survival Guide to Workload and Burnout",
+          "href": "/blog/teacher-workload-survival-guide",
+          "line": 82,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "how-to-simplify-parent-communication",
+      "title": "How to Simplify Parent Communication Without Going Crazy",
+      "relatedPosts": [
+        "sample-emails-to-parents-about-student-behavior",
+        "teacher-parent-communication-guide",
+        "how-to-write-behavior-emails-to-parents"
+      ],
+      "links": [
+        {
+          "text": "install page",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 73,
+          "depth": 94
+        },
+        {
+          "text": "blog",
+          "href": "/blog",
+          "line": 73,
+          "depth": 97
+        },
+        {
+          "text": "The Teacher's Survival Guide to Workload and Burnout",
+          "href": "/blog/teacher-workload-survival-guide",
+          "line": 78,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "how-to-talk-to-parents-about-student-behavior",
+      "title": "How to Talk to Parents About Student Behavior: A Step-by-Step Guide",
+      "relatedPosts": [
+        "sample-emails-to-parents-about-student-behavior",
+        "teacher-parent-communication-guide",
+        "how-to-write-behavior-emails-to-parents"
+      ],
+      "links": [
+        {
+          "text": "positive behavior email to parents template",
+          "href": "/blog/positive-behavior-email-to-parents-template",
+          "line": 48,
+          "depth": 34
+        },
+        {
+          "text": "free behavior log template for teachers",
+          "href": "/blog/free-behavior-log-template-for-teachers",
+          "line": 62,
+          "depth": 50
+        },
+        {
+          "text": "5 sample emails to parents about student behavior",
+          "href": "/blog/sample-emails-to-parents-about-student-behavior",
+          "line": 96,
+          "depth": 85
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "how-to-tell-parents-child-is-disruptive",
+      "title": "How to Tell a Parent Their Child Is Disruptive in Class (Without Starting a War)",
+      "relatedPosts": [
+        "sample-emails-to-parents-about-student-behavior",
+        "teacher-parent-communication-guide",
+        "how-to-write-behavior-emails-to-parents"
+      ],
+      "links": [
+        {
+          "text": "sample emails to parents about student behavior",
+          "href": "/blog/sample-emails-to-parents-about-student-behavior",
+          "line": 64,
+          "depth": 56
+        },
+        {
+          "text": "how to email parents about bad behavior",
+          "href": "/blog/how-to-email-parents-about-bad-behavior",
+          "line": 90,
+          "depth": 83
+        },
+        {
+          "text": "install the app",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 98,
+          "depth": 92
+        },
+        {
+          "text": "Try ShortHand free →",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 100,
+          "depth": 94
+        },
+        {
+          "text": "The Teacher's Complete Guide to Parent Communication",
+          "href": "/blog/teacher-parent-communication-guide",
+          "line": 106,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "how-to-track-student-behavior-data",
+      "title": "How to Track Student Behavior Data (Without Falling Behind During the School Day)",
+      "relatedPosts": [
+        "teacher-behavior-documentation-guide",
+        "teacher-documentation-log-template",
+        "how-to-write-a-student-behavior-report"
+      ],
+      "links": [
+        {
+          "text": "how to document Tier 2 supports for MTSS",
+          "href": "/blog/how-to-document-tier-2-interventions-for-mtss",
+          "line": 53,
+          "depth": 28
+        },
+        {
+          "text": "some ClassDojo alternatives I tested",
+          "href": "/blog/classdojo-alternative",
+          "line": 122,
+          "depth": 80
+        },
+        {
+          "text": "best behavior tracking apps for teachers in 2026",
+          "href": "/blog/best-behavior-tracking-apps-for-teachers-2026",
+          "line": 126,
+          "depth": 87
+        },
+        {
+          "text": "Try ShortHand here",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 134,
+          "depth": 93
+        },
+        {
+          "text": "5 Student Behavior Patterns Teachers Should Never Ignore",
+          "href": "/blog/5-student-behavior-patterns-teachers-should-never-ignore",
+          "line": 143,
+          "depth": 97
+        },
+        {
+          "text": "The Teacher's Complete Guide to Documenting Student Behavior",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 145,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "how-to-track-student-behavior-in-the-classroom",
+      "title": "How to Track Student Behavior in the Classroom (Without Extra Paperwork)",
+      "relatedPosts": [
+        "teacher-behavior-documentation-guide",
+        "teacher-documentation-log-template",
+        "how-to-write-a-student-behavior-report"
+      ],
+      "links": [
+        {
+          "text": "best behavior tracking apps for teachers in 2026",
+          "href": "/blog/best-behavior-tracking-apps-for-teachers-2026",
+          "line": 103,
+          "depth": 62
+        },
+        {
+          "text": "try it free at getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 164,
+          "depth": 93
+        },
+        {
+          "text": "Student Behavior Problems in the Classroom",
+          "href": "/blog/student-behavior-problems-in-the-classroom",
+          "line": 168,
+          "depth": 96
+        },
+        {
+          "text": "The Student Behavior Log for Teachers",
+          "href": "/blog/student-behavior-log-for-teachers",
+          "line": 168,
+          "depth": 97
+        },
+        {
+          "text": "How to Redirect Student Behavior Without Stopping the Whole Class",
+          "href": "/blog/how-to-redirect-student-behavior",
+          "line": 168,
+          "depth": 97
+        },
+        {
+          "text": "The Teacher's Complete Guide to Documenting Student Behavior",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 171,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "how-to-use-a-student-behavior-log",
+      "title": "How to Actually Use a Student Behavior Log for Teachers",
+      "relatedPosts": [
+        "teacher-behavior-documentation-guide",
+        "teacher-documentation-log-template",
+        "how-to-write-a-student-behavior-report"
+      ],
+      "links": [
+        {
+          "text": "free behavior log template for teachers",
+          "href": "/blog/free-behavior-log-template-for-teachers",
+          "line": 44,
+          "depth": 34
+        },
+        {
+          "text": "report card comments for students with ADHD",
+          "href": "/blog/report-card-comments-for-students-with-adhd",
+          "line": 56,
+          "depth": 52
+        },
+        {
+          "text": "5 sample emails to parents about student behavior",
+          "href": "/blog/sample-emails-to-parents-about-student-behavior",
+          "line": 78,
+          "depth": 82
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "how-to-write-a-student-behavior-report",
+      "title": "How to Write a Student Behavior Report (With a Full Example)",
+      "relatedPosts": [
+        "how-to-document-student-behavior-as-a-teacher",
+        "teacher-behavior-documentation-guide",
+        "what-to-bring-to-parent-teacher-conference-about-behavior"
+      ],
+      "links": [
+        {
+          "text": "how to document student behavior as a teacher",
+          "href": "/blog/how-to-document-student-behavior-as-a-teacher",
+          "line": 88,
+          "depth": 81
+        },
+        {
+          "text": "complete behavior documentation guide",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 88,
+          "depth": 83
+        },
+        {
+          "text": "what to bring to a parent-teacher conference about behavior",
+          "href": "/blog/what-to-bring-to-parent-teacher-conference-about-behavior",
+          "line": 94,
+          "depth": 94
+        },
+        {
+          "text": "Try ShortHand free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 96,
+          "depth": 96
+        }
+      ],
+      "markers": [
+        {
+          "marker": "WORKFLOWBRIDGEMARKER",
+          "depth": 44
+        }
+      ]
+    },
+    {
+      "slug": "how-to-write-behavior-emails-to-parents",
+      "title": "How to Write Behavior Emails to Parents (Without Overthinking Every Word)",
+      "relatedPosts": [
+        "sample-emails-to-parents-about-student-behavior",
+        "teacher-parent-communication-guide",
+        "positive-behavior-email-to-parents-template"
+      ],
+      "links": [
+        {
+          "text": "email to parents about a fight at school",
+          "href": "/blog/email-to-parents-about-fight-at-school",
+          "line": 132,
+          "depth": 60
+        },
+        {
+          "text": "The Fastest Way to Turn Behavior Notes Into Parent Messages",
+          "href": "/blog/turn-behavior-notes-into-parent-messages",
+          "line": 189,
+          "depth": 84
+        },
+        {
+          "text": "ShortHand",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 195,
+          "depth": 88
+        },
+        {
+          "text": "The Teacher's Complete Guide to Parent Communication",
+          "href": "/blog/teacher-parent-communication-guide",
+          "line": 217,
+          "depth": 99
+        }
+      ],
+      "markers": [
+        {
+          "marker": "PDFGATEMARKER",
+          "depth": 98
+        }
+      ]
+    },
+    {
+      "slug": "iep-behavior-documentation-checklist",
+      "title": "IEP Behavior Documentation Checklist: What to Bring to the Annual Review",
+      "relatedPosts": [
+        "iep-meeting-notes-template",
+        "iep-meeting-checklist-for-teachers",
+        "how-to-document-student-behavior-for-iep"
+      ],
+      "links": [
+        {
+          "text": "how to document student behavior for an IEP",
+          "href": "/blog/how-to-document-student-behavior-for-iep",
+          "line": 39,
+          "depth": 24
+        },
+        {
+          "text": "this guide on documenting Tier 2 interventions",
+          "href": "/blog/how-to-document-tier-2-interventions-for-mtss",
+          "line": 47,
+          "depth": 32
+        },
+        {
+          "text": "IEP meeting notes template",
+          "href": "/blog/iep-meeting-notes-template",
+          "line": 67,
+          "depth": 54
+        },
+        {
+          "text": "how to track student behavior data",
+          "href": "/blog/how-to-track-student-behavior-data",
+          "line": 85,
+          "depth": 68
+        },
+        {
+          "text": "special education behavior tracking software",
+          "href": "/blog/special-education-behavior-tracking-software",
+          "line": 102,
+          "depth": 83
+        },
+        {
+          "text": "Try ShortHand free →",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 108,
+          "depth": 93
+        },
+        {
+          "text": "The Teacher's Complete Guide to Documenting Student Behavior",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 113,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "iep-meeting-checklist-for-teachers",
+      "title": "IEP Meeting Checklist for Teachers (Before, During, and After)",
+      "relatedPosts": [
+        "iep-meeting-notes-template",
+        "how-to-document-student-behavior-for-iep",
+        "what-to-say-at-an-iep-meeting"
+      ],
+      "links": [
+        {
+          "text": "The Only Teacher Documentation Log Template You Actually Need",
+          "href": "/blog/teacher-documentation-log-template",
+          "line": 38,
+          "depth": 34
+        },
+        {
+          "text": "what to say at an IEP meeting",
+          "href": "/blog/what-to-say-at-an-iep-meeting",
+          "line": 48,
+          "depth": 52
+        },
+        {
+          "text": "IEP meeting notes template",
+          "href": "/blog/iep-meeting-notes-template",
+          "line": 72,
+          "depth": 77
+        },
+        {
+          "text": "ShortHand",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 82,
+          "depth": 91
+        },
+        {
+          "text": "The Teacher's Complete Guide to Parent Communication",
+          "href": "/blog/teacher-parent-communication-guide",
+          "line": 88,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "iep-meeting-notes-template",
+      "title": "IEP Meeting Notes Template for Teachers (Free + Simple)",
+      "relatedPosts": [
+        "iep-meeting-checklist-for-teachers",
+        "how-to-document-student-behavior-for-iep",
+        "what-to-say-at-an-iep-meeting"
+      ],
+      "links": [
+        {
+          "text": "what to say at an IEP meeting",
+          "href": "/blog/what-to-say-at-an-iep-meeting",
+          "line": 78,
+          "depth": 51
+        },
+        {
+          "text": "How to Document Student Behavior as a Teacher",
+          "href": "/blog/how-to-document-student-behavior-as-a-teacher",
+          "line": 82,
+          "depth": 59
+        },
+        {
+          "text": "IEP meeting checklist for teachers",
+          "href": "/blog/iep-meeting-checklist-for-teachers",
+          "line": 82,
+          "depth": 65
+        },
+        {
+          "text": "ShortHand",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 101,
+          "depth": 85
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "moving-beyond-friday-reporting",
+      "title": "Moving Beyond the Friday Reporting Grind",
+      "relatedPosts": [
+        "sample-emails-to-parents-about-student-behavior",
+        "teacher-parent-communication-guide",
+        "how-to-write-behavior-emails-to-parents"
+      ],
+      "links": [
+        {
+          "text": "try ShortHand for free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 73,
+          "depth": 94
+        },
+        {
+          "text": "The Teacher's Survival Guide to Workload and Burnout",
+          "href": "/blog/teacher-workload-survival-guide",
+          "line": 80,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "parent-email-after-difficult-phone-call",
+      "title": "How to Write a Follow Up Email After a Difficult Parent Phone Call",
+      "relatedPosts": [
+        "parent-phone-call-script",
+        "what-to-say-when-you-call-a-parent-about-behavior",
+        "what-to-do-when-parents-dont-respond-to-calls"
+      ],
+      "links": [
+        {
+          "text": "how to document parent contact as a teacher",
+          "href": "https://getshorthandapp.com/blog/how-to-document-parent-contact-as-a-teacher",
+          "line": 32,
+          "depth": 27
+        },
+        {
+          "text": "how to prepare for a parent-teacher conference",
+          "href": "https://getshorthandapp.com/blog/how-to-prepare-for-parent-teacher-conference",
+          "line": 36,
+          "depth": 32
+        },
+        {
+          "text": "parent phone call script",
+          "href": "https://getshorthandapp.com/blog/parent-phone-call-script",
+          "line": 43,
+          "depth": 44
+        },
+        {
+          "text": "what to do when parents don't respond to calls",
+          "href": "https://getshorthandapp.com/blog/what-to-do-when-parents-dont-respond-to-calls",
+          "line": 49,
+          "depth": 53
+        },
+        {
+          "text": "free parent communication log",
+          "href": "https://getshorthandapp.com/blog/free-parent-communication-log-for-teachers",
+          "line": 98,
+          "depth": 91
+        },
+        {
+          "text": "how to email parents about academic concerns",
+          "href": "https://getshorthandapp.com/blog/how-to-email-parents-about-academic-concerns",
+          "line": 98,
+          "depth": 97
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "parent-phone-call-script",
+      "title": "The Ultimate Parent Phone Call Script for Teachers",
+      "relatedPosts": [
+        "what-to-say-when-you-call-a-parent-about-behavior",
+        "parent-email-after-difficult-phone-call",
+        "what-to-do-when-parents-dont-respond-to-calls"
+      ],
+      "links": [
+        {
+          "text": "getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 101,
+          "depth": 95
+        },
+        {
+          "text": "What to Say When You Call a Parent About Behavior",
+          "href": "/blog/what-to-say-when-you-call-a-parent-about-behavior",
+          "line": 105,
+          "depth": 96
+        },
+        {
+          "text": "Free Parent Communication Log for Teachers",
+          "href": "/blog/free-parent-communication-log-for-teachers",
+          "line": 105,
+          "depth": 98
+        },
+        {
+          "text": "The Teacher's Complete Guide to Parent Communication",
+          "href": "/blog/teacher-parent-communication-guide",
+          "line": 107,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "parent-teacher-conference-comments-for-teachers",
+      "title": "Parent Teacher Conference Comments: What to Say About Every Type of Student",
+      "relatedPosts": [
+        "what-to-bring-to-parent-teacher-conference-about-behavior",
+        "how-to-prepare-for-parent-teacher-conference",
+        "what-to-say-at-parent-teacher-conference"
+      ],
+      "links": [
+        {
+          "text": "what to say at a parent teacher conference",
+          "href": "/blog/what-to-say-at-parent-teacher-conference",
+          "line": 17,
+          "depth": 14
+        },
+        {
+          "text": "getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 79,
+          "depth": 89
+        },
+        {
+          "text": "Report Card Comment Library",
+          "href": "/report-card-comment-library",
+          "line": 81,
+          "depth": 91
+        },
+        {
+          "text": "What to Say at a Parent Teacher Conference",
+          "href": "/blog/what-to-say-at-parent-teacher-conference",
+          "line": 85,
+          "depth": 94
+        },
+        {
+          "text": "How to Prepare for a Parent Teacher Conference",
+          "href": "/blog/how-to-prepare-for-parent-teacher-conference",
+          "line": 85,
+          "depth": 95
+        },
+        {
+          "text": "Student Behavior Problems in the Classroom",
+          "href": "/blog/student-behavior-problems-in-the-classroom",
+          "line": 85,
+          "depth": 97
+        },
+        {
+          "text": "The Teacher's Complete Guide to Parent Communication",
+          "href": "/blog/teacher-parent-communication-guide",
+          "line": 87,
+          "depth": 98
+        }
+      ],
+      "markers": [
+        {
+          "marker": "RESOURCEOFFERMARKER",
+          "depth": 81
+        }
+      ]
+    },
+    {
+      "slug": "positive-behavior-email-to-parents-template",
+      "title": "5 Positive Behavior Email to Parents Templates",
+      "relatedPosts": [
+        "sample-emails-to-parents-about-student-behavior",
+        "teacher-parent-communication-guide",
+        "how-to-write-behavior-emails-to-parents"
+      ],
+      "links": [
+        {
+          "text": "5 Sample Emails to Parents About Student Behavior",
+          "href": "/blog/sample-emails-to-parents-about-student-behavior",
+          "line": 33,
+          "depth": 23
+        },
+        {
+          "text": "5 sample emails to parents about student behavior",
+          "href": "/blog/sample-emails-to-parents-about-student-behavior",
+          "line": 141,
+          "depth": 90
+        },
+        {
+          "text": "Try ShortHand free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 149,
+          "depth": 98
+        }
+      ],
+      "markers": [
+        {
+          "marker": "RESOURCEOFFERMARKER",
+          "depth": 78
+        }
+      ]
+    },
+    {
+      "slug": "preschool-report-card-comments",
+      "title": "Preschool Report Card Comments: 60+ Examples for Pre-K Progress Reports",
+      "relatedPosts": [
+        "report-card-comments-behavior-preschool",
+        "social-emotional-report-card-comments",
+        "free-report-card-comment-generator"
+      ],
+      "links": [
+        {
+          "text": "preschool behavior report card comments",
+          "href": "/blog/report-card-comments-behavior-preschool",
+          "line": 30,
+          "depth": 8
+        },
+        {
+          "text": "free report card comment generator",
+          "href": "/report-card-comment-generator",
+          "line": 30,
+          "depth": 9
+        },
+        {
+          "text": "social emotional report card comments",
+          "href": "/blog/social-emotional-report-card-comments",
+          "line": 44,
+          "depth": 14
+        },
+        {
+          "text": "preschool behavior report card comments",
+          "href": "/blog/report-card-comments-behavior-preschool",
+          "line": 57,
+          "depth": 23
+        },
+        {
+          "text": "writing honest behavior comments",
+          "href": "/blog/report-card-comments-for-behavior",
+          "line": 153,
+          "depth": 88
+        },
+        {
+          "text": "teacher's guide to documenting student behavior",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 160,
+          "depth": 94
+        },
+        {
+          "text": "Try ShortHand free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 164,
+          "depth": 97
+        },
+        {
+          "text": "free report card comment generator",
+          "href": "/report-card-comment-generator",
+          "line": 164,
+          "depth": 98
+        }
+      ],
+      "markers": [
+        {
+          "marker": "LIBRARYCTAMARKER",
+          "depth": 22
+        }
+      ]
+    },
+    {
+      "slug": "report-card-comments-behavior-preschool",
+      "title": "Preschool Behavior Report Card Comments (Pre-K Examples You Can Copy)",
+      "relatedPosts": [
+        "report-card-comments-for-behavior",
+        "preschool-report-card-comments",
+        "free-report-card-comment-generator"
+      ],
+      "links": [
+        {
+          "text": "preschool report card comments for every domain",
+          "href": "/blog/preschool-report-card-comments",
+          "line": 24,
+          "depth": 14
+        },
+        {
+          "text": "how to track student behavior data",
+          "href": "/blog/how-to-track-student-behavior-data",
+          "line": 32,
+          "depth": 24
+        },
+        {
+          "text": "report card comments for behavior",
+          "href": "/blog/report-card-comments-for-behavior",
+          "line": 48,
+          "depth": 36
+        },
+        {
+          "text": "ShortHand",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 128,
+          "depth": 90
+        },
+        {
+          "text": "free report card comment generator",
+          "href": "/report-card-comment-generator",
+          "line": 128,
+          "depth": 93
+        },
+        {
+          "text": "Welcome Letter Generator",
+          "href": "/back-to-school-toolkit",
+          "line": 130,
+          "depth": 96
+        }
+      ],
+      "markers": [
+        {
+          "marker": "LIBRARYCTAMARKER",
+          "depth": 45
+        }
+      ]
+    },
+    {
+      "slug": "report-card-comments-for-behavior",
+      "title": "120+ Report Card Comments for Behavior (Copy and Paste, by Situation)",
+      "relatedPosts": [
+        "report-card-comments-for-students-with-adhd",
+        "report-card-comments-for-struggling-students",
+        "free-report-card-comment-generator"
+      ],
+      "links": [
+        {
+          "text": "social emotional report card comments",
+          "href": "/blog/social-emotional-report-card-comments",
+          "line": 44,
+          "depth": 13
+        },
+        {
+          "text": "positive comments for struggling students",
+          "href": "/blog/report-card-comments-for-struggling-students",
+          "line": 44,
+          "depth": 14
+        },
+        {
+          "text": "Behavior is communication, not a character flaw",
+          "href": "#behavior-is-communication-not-a-character-flaw",
+          "line": 47,
+          "depth": 15
+        },
+        {
+          "text": "When behavior is strong",
+          "href": "#when-behavior-is-strong",
+          "line": 48,
+          "depth": 15
+        },
+        {
+          "text": "When behavior is improving",
+          "href": "#when-behavior-is-improving",
+          "line": 49,
+          "depth": 15
+        },
+        {
+          "text": "When there are ongoing concerns",
+          "href": "#when-there-are-ongoing-concerns-honest-but-constructive",
+          "line": 50,
+          "depth": 16
+        },
+        {
+          "text": "For students with behavior problems",
+          "href": "#for-students-with-behavior-problems",
+          "line": 51,
+          "depth": 16
+        },
+        {
+          "text": "For impulsivity and self-regulation",
+          "href": "#for-impulsivity-and-self-regulation",
+          "line": 52,
+          "depth": 17
+        },
+        {
+          "text": "For attention and focus",
+          "href": "#for-attention-and-focus",
+          "line": 53,
+          "depth": 17
+        },
+        {
+          "text": "For social interactions and peer relationships",
+          "href": "#for-social-interactions-and-peer-relationships",
+          "line": 54,
+          "depth": 17
+        },
+        {
+          "text": "For students with IEPs or behavior plans",
+          "href": "#for-students-with-ieps-or-behavior-plans",
+          "line": 55,
+          "depth": 18
+        },
+        {
+          "text": "Rules I follow",
+          "href": "#a-few-rules-i-follow-when-writing-behavior-comments",
+          "line": 56,
+          "depth": 18
+        },
+        {
+          "text": "The comment that landed me in the principal's office",
+          "href": "#the-comment-that-landed-me-in-the-principals-office",
+          "line": 57,
+          "depth": 19
+        },
+        {
+          "text": "How to Document Student Behavior as a Teacher",
+          "href": "/blog/how-to-document-student-behavior-as-a-teacher",
+          "line": 123,
+          "depth": 48
+        },
+        {
+          "text": "the complete guide to documenting student behavior",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 123,
+          "depth": 48
+        },
+        {
+          "text": "free report card comment generator",
+          "href": "/report-card-comment-generator",
+          "line": 241,
+          "depth": 96
+        },
+        {
+          "text": "Try it free.",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 245,
+          "depth": 99
+        },
+        {
+          "text": "free report card comment generator",
+          "href": "/report-card-comment-generator",
+          "line": 245,
+          "depth": 99
+        }
+      ],
+      "markers": [
+        {
+          "marker": "LIBRARYCTAMARKER",
+          "depth": 30
+        }
+      ]
+    },
+    {
+      "slug": "report-card-comments-for-struggling-students",
+      "title": "Positive Report Card Comments for Struggling Students (That Stay Honest)",
+      "relatedPosts": [
+        "report-card-comments-for-behavior",
+        "report-card-comments-for-students-with-adhd",
+        "free-report-card-comment-generator"
+      ],
+      "links": [
+        {
+          "text": "report card comments for behavior",
+          "href": "/blog/report-card-comments-for-behavior",
+          "line": 112,
+          "depth": 80
+        },
+        {
+          "text": "strength-based ADHD comment templates",
+          "href": "/blog/report-card-comments-for-students-with-adhd",
+          "line": 112,
+          "depth": 81
+        },
+        {
+          "text": "student progress report comments",
+          "href": "/blog/student-progress-report-comments-for-teachers",
+          "line": 116,
+          "depth": 84
+        },
+        {
+          "text": "script for calling a parent about behavior",
+          "href": "/blog/what-to-say-when-you-call-a-parent-about-behavior",
+          "line": 116,
+          "depth": 87
+        },
+        {
+          "text": "teacher's complete guide to documenting student behavior",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 120,
+          "depth": 90
+        },
+        {
+          "text": "Try ShortHand free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 124,
+          "depth": 96
+        },
+        {
+          "text": "free report card comment generator",
+          "href": "/report-card-comment-generator",
+          "line": 124,
+          "depth": 97
+        }
+      ],
+      "markers": [
+        {
+          "marker": "LIBRARYCTAMARKER",
+          "depth": 26
+        }
+      ]
+    },
+    {
+      "slug": "report-card-comments-for-students-with-adhd",
+      "title": "10 Strength-Based Report Card Comments for Students with ADHD",
+      "relatedPosts": [
+        "report-card-comments-for-behavior",
+        "report-card-comments-for-struggling-students",
+        "free-report-card-comment-generator"
+      ],
+      "links": [
+        {
+          "text": "positive behavior email to parents template",
+          "href": "/blog/positive-behavior-email-to-parents-template",
+          "line": 29,
+          "depth": 26
+        },
+        {
+          "text": "sample emails to parents about missing homework",
+          "href": "/blog/sample-emails-to-parents-about-missing-homework",
+          "line": 78,
+          "depth": 83
+        },
+        {
+          "text": "How to Document Student Behavior as a Teacher",
+          "href": "/blog/how-to-document-student-behavior-as-a-teacher",
+          "line": 86,
+          "depth": 93
+        },
+        {
+          "text": "Try ShortHand free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 90,
+          "depth": 98
+        }
+      ],
+      "markers": [
+        {
+          "marker": "LIBRARYCTAMARKER",
+          "depth": 53
+        }
+      ]
+    },
+    {
+      "slug": "sample-emails-to-parents-about-missing-homework",
+      "title": "Missing Homework Email to Parents: 3 Copy-Paste Templates",
+      "relatedPosts": [
+        "sample-emails-to-parents-about-student-behavior",
+        "teacher-parent-communication-guide",
+        "how-to-write-behavior-emails-to-parents"
+      ],
+      "links": [
+        {
+          "text": "how to email parents about academic concerns",
+          "href": "https://getshorthandapp.com/blog/how-to-email-parents-about-academic-concerns",
+          "line": 37,
+          "depth": 32
+        },
+        {
+          "text": "how to write behavior emails to parents",
+          "href": "https://getshorthandapp.com/blog/how-to-write-behavior-emails-to-parents",
+          "line": 45,
+          "depth": 43
+        },
+        {
+          "text": "free parent communication log for teachers",
+          "href": "https://getshorthandapp.com/blog/free-parent-communication-log-for-teachers",
+          "line": 56,
+          "depth": 52
+        },
+        {
+          "text": "how to prepare for a parent-teacher conference",
+          "href": "https://getshorthandapp.com/blog/how-to-prepare-for-parent-teacher-conference",
+          "line": 105,
+          "depth": 79
+        },
+        {
+          "text": "free parent communication log",
+          "href": "https://getshorthandapp.com/blog/free-parent-communication-log-for-teachers",
+          "line": 129,
+          "depth": 94
+        },
+        {
+          "text": "free parent email templates for teachers",
+          "href": "https://getshorthandapp.com/blog/free-parent-email-templates-for-teachers",
+          "line": 129,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "sample-emails-to-parents-about-student-behavior",
+      "title": "Sample Email to Parents About Student Behavior (5 Templates You Can Copy)",
+      "relatedPosts": [
+        "how-to-document-student-behavior-as-a-teacher",
+        "student-behavior-log-for-teachers",
+        "free-parent-communication-log-for-teachers"
+      ],
+      "links": [
+        {
+          "text": "Welcome Letter Generator",
+          "href": "/back-to-school-toolkit",
+          "line": 30,
+          "depth": 9
+        },
+        {
+          "text": "email to parents about a fight at school",
+          "href": "/blog/email-to-parents-about-fight-at-school",
+          "line": 48,
+          "depth": 23
+        },
+        {
+          "text": "positive behavior email to parents templates",
+          "href": "/blog/positive-behavior-email-to-parents-template",
+          "line": 71,
+          "depth": 35
+        },
+        {
+          "text": "how to email parents about bad behavior",
+          "href": "/blog/how-to-email-parents-about-bad-behavior",
+          "line": 92,
+          "depth": 47
+        },
+        {
+          "text": "how to write a follow-up email after a difficult parent phone call",
+          "href": "/blog/parent-email-after-difficult-phone-call",
+          "line": 140,
+          "depth": 66
+        },
+        {
+          "text": "ShortHand",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 181,
+          "depth": 82
+        },
+        {
+          "text": "parent communication log",
+          "href": "/tools/parent-communication-log",
+          "line": 183,
+          "depth": 85
+        },
+        {
+          "text": "The Teacher's Complete Guide to Parent Communication",
+          "href": "/blog/teacher-parent-communication-guide",
+          "line": 213,
+          "depth": 99
+        }
+      ],
+      "markers": [
+        {
+          "marker": "WORKFLOWBRIDGEMARKER",
+          "depth": 48
+        },
+        {
+          "marker": "PDFGATEMARKER",
+          "depth": 97
+        }
+      ]
+    },
+    {
+      "slug": "second-grade-behavior-report-card-comments",
+      "title": "12 Second Grade Behavior Report Card Comments",
+      "relatedPosts": [
+        "report-card-comments-for-behavior",
+        "report-card-comments-for-students-with-adhd",
+        "free-report-card-comment-generator"
+      ],
+      "links": [
+        {
+          "text": "positive behavior email to parents template",
+          "href": "/blog/positive-behavior-email-to-parents-template",
+          "line": 29,
+          "depth": 23
+        },
+        {
+          "text": "5 Sample Emails to Parents About Student Behavior",
+          "href": "/blog/sample-emails-to-parents-about-student-behavior",
+          "line": 87,
+          "depth": 85
+        },
+        {
+          "text": "Try ShortHand",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 97,
+          "depth": 98
+        }
+      ],
+      "markers": [
+        {
+          "marker": "LIBRARYCTAMARKER",
+          "depth": 44
+        }
+      ]
+    },
+    {
+      "slug": "short-welcome-message-to-parents-from-teacher",
+      "title": "Short Welcome Message to Parents From Teacher: 30 Copy-Paste Examples",
+      "relatedPosts": [
+        "welcome-letter-to-parents-from-teacher",
+        "teacher-introduction-letter-to-parents",
+        "teacher-parent-communication-guide"
+      ],
+      "links": [
+        {
+          "text": "welcome letter examples post",
+          "href": "/blog/welcome-letter-to-parents-from-teacher",
+          "line": 26,
+          "depth": 7
+        },
+        {
+          "text": "teacher introduction letter examples",
+          "href": "/blog/teacher-introduction-letter-to-parents",
+          "line": 26,
+          "depth": 8
+        },
+        {
+          "text": "Welcome Letter Generator",
+          "href": "/back-to-school-toolkit",
+          "line": 96,
+          "depth": 84
+        },
+        {
+          "text": "positive behavior email templates",
+          "href": "/blog/positive-behavior-email-to-parents-template",
+          "line": 102,
+          "depth": 88
+        },
+        {
+          "text": "teacher's complete guide to parent communication",
+          "href": "/blog/teacher-parent-communication-guide",
+          "line": 104,
+          "depth": 92
+        },
+        {
+          "text": "Try ShortHand free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 108,
+          "depth": 96
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "shorthand-vs-bloomz",
+      "title": "ShortHand vs Bloomz: Which App Is Right for Your Classroom?",
+      "relatedPosts": [
+        "best-classdojo-alternatives-2026",
+        "best-behavior-tracking-apps-for-teachers-2026",
+        "classdojo-vs-seesaw-2026"
+      ],
+      "links": [
+        {
+          "text": "best ClassDojo alternatives",
+          "href": "/blog/best-classdojo-alternatives-2026",
+          "line": 125,
+          "depth": 96
+        },
+        {
+          "text": "Try ShortHand free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 127,
+          "depth": 97
+        },
+        {
+          "text": "ShortHand vs ClassDojo: An Honest Comparison",
+          "href": "/blog/classdojo-alternative",
+          "line": 130,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "social-emotional-report-card-comments",
+      "title": "Social Emotional Report Card Comments: 50 Examples for Self-Regulation, Social Skills, and Confidence",
+      "relatedPosts": [
+        "report-card-comments-for-behavior",
+        "preschool-report-card-comments",
+        "free-report-card-comment-generator"
+      ],
+      "links": [
+        {
+          "text": "report card comments for behavior",
+          "href": "/blog/report-card-comments-for-behavior",
+          "line": 42,
+          "depth": 14
+        },
+        {
+          "text": "preschool report card comments",
+          "href": "/blog/preschool-report-card-comments",
+          "line": 42,
+          "depth": 14
+        },
+        {
+          "text": "how to write honest behavior comments",
+          "href": "/blog/report-card-comments-for-behavior",
+          "line": 108,
+          "depth": 72
+        },
+        {
+          "text": "sample emails to parents about student behavior",
+          "href": "/blog/sample-emails-to-parents-about-student-behavior",
+          "line": 108,
+          "depth": 74
+        },
+        {
+          "text": "Report Card Comment Library",
+          "href": "/report-card-comment-library",
+          "line": 126,
+          "depth": 84
+        },
+        {
+          "text": "teacher's guide to documenting student behavior",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 132,
+          "depth": 88
+        },
+        {
+          "text": "student progress report comments for teachers",
+          "href": "/blog/student-progress-report-comments-for-teachers",
+          "line": 134,
+          "depth": 90
+        },
+        {
+          "text": "Report Card Comment Library",
+          "href": "/report-card-comment-library",
+          "line": 136,
+          "depth": 92
+        },
+        {
+          "text": "free report card comment generator",
+          "href": "/report-card-comment-generator",
+          "line": 138,
+          "depth": 95
+        }
+      ],
+      "markers": [
+        {
+          "marker": "LIBRARYCTAMARKER",
+          "depth": 31
+        }
+      ]
+    },
+    {
+      "slug": "special-education-behavior-tracking-software",
+      "title": "Special Education Behavior Tracking Software: A Teacher's Guide (2026)",
+      "relatedPosts": [
+        "best-behavior-tracking-apps-for-teachers-2026",
+        "iep-behavior-documentation-checklist",
+        "how-to-document-student-behavior-for-iep"
+      ],
+      "links": [
+        {
+          "text": "Best Behavior Tracking Apps for Teachers in 2026",
+          "href": "/blog/best-behavior-tracking-apps-for-teachers-2026",
+          "line": 34,
+          "depth": 8
+        },
+        {
+          "text": "IEP teams and MTSS teams",
+          "href": "/blog/how-to-document-tier-2-interventions-for-mtss",
+          "line": 97,
+          "depth": 33
+        },
+        {
+          "text": "documenting parent contact",
+          "href": "/blog/how-to-document-parent-contact-for-iep",
+          "line": 215,
+          "depth": 75
+        },
+        {
+          "text": "IEP behavior documentation checklist",
+          "href": "/blog/iep-behavior-documentation-checklist",
+          "line": 225,
+          "depth": 79
+        },
+        {
+          "text": "the guided demo",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 289,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "special-education-paraprofessional-first-year",
+      "title": "Your First Year as a Special Education Paraprofessional: Honest Advice from an RBT Turned Teacher",
+      "relatedPosts": [
+        "special-education-behavior-tracking-software",
+        "iep-behavior-documentation-checklist",
+        "behavior-intervention-plan-vs-iep"
+      ],
+      "links": [
+        {
+          "text": "behavior plans",
+          "href": "/blog/behavior-intervention-plan-vs-iep",
+          "line": 241,
+          "depth": 80
+        },
+        {
+          "text": "the teacher's guide to documenting student behavior",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 243,
+          "depth": 82
+        },
+        {
+          "text": "ShortHand",
+          "href": "/",
+          "line": 270,
+          "depth": 91
+        },
+        {
+          "text": "this comparison of special education behavior tracking software",
+          "href": "/blog/special-education-behavior-tracking-software",
+          "line": 272,
+          "depth": 94
+        },
+        {
+          "text": "ShortHand",
+          "href": "https://getshorthandapp.com",
+          "line": 288,
+          "depth": 98
+        },
+        {
+          "text": "guided demo",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 288,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "student-behavior-log-for-teachers",
+      "title": "The Student Behavior Log: What to Track, How to Track It, and Why It Actually Matters",
+      "relatedPosts": [
+        "teacher-behavior-documentation-guide",
+        "teacher-documentation-log-template",
+        "how-to-write-a-student-behavior-report"
+      ],
+      "links": [
+        {
+          "text": "getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 88,
+          "depth": 93
+        },
+        {
+          "text": "Student Behavior Problems in the Classroom",
+          "href": "/blog/student-behavior-problems-in-the-classroom",
+          "line": 92,
+          "depth": 94
+        },
+        {
+          "text": "Free Parent Communication Log for Teachers",
+          "href": "/blog/free-parent-communication-log-for-teachers",
+          "line": 92,
+          "depth": 95
+        },
+        {
+          "text": "How to Track Student Behavior in the Classroom",
+          "href": "/blog/how-to-track-student-behavior-in-the-classroom",
+          "line": 92,
+          "depth": 97
+        },
+        {
+          "text": "The Teacher's Complete Guide to Documenting Student Behavior",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 95,
+          "depth": 98
+        }
+      ],
+      "markers": [
+        {
+          "marker": "RESOURCEOFFERMARKER",
+          "depth": 62
+        }
+      ]
+    },
+    {
+      "slug": "student-behavior-problems-in-the-classroom",
+      "title": "Student Behavior Problems in the Classroom: What's Actually Going On (And What to Do About It)",
+      "relatedPosts": [
+        "classroom-management-plan-template",
+        "classroom-management-for-disruptive-students",
+        "classroom-management-without-yelling"
+      ],
+      "links": [
+        {
+          "text": "getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 77,
+          "depth": 92
+        },
+        {
+          "text": "How to Track Student Behavior in the Classroom",
+          "href": "/blog/how-to-track-student-behavior-in-the-classroom",
+          "line": 81,
+          "depth": 94
+        },
+        {
+          "text": "The Student Behavior Log for Teachers",
+          "href": "/blog/student-behavior-log-for-teachers",
+          "line": 81,
+          "depth": 95
+        },
+        {
+          "text": "How to Redirect Student Behavior Without Stopping the Whole Class",
+          "href": "/blog/how-to-redirect-student-behavior",
+          "line": 81,
+          "depth": 96
+        },
+        {
+          "text": "5 Student Behavior Patterns Teachers Should Never Ignore",
+          "href": "/blog/5-student-behavior-patterns-teachers-should-never-ignore",
+          "line": 81,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "student-progress-report-comments-for-teachers",
+      "title": "Student Progress Report Comments for Teachers (+ How AI Makes Them Faster)",
+      "relatedPosts": [
+        "report-card-comments-for-behavior",
+        "report-card-comments-for-students-with-adhd",
+        "free-report-card-comment-generator"
+      ],
+      "links": [
+        {
+          "text": "Try ShortHand free →",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 128,
+          "depth": 95
+        },
+        {
+          "text": "Report Card Comments for Behavior: 100+ Examples",
+          "href": "/blog/report-card-comments-for-behavior",
+          "line": 132,
+          "depth": 97
+        },
+        {
+          "text": "Digital Tools for Recording Student Incidents and Progress",
+          "href": "/blog/digital-tools-for-recording-student-incidents",
+          "line": 132,
+          "depth": 98
+        },
+        {
+          "text": "Free Report Card Comment Generator",
+          "href": "/report-card-comment-generator",
+          "line": 132,
+          "depth": 99
+        }
+      ],
+      "markers": [
+        {
+          "marker": "LIBRARYCTAMARKER",
+          "depth": 31
+        }
+      ]
+    },
+    {
+      "slug": "summer-school-build-documentation-system-before-september",
+      "title": "Why Summer School Is the Perfect Time to Build a Documentation System Before September",
+      "relatedPosts": [
+        "teacher-behavior-documentation-guide",
+        "teacher-documentation-log-template",
+        "how-to-write-a-student-behavior-report"
+      ],
+      "links": [
+        {
+          "text": "student behavior documentation from day one",
+          "href": "/blog/how-to-document-student-behavior-from-day-one",
+          "line": 54,
+          "depth": 27
+        },
+        {
+          "text": "Try ShortHand free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 74,
+          "depth": 45
+        },
+        {
+          "text": "how to track student behavior data",
+          "href": "/blog/how-to-track-student-behavior-data",
+          "line": 86,
+          "depth": 50
+        },
+        {
+          "text": "parent communication log",
+          "href": "/blog/free-parent-communication-log-for-teachers",
+          "line": 92,
+          "depth": 55
+        },
+        {
+          "text": "IEP behavior documentation checklist",
+          "href": "/blog/iep-behavior-documentation-checklist",
+          "line": 98,
+          "depth": 61
+        },
+        {
+          "text": "teacher documentation log template",
+          "href": "/blog/teacher-documentation-log-template",
+          "line": 110,
+          "depth": 70
+        },
+        {
+          "text": "teacher documentation forms vs. apps guide",
+          "href": "/blog/teacher-documentation-forms-vs-apps",
+          "line": 120,
+          "depth": 75
+        },
+        {
+          "text": "Start documenting free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 126,
+          "depth": 81
+        },
+        {
+          "text": "Welcome Letter Generator",
+          "href": "/back-to-school-toolkit",
+          "line": 136,
+          "depth": 88
+        },
+        {
+          "text": "real examples with notes on what works",
+          "href": "/blog/welcome-letter-to-parents-from-teacher",
+          "line": 136,
+          "depth": 89
+        },
+        {
+          "text": "what to bring to a parent-teacher conference about behavior",
+          "href": "/blog/what-to-bring-to-parent-teacher-conference-about-behavior",
+          "line": 140,
+          "depth": 94
+        },
+        {
+          "text": "what I document for every student during the first week of summer school",
+          "href": "/blog/summer-school-documentation-first-week",
+          "line": 142,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "summer-school-documentation-first-week",
+      "title": "What I Document for Every Student During the First Week of Summer School",
+      "relatedPosts": [
+        "teacher-behavior-documentation-guide",
+        "teacher-documentation-log-template",
+        "how-to-write-a-student-behavior-report"
+      ],
+      "links": [
+        {
+          "text": "Try ShortHand free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 54,
+          "depth": 26
+        },
+        {
+          "text": "how to track student behavior data",
+          "href": "/blog/how-to-track-student-behavior-data",
+          "line": 58,
+          "depth": 28
+        },
+        {
+          "text": "teacher documentation forms vs. apps comparison",
+          "href": "/blog/teacher-documentation-forms-vs-apps",
+          "line": 97,
+          "depth": 46
+        },
+        {
+          "text": "parent communication log",
+          "href": "/blog/free-parent-communication-log-for-teachers",
+          "line": 122,
+          "depth": 60
+        },
+        {
+          "text": "IEP behavior documentation checklist",
+          "href": "/blog/iep-behavior-documentation-checklist",
+          "line": 139,
+          "depth": 71
+        },
+        {
+          "text": "Start documenting free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 165,
+          "depth": 86
+        },
+        {
+          "text": "teacher documentation log template",
+          "href": "/blog/teacher-documentation-log-template",
+          "line": 169,
+          "depth": 88
+        },
+        {
+          "text": "what to bring to a parent-teacher conference about behavior",
+          "href": "/blog/what-to-bring-to-parent-teacher-conference-about-behavior",
+          "line": 181,
+          "depth": 97
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "teacher-behavior-documentation-guide",
+      "title": "The Teacher's Complete Guide to Documenting Student Behavior",
+      "relatedPosts": [
+        "teacher-documentation-log-template",
+        "how-to-write-a-student-behavior-report",
+        "student-behavior-log-for-teachers"
+      ],
+      "links": [
+        {
+          "text": "The Student Behavior Log: What to Track, How to Track It, and Why It Actually Matters",
+          "href": "/blog/student-behavior-log-for-teachers",
+          "line": 52,
+          "depth": 20
+        },
+        {
+          "text": "The Only Teacher Documentation Log Template You Actually Need",
+          "href": "/blog/teacher-documentation-log-template",
+          "line": 54,
+          "depth": 26
+        },
+        {
+          "text": "Teacher Documentation Forms vs. Apps",
+          "href": "/blog/teacher-documentation-forms-vs-apps",
+          "line": 56,
+          "depth": 29
+        },
+        {
+          "text": "How to Track Student Behavior Data",
+          "href": "/blog/how-to-track-student-behavior-data",
+          "line": 66,
+          "depth": 35
+        },
+        {
+          "text": "How to Track Student Behavior in the Classroom",
+          "href": "/blog/how-to-track-student-behavior-in-the-classroom",
+          "line": 68,
+          "depth": 38
+        },
+        {
+          "text": "5 Student Behavior Patterns Teachers Should Never Ignore",
+          "href": "/blog/5-student-behavior-patterns-teachers-should-never-ignore",
+          "line": 70,
+          "depth": 41
+        },
+        {
+          "text": "How to Document Student Behavior as a Teacher",
+          "href": "/blog/how-to-document-student-behavior-as-a-teacher",
+          "line": 72,
+          "depth": 44
+        },
+        {
+          "text": "Digital Tools for Recording Student Incidents and Progress",
+          "href": "/blog/digital-tools-for-recording-student-incidents",
+          "line": 80,
+          "depth": 49
+        },
+        {
+          "text": "Student Observation Apps: What Actually Works",
+          "href": "/blog/best-student-observation-apps-for-teachers",
+          "line": 82,
+          "depth": 53
+        },
+        {
+          "text": "ShortHand",
+          "href": "/",
+          "line": 84,
+          "depth": 56
+        },
+        {
+          "text": "How to Document Student Behavior for IEP Meetings",
+          "href": "/blog/how-to-document-student-behavior-for-iep",
+          "line": 92,
+          "depth": 62
+        },
+        {
+          "text": "The IEP Behavior Documentation Checklist",
+          "href": "/blog/iep-behavior-documentation-checklist",
+          "line": 94,
+          "depth": 66
+        },
+        {
+          "text": "How to Write a Student Behavior Report",
+          "href": "/blog/how-to-write-a-student-behavior-report",
+          "line": 96,
+          "depth": 70
+        },
+        {
+          "text": "The Behavior Intervention Plan Template That Actually Works",
+          "href": "/blog/behavior-intervention-plan-template",
+          "line": 104,
+          "depth": 75
+        },
+        {
+          "text": "Surviving a Behavior Intervention Plan for Off-Task Behavior",
+          "href": "/blog/behavior-intervention-plan-for-off-task-behavior",
+          "line": 106,
+          "depth": 78
+        },
+        {
+          "text": "Behavior Intervention Plan vs. IEP",
+          "href": "/blog/behavior-intervention-plan-vs-iep",
+          "line": 108,
+          "depth": 82
+        },
+        {
+          "text": "ShortHand",
+          "href": "/",
+          "line": 122,
+          "depth": 93
+        },
+        {
+          "text": "Try ShortHand free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 124,
+          "depth": 96
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "teacher-burnout-solutions-that-actually-work",
+      "title": "Teacher Burnout Solutions That Actually Work",
+      "relatedPosts": [
+        "teacher-workload-survival-guide",
+        "5-apps-that-save-me-time",
+        "moving-beyond-friday-reporting"
+      ],
+      "links": [
+        {
+          "text": "getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 69,
+          "depth": 86
+        },
+        {
+          "text": "install page",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 76,
+          "depth": 93
+        },
+        {
+          "text": "blog",
+          "href": "/blog",
+          "line": 76,
+          "depth": 96
+        },
+        {
+          "text": "The Teacher's Survival Guide to Workload and Burnout",
+          "href": "/blog/teacher-workload-survival-guide",
+          "line": 81,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "teacher-documentation-forms-vs-apps",
+      "title": "Teacher Documentation Forms vs. Apps: What Actually Works",
+      "relatedPosts": [
+        "teacher-behavior-documentation-guide",
+        "teacher-documentation-log-template",
+        "how-to-write-a-student-behavior-report"
+      ],
+      "links": [
+        {
+          "text": "best behavior tracking apps for teachers in 2026",
+          "href": "/blog/best-behavior-tracking-apps-for-teachers-2026",
+          "line": 89,
+          "depth": 89
+        },
+        {
+          "text": "Try it free at getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 91,
+          "depth": 92
+        },
+        {
+          "text": "How to Document Student Behavior as a Teacher",
+          "href": "/blog/how-to-document-student-behavior-as-a-teacher",
+          "line": 96,
+          "depth": 93
+        },
+        {
+          "text": "The Only Teacher Documentation Log Template You Actually Need",
+          "href": "/blog/teacher-documentation-log-template",
+          "line": 97,
+          "depth": 95
+        },
+        {
+          "text": "IEP Behavior Documentation Checklist for Teachers",
+          "href": "/blog/iep-behavior-documentation-checklist",
+          "line": 98,
+          "depth": 96
+        },
+        {
+          "text": "How to Track Student Behavior Data",
+          "href": "/blog/how-to-track-student-behavior-data",
+          "line": 99,
+          "depth": 97
+        },
+        {
+          "text": "The Teacher's Complete Guide to Documenting Student Behavior",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 102,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "teacher-documentation-log-template",
+      "title": "The Only Teacher Documentation Log Template You Actually Need",
+      "relatedPosts": [
+        "teacher-behavior-documentation-guide",
+        "how-to-write-a-student-behavior-report",
+        "student-behavior-log-for-teachers"
+      ],
+      "links": [
+        {
+          "text": "how to document student behavior from day one",
+          "href": "/blog/how-to-document-student-behavior-from-day-one",
+          "line": 62,
+          "depth": 54
+        },
+        {
+          "text": "here is a simple format built specifically for that",
+          "href": "/blog/how-to-document-tier-2-interventions-for-mtss",
+          "line": 86,
+          "depth": 88
+        },
+        {
+          "text": "Try it free at getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 88,
+          "depth": 90
+        },
+        {
+          "text": "How to Document Student Behavior as a Teacher",
+          "href": "/blog/how-to-document-student-behavior-as-a-teacher",
+          "line": 93,
+          "depth": 92
+        },
+        {
+          "text": "Teacher Documentation Forms vs. Apps: What Actually Works",
+          "href": "/blog/teacher-documentation-forms-vs-apps",
+          "line": 94,
+          "depth": 93
+        },
+        {
+          "text": "Student Behavior Log for Teachers: What to Track and Why",
+          "href": "/blog/student-behavior-log-for-teachers",
+          "line": 95,
+          "depth": 94
+        },
+        {
+          "text": "How to Track Student Behavior Data",
+          "href": "/blog/how-to-track-student-behavior-data",
+          "line": 96,
+          "depth": 96
+        },
+        {
+          "text": "Why Summer School Is the Perfect Time to Build a Documentation System Before September",
+          "href": "/blog/summer-school-build-documentation-system-before-september",
+          "line": 97,
+          "depth": 97
+        },
+        {
+          "text": "The Teacher's Complete Guide to Documenting Student Behavior",
+          "href": "/blog/teacher-behavior-documentation-guide",
+          "line": 100,
+          "depth": 99
+        }
+      ],
+      "markers": [
+        {
+          "marker": "RESOURCEOFFERMARKER",
+          "depth": 50
+        }
+      ]
+    },
+    {
+      "slug": "teacher-introduction-letter-to-parents",
+      "title": "Teacher Introduction Letter to Parents: 4 Examples + In-Person Script",
+      "relatedPosts": [
+        "welcome-letter-to-parents-from-teacher",
+        "short-welcome-message-to-parents-from-teacher",
+        "teacher-parent-communication-guide"
+      ],
+      "links": [
+        {
+          "text": "welcome letter examples post",
+          "href": "/blog/welcome-letter-to-parents-from-teacher",
+          "line": 30,
+          "depth": 10
+        },
+        {
+          "text": "30 short welcome messages",
+          "href": "/blog/short-welcome-message-to-parents-from-teacher",
+          "line": 166,
+          "depth": 79
+        },
+        {
+          "text": "positive behavior email templates",
+          "href": "/blog/positive-behavior-email-to-parents-template",
+          "line": 180,
+          "depth": 88
+        },
+        {
+          "text": "teacher's complete guide to parent communication",
+          "href": "/blog/teacher-parent-communication-guide",
+          "line": 182,
+          "depth": 91
+        },
+        {
+          "text": "Try ShortHand free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 186,
+          "depth": 95
+        },
+        {
+          "text": "Welcome Letter Generator",
+          "href": "/back-to-school-toolkit",
+          "line": 188,
+          "depth": 97
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "teacher-parent-communication-guide",
+      "title": "The Teacher's Complete Guide to Parent Communication",
+      "relatedPosts": [
+        "sample-emails-to-parents-about-student-behavior",
+        "how-to-write-behavior-emails-to-parents",
+        "positive-behavior-email-to-parents-template"
+      ],
+      "links": [
+        {
+          "text": "5 Sample Emails to Parents About Student Behavior",
+          "href": "/blog/sample-emails-to-parents-about-student-behavior",
+          "line": 42,
+          "depth": 17
+        },
+        {
+          "text": "How to Write Behavior Emails to Parents",
+          "href": "/blog/how-to-write-behavior-emails-to-parents",
+          "line": 44,
+          "depth": 19
+        },
+        {
+          "text": "How to Tell Parents Their Child Is Disruptive",
+          "href": "/blog/how-to-tell-parents-child-is-disruptive",
+          "line": 46,
+          "depth": 22
+        },
+        {
+          "text": "The Ultimate Parent Phone Call Script for Teachers",
+          "href": "/blog/parent-phone-call-script",
+          "line": 56,
+          "depth": 28
+        },
+        {
+          "text": "How to Politely Tell Parents Their Child Is Misbehaving",
+          "href": "/blog/how-to-politely-tell-parents-child-is-misbehaving",
+          "line": 58,
+          "depth": 30
+        },
+        {
+          "text": "What to Do When Parents Don't Respond to Calls or Emails",
+          "href": "/blog/what-to-do-when-parents-dont-respond-to-calls",
+          "line": 70,
+          "depth": 38
+        },
+        {
+          "text": "What to Do When a Parent Says You Never Called",
+          "href": "/blog/what-to-do-when-parent-says-you-never-called",
+          "line": 82,
+          "depth": 46
+        },
+        {
+          "text": "How to Document Parent Contact as a Teacher",
+          "href": "/blog/how-to-document-parent-contact-as-a-teacher",
+          "line": 84,
+          "depth": 50
+        },
+        {
+          "text": "Free Parent Communication Log for Teachers",
+          "href": "/blog/free-parent-communication-log-for-teachers",
+          "line": 86,
+          "depth": 52
+        },
+        {
+          "text": "How to Prepare for a Parent-Teacher Conference",
+          "href": "/blog/how-to-prepare-for-parent-teacher-conference",
+          "line": 94,
+          "depth": 57
+        },
+        {
+          "text": "What to Say at a Parent-Teacher Conference",
+          "href": "/blog/what-to-say-at-parent-teacher-conference",
+          "line": 96,
+          "depth": 61
+        },
+        {
+          "text": "Parent-Teacher Conference Comments for Teachers",
+          "href": "/blog/parent-teacher-conference-comments-for-teachers",
+          "line": 98,
+          "depth": 64
+        },
+        {
+          "text": "What to Say at an IEP Meeting",
+          "href": "/blog/what-to-say-at-an-iep-meeting",
+          "line": 106,
+          "depth": 69
+        },
+        {
+          "text": "IEP Meeting Checklist for Teachers",
+          "href": "/blog/iep-meeting-checklist-for-teachers",
+          "line": 108,
+          "depth": 72
+        },
+        {
+          "text": "How to Document Parent Contact for an IEP",
+          "href": "/blog/how-to-document-parent-contact-for-iep",
+          "line": 110,
+          "depth": 75
+        },
+        {
+          "text": "Welcome Letter Generator",
+          "href": "/back-to-school-toolkit",
+          "line": 116,
+          "depth": 80
+        },
+        {
+          "text": "four real examples with notes on what makes each one work",
+          "href": "/blog/welcome-letter-to-parents-from-teacher",
+          "line": 116,
+          "depth": 81
+        },
+        {
+          "text": "30 short welcome messages ready to paste",
+          "href": "/blog/short-welcome-message-to-parents-from-teacher",
+          "line": 116,
+          "depth": 83
+        },
+        {
+          "text": "teacher introduction letter examples",
+          "href": "/blog/teacher-introduction-letter-to-parents",
+          "line": 116,
+          "depth": 85
+        },
+        {
+          "text": "ShortHand",
+          "href": "/",
+          "line": 124,
+          "depth": 92
+        },
+        {
+          "text": "Try ShortHand free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 126,
+          "depth": 96
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "teacher-workload-survival-guide",
+      "title": "The Teacher's Survival Guide to Workload and Burnout",
+      "relatedPosts": [
+        "teacher-burnout-solutions-that-actually-work",
+        "5-apps-that-save-me-time",
+        "moving-beyond-friday-reporting"
+      ],
+      "links": [
+        {
+          "text": "Teacher Burnout Solutions That Actually Work",
+          "href": "/blog/teacher-burnout-solutions-that-actually-work",
+          "line": 36,
+          "depth": 16
+        },
+        {
+          "text": "Classroom Management Without Yelling",
+          "href": "/blog/classroom-management-without-yelling",
+          "line": 46,
+          "depth": 31
+        },
+        {
+          "text": "How to Redirect Student Behavior Without Stopping the Whole Class",
+          "href": "/blog/how-to-redirect-student-behavior",
+          "line": 48,
+          "depth": 37
+        },
+        {
+          "text": "Moving Beyond the Friday Reporting Grind",
+          "href": "/blog/moving-beyond-friday-reporting",
+          "line": 56,
+          "depth": 44
+        },
+        {
+          "text": "The SGO Data Trap",
+          "href": "/blog/the-sgo-data-trap",
+          "line": 58,
+          "depth": 51
+        },
+        {
+          "text": "How to Simplify Parent Communication",
+          "href": "/blog/how-to-simplify-parent-communication",
+          "line": 66,
+          "depth": 59
+        },
+        {
+          "text": "The Fastest Way to Turn Behavior Notes Into Parent Messages",
+          "href": "/blog/turn-behavior-notes-into-parent-messages",
+          "line": 68,
+          "depth": 66
+        },
+        {
+          "text": "5 Apps That Actually Save Me Time",
+          "href": "/blog/5-apps-that-save-me-time",
+          "line": 76,
+          "depth": 75
+        },
+        {
+          "text": "ShortHand",
+          "href": "/",
+          "line": 86,
+          "depth": 88
+        },
+        {
+          "text": "Try ShortHand free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 88,
+          "depth": 92
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "the-sgo-data-trap",
+      "title": "The SGO Data Trap",
+      "relatedPosts": [
+        "teacher-behavior-documentation-guide",
+        "teacher-documentation-log-template",
+        "how-to-write-a-student-behavior-report"
+      ],
+      "links": [
+        {
+          "text": "Try ShortHand for free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 68,
+          "depth": 87
+        },
+        {
+          "text": "The Teacher's Survival Guide to Workload and Burnout",
+          "href": "/blog/teacher-workload-survival-guide",
+          "line": 77,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "turn-behavior-notes-into-parent-messages",
+      "title": "The Fastest Way to Turn Behavior Notes Into Parent Messages (Without Adding More Work to Your Day)",
+      "relatedPosts": [
+        "sample-emails-to-parents-about-student-behavior",
+        "teacher-parent-communication-guide",
+        "how-to-write-behavior-emails-to-parents"
+      ],
+      "links": [
+        {
+          "text": "ShortHand",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 45,
+          "depth": 43
+        },
+        {
+          "text": "how to write behavior emails to parents",
+          "href": "/blog/how-to-write-behavior-emails-to-parents",
+          "line": 71,
+          "depth": 77
+        },
+        {
+          "text": "Try ShortHand here",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 81,
+          "depth": 90
+        },
+        {
+          "text": "The Teacher's Survival Guide to Workload and Burnout",
+          "href": "/blog/teacher-workload-survival-guide",
+          "line": 90,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "welcome-letter-to-parents-from-teacher",
+      "title": "Welcome Letter to Parents From Teacher: 4 Examples + Free Template",
+      "relatedPosts": [
+        "short-welcome-message-to-parents-from-teacher",
+        "teacher-introduction-letter-to-parents",
+        "teacher-parent-communication-guide"
+      ],
+      "links": [
+        {
+          "text": "Welcome Letter Generator",
+          "href": "/back-to-school-toolkit",
+          "line": 36,
+          "depth": 7
+        },
+        {
+          "text": "30 short welcome messages for class apps and texts",
+          "href": "/blog/short-welcome-message-to-parents-from-teacher",
+          "line": 36,
+          "depth": 8
+        },
+        {
+          "text": "introduction letter examples for new and mid-year teachers",
+          "href": "/blog/teacher-introduction-letter-to-parents",
+          "line": 36,
+          "depth": 9
+        },
+        {
+          "text": "Welcome Letter Generator",
+          "href": "/back-to-school-toolkit",
+          "line": 143,
+          "depth": 54
+        },
+        {
+          "text": "documenting student behavior from day one",
+          "href": "/blog/how-to-document-student-behavior-from-day-one",
+          "line": 224,
+          "depth": 93
+        },
+        {
+          "text": "using ESY to build your documentation system",
+          "href": "/blog/summer-school-build-documentation-system-before-september",
+          "line": 224,
+          "depth": 95
+        },
+        {
+          "text": "teacher's complete guide to parent communication",
+          "href": "/blog/teacher-parent-communication-guide",
+          "line": 226,
+          "depth": 97
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "what-to-bring-to-parent-teacher-conference-about-behavior",
+      "title": "What to Bring to a Parent-Teacher Conference About Behavior",
+      "relatedPosts": [
+        "how-to-prepare-for-parent-teacher-conference",
+        "what-to-say-at-parent-teacher-conference",
+        "parent-teacher-conference-comments-for-teachers"
+      ],
+      "links": [
+        {
+          "text": "documentation",
+          "href": "/blog/how-to-document-student-behavior-from-day-one",
+          "line": 44,
+          "depth": 17
+        },
+        {
+          "text": "Start for free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 78,
+          "depth": 45
+        },
+        {
+          "text": "student behavior documentation",
+          "href": "/blog/how-to-document-student-behavior-from-day-one",
+          "line": 114,
+          "depth": 56
+        },
+        {
+          "text": "parent communication log",
+          "href": "/blog/free-parent-communication-log-for-teachers",
+          "line": 129,
+          "depth": 62
+        },
+        {
+          "text": "teacher documentation log template",
+          "href": "/blog/teacher-documentation-log-template",
+          "line": 204,
+          "depth": 89
+        },
+        {
+          "text": "student behavior documentation",
+          "href": "/blog/how-to-track-student-behavior-in-the-classroom",
+          "line": 212,
+          "depth": 94
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "what-to-do-when-parent-says-you-never-called",
+      "title": "What to Do When a Parent Says You Never Called Them",
+      "relatedPosts": [
+        "parent-phone-call-script",
+        "what-to-say-when-you-call-a-parent-about-behavior",
+        "parent-email-after-difficult-phone-call"
+      ],
+      "links": [
+        {
+          "text": "Try ShortHand free at getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 81,
+          "depth": 91
+        },
+        {
+          "text": "How to Document Parent Contact as a Teacher",
+          "href": "/blog/how-to-document-parent-contact-as-a-teacher",
+          "line": 85,
+          "depth": 94
+        },
+        {
+          "text": "The Ultimate Parent Phone Call Script for Teachers",
+          "href": "/blog/parent-phone-call-script",
+          "line": 85,
+          "depth": 96
+        },
+        {
+          "text": "The Teacher's Complete Guide to Parent Communication",
+          "href": "/blog/teacher-parent-communication-guide",
+          "line": 87,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "what-to-do-when-parents-dont-respond-to-calls",
+      "title": "What to Do When Parents Don't Respond to Your Calls or Emails",
+      "relatedPosts": [
+        "parent-phone-call-script",
+        "what-to-say-when-you-call-a-parent-about-behavior",
+        "parent-email-after-difficult-phone-call"
+      ],
+      "links": [
+        {
+          "text": "Try ShortHand free at getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 96,
+          "depth": 90
+        },
+        {
+          "text": "How to Document Parent Contact as a Teacher",
+          "href": "/blog/how-to-document-parent-contact-as-a-teacher",
+          "line": 100,
+          "depth": 93
+        },
+        {
+          "text": "What to Do When a Parent Says You Never Called Them",
+          "href": "/blog/what-to-do-when-parent-says-you-never-called",
+          "line": 100,
+          "depth": 95
+        },
+        {
+          "text": "The Ultimate Parent Phone Call Script for Teachers",
+          "href": "/blog/parent-phone-call-script",
+          "line": 100,
+          "depth": 97
+        },
+        {
+          "text": "The Teacher's Complete Guide to Parent Communication",
+          "href": "/blog/teacher-parent-communication-guide",
+          "line": 102,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "what-to-say-at-an-iep-meeting",
+      "title": "What to Say at an IEP Meeting: A Teacher's Script Guide",
+      "relatedPosts": [
+        "iep-meeting-notes-template",
+        "iep-meeting-checklist-for-teachers",
+        "how-to-document-student-behavior-for-iep"
+      ],
+      "links": [
+        {
+          "text": "IEP meeting checklist for teachers",
+          "href": "/blog/iep-meeting-checklist-for-teachers",
+          "line": 59,
+          "depth": 66
+        },
+        {
+          "text": "IEP meeting notes template",
+          "href": "/blog/iep-meeting-notes-template",
+          "line": 75,
+          "depth": 85
+        },
+        {
+          "text": "ShortHand",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 77,
+          "depth": 89
+        },
+        {
+          "text": "The Teacher's Complete Guide to Parent Communication",
+          "href": "/blog/teacher-parent-communication-guide",
+          "line": 83,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "what-to-say-at-parent-teacher-conference",
+      "title": "What to Say at a Parent Teacher Conference (From the Teacher's Side)",
+      "relatedPosts": [
+        "what-to-bring-to-parent-teacher-conference-about-behavior",
+        "how-to-prepare-for-parent-teacher-conference",
+        "parent-teacher-conference-comments-for-teachers"
+      ],
+      "links": [
+        {
+          "text": "how to prepare for a parent teacher conference",
+          "href": "/blog/how-to-prepare-for-parent-teacher-conference",
+          "line": 19,
+          "depth": 16
+        },
+        {
+          "text": "getshorthandapp.com",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 83,
+          "depth": 92
+        },
+        {
+          "text": "How to Prepare for a Parent Teacher Conference",
+          "href": "/blog/how-to-prepare-for-parent-teacher-conference",
+          "line": 87,
+          "depth": 93
+        },
+        {
+          "text": "Parent Teacher Conference Comments for Every Type of Student",
+          "href": "/blog/parent-teacher-conference-comments-for-teachers",
+          "line": 87,
+          "depth": 95
+        },
+        {
+          "text": "The Ultimate Parent Phone Call Script for Teachers",
+          "href": "/blog/parent-phone-call-script",
+          "line": 87,
+          "depth": 97
+        },
+        {
+          "text": "The Teacher's Complete Guide to Parent Communication",
+          "href": "/blog/teacher-parent-communication-guide",
+          "line": 89,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "what-to-say-when-you-call-a-parent-about-behavior",
+      "title": "What to Say When You Call a Parent About Behavior (Scripts That Work)",
+      "relatedPosts": [
+        "parent-phone-call-script",
+        "parent-email-after-difficult-phone-call",
+        "what-to-do-when-parents-dont-respond-to-calls"
+      ],
+      "links": [
+        {
+          "text": "The Ultimate Parent Phone Call Script for Teachers",
+          "href": "/blog/parent-phone-call-script",
+          "line": 123,
+          "depth": 97
+        },
+        {
+          "text": "The Teacher's Complete Guide to Parent Communication",
+          "href": "/blog/teacher-parent-communication-guide",
+          "line": 125,
+          "depth": 98
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "why-im-building-shorthand",
+      "title": "Why I'm Building an App While Teaching Full-Time (Because My Memory is Shot)",
+      "relatedPosts": [
+        "teacher-workload-survival-guide",
+        "teacher-burnout-solutions-that-actually-work",
+        "5-apps-that-save-me-time"
+      ],
+      "links": [
+        {
+          "text": "Try ShortHand for free",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 80,
+          "depth": 95
+        }
+      ],
+      "markers": []
+    },
+    {
+      "slug": "why-teachers-are-switching-from-classdojo-to-shorthand",
+      "title": "Why Teachers Are Switching from ClassDojo to ShortHand in 2026",
+      "relatedPosts": [
+        "best-classdojo-alternatives-2026",
+        "best-behavior-tracking-apps-for-teachers-2026",
+        "classdojo-vs-seesaw-2026"
+      ],
+      "links": [
+        {
+          "text": "what changes when you're documenting behavior for middle and high schoolers",
+          "href": "/classdojo-alternative",
+          "line": 47,
+          "depth": 25
+        },
+        {
+          "text": "ShortHand",
+          "href": "https://app.getshorthandapp.com?demo=true",
+          "line": 79,
+          "depth": 58
+        },
+        {
+          "text": "Free parent email templates for teachers",
+          "href": "/blog/free-parent-email-templates-for-teachers",
+          "line": 107,
+          "depth": 90
+        },
+        {
+          "text": "7 reasons you're Googling ClassDojo alternatives",
+          "href": "/blog/7-reasons-classdojo-alternatives",
+          "line": 107,
+          "depth": 91
+        },
+        {
+          "text": "Best ClassDojo alternatives in 2026, ranked",
+          "href": "/blog/best-classdojo-alternatives-2026",
+          "line": 107,
+          "depth": 93
+        },
+        {
+          "text": "ClassDojo vs Seesaw compared",
+          "href": "/blog/classdojo-vs-seesaw-2026",
+          "line": 107,
+          "depth": 94
+        },
+        {
+          "text": "ShortHand vs ClassDojo: An Honest Comparison",
+          "href": "/blog/classdojo-alternative",
+          "line": 114,
+          "depth": 99
+        }
+      ],
+      "markers": []
+    }
+  ]
+}

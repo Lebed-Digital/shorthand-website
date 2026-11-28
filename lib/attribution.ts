@@ -19,7 +19,8 @@ function utmSet(params: URLSearchParams): URLSearchParams | null {
     const value = params.get(key);
     if (value) set.set(key, value);
   }
-  return set.size ? set : null;
+  // toString, not .size: Safari before 17 has no URLSearchParams.size.
+  return set.toString() ? set : null;
 }
 
 export function withAttribution(href: string, pathname: string, search: string, stored: string | null = null): string {
@@ -43,31 +44,37 @@ export function withAttribution(href: string, pathname: string, search: string, 
   return url.toString();
 }
 
-// Browser only. Saves the first UTM set this tab sees (sessionStorage, so it
-// ends with the tab, like the app's own copy) and returns the saved set as a
-// query string. Never overwrites. Storage blocked: returns null, and
-// withAttribution falls back to the current page's UTMs.
-export function rememberUtm(search: string): string | null {
+function storedUtm(): string | null {
   try {
-    const saved = sessionStorage.getItem(STORAGE_KEY);
-    if (saved) return saved;
-    const set = utmSet(new URLSearchParams(search));
-    if (!set) return null;
-    sessionStorage.setItem(STORAGE_KEY, set.toString());
-    return set.toString();
+    return sessionStorage.getItem(STORAGE_KEY);
   } catch {
     return null;
   }
 }
 
-// Browser only: withAttribution for the current page and tab.
-export function attributedHref(href: string): string {
-  const { pathname, search } = window.location;
-  return withAttribution(href, pathname, search, rememberUtm(search));
+// Browser only, called by components/UtmMemory.tsx on every page. Saves the
+// first UTM set this tab sees (sessionStorage, so it ends with the tab, like
+// the app's own copy). Never overwrites. Storage blocked: nothing is saved,
+// and withAttribution falls back to the current page's UTMs.
+export function rememberUtm(search: string): void {
+  try {
+    const set = utmSet(new URLSearchParams(search));
+    if (set && !sessionStorage.getItem(STORAGE_KEY)) sessionStorage.setItem(STORAGE_KEY, set.toString());
+  } catch {
+    // Storage unavailable: best effort only.
+  }
 }
 
-// Ctrl/Cmd/Shift/Alt-click or a non-primary button: the browser opens the
-// link elsewhere, so a click handler must not cancel it and navigate this tab.
-export function opensElsewhere(e: { metaKey: boolean; ctrlKey: boolean; shiftKey: boolean; altKey: boolean; button: number }): boolean {
-  return e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0;
+// Browser only, read-only (safe during render): withAttribution for the
+// current page and tab.
+export function attributedHref(href: string): string {
+  const { pathname, search } = window.location;
+  return withAttribution(href, pathname, search, storedUtm());
+}
+
+// Ctrl/Cmd/Shift-click: the browser opens the link in a new tab or window, so
+// a click handler must not cancel it and navigate this tab. (Middle clicks
+// never reach onClick; Alt-click is a download in Chrome, so it is not here.)
+export function opensElsewhere(e: { metaKey: boolean; ctrlKey: boolean; shiftKey: boolean; button: number }): boolean {
+  return e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0;
 }
