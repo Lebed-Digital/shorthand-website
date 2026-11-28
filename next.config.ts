@@ -81,6 +81,11 @@ const nextConfig: NextConfig = {
         permanent: false,
       },
       {
+        source: '/th',
+        destination: 'https://app.getshorthandapp.com?demo=true&utm_source=threads&utm_medium=organic_social&utm_campaign=guided_demo',
+        permanent: false,
+      },
+      {
         source: '/sub',
         destination: 'https://app.getshorthandapp.com?demo=true&utm_source=substack&utm_medium=organic_social&utm_campaign=guided_demo',
         permanent: false,
