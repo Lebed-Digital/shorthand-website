@@ -1,6 +1,7 @@
 'use client';
 import { useState } from 'react';
 import Link from 'next/link';
+import AppLink from './AppLink';
 import { Menu, X } from 'lucide-react';
 import AnimatedLogo from './AnimatedLogo';
 import { fireCtaClick } from '../lib/gtag';
@@ -34,11 +35,11 @@ export default function BlogNav({ showLibraryCta }: { showLibraryCta: boolean })
         <div className="nav-right">
           {showLibraryCta ? (
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-              <Link href="https://app.getshorthandapp.com?demo=true" className="nav-link">Get ShortHand</Link>
+              <AppLink href="https://app.getshorthandapp.com?demo=true" className="nav-link">Get ShortHand</AppLink>
               <Link href="/report-card-comment-library" className="btn-primary" onClick={trackLibraryNav}>Comment library: $4.99</Link>
             </div>
           ) : (
-            <Link href="https://app.getshorthandapp.com?demo=true" className="btn-primary">Get ShortHand</Link>
+            <AppLink href="https://app.getshorthandapp.com?demo=true" className="btn-primary">Get ShortHand</AppLink>
           )}
           <button type="button" className="nav-hamburger" onClick={() => setMenuOpen(o => !o)} aria-label="Menu" aria-expanded={menuOpen} aria-controls="blog-mobile-menu">
             {menuOpen ? <X size={22} /> : <Menu size={22} />}
@@ -55,7 +56,7 @@ export default function BlogNav({ showLibraryCta }: { showLibraryCta: boolean })
           {showLibraryCta && (
             <Link href="/report-card-comment-library" className="nav-mobile-link" onClick={trackLibraryNav}>Comment library: $4.99</Link>
           )}
-          <Link href="https://app.getshorthandapp.com?demo=true" className="nav-mobile-link nav-mobile-cta">Get ShortHand →</Link>
+          <AppLink href="https://app.getshorthandapp.com?demo=true" className="nav-mobile-link nav-mobile-cta">Get ShortHand →</AppLink>
         </div>
       )}
     </nav>

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import AppLink from '../../components/AppLink';
 import Footer from '../../components/Footer';
 import CopyEmail from './CopyEmail';
 
@@ -47,7 +48,7 @@ export default function ForSchoolsPage() {
               <span style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '1.2rem', color: 'var(--text)' }}>ShortHand</span>
             </Link>
           </div>
-          <Link href="https://app.getshorthandapp.com?demo=true" className="btn-primary">Try Free</Link>
+          <AppLink href="https://app.getshorthandapp.com?demo=true" className="btn-primary">Try Free</AppLink>
         </div>
       </nav>
       <main>

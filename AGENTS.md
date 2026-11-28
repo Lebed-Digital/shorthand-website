@@ -12,6 +12,9 @@ Check the `redirects()` block in `next.config.ts` first. Social shortlinks live 
 
 If the word is taken and you want the real page, retire or rename the redirect in the same PR. These are all `permanent: false` so browsers have not cached them hard and repointing is safe. Shortlinks get printed in social video descriptions, so if one is already published, prefer moving the shortlink to a new word over silently breaking it: check with Greg on which are live.
 
+## Links to the app carry first-touch attribution
+A new link to `app.getshorthandapp.com` uses `TrackedLink` (with GA4 click tracking) or `AppLink` (without), never a bare `<a>` or `<Link>`. Both render the URL from `lib/attribution.ts`, which adds `lp` and the tab's first UTM set so social bio-link visitors stay attributed through signup. Details: `docs/funnel-decisions.md`, "Social bio links land on the homepage".
+
 ## Stale branch safety — critical
 Before merging any PR that is not freshly based on current `main`, verify it does not remove or revert changes already merged after the branch was created. If stale, update it or recreate the change from current `main` before merging.
 

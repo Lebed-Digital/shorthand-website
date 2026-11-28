@@ -1,7 +1,8 @@
 'use client';
 
+import { useEffect, useRef } from 'react';
 import { fireCtaClick } from '../lib/gtag';
-import { withAttribution } from '../lib/attribution';
+import { attributedHref, opensElsewhere } from '../lib/attribution';
 
 interface TrackedBlogContentProps {
   html: string;
@@ -14,6 +15,16 @@ interface TrackedBlogContentProps {
 // and links are completely unaffected: a plain markdown `[text](url)` has
 // neither attribute and this handler no-ops for it.
 export default function TrackedBlogContent({ html, className }: TrackedBlogContentProps) {
+  const ref = useRef<HTMLDivElement>(null);
+
+  // Put the attribution on the app links themselves, so long-press, "Copy
+  // link" and new-tab opens carry it too (see lib/useAttributedHref.ts).
+  useEffect(() => {
+    ref.current?.querySelectorAll<HTMLAnchorElement>('a[href^="https://app.getshorthandapp.com"]').forEach((a) => {
+      a.href = attributedHref(a.href);
+    });
+  }, [html]);
+
   function handleClick(e: React.MouseEvent<HTMLDivElement>) {
     const anchor = (e.target as HTMLElement).closest('a[data-cta-source]');
     if (!anchor || !(anchor instanceof HTMLAnchorElement)) return;
@@ -22,8 +33,12 @@ export default function TrackedBlogContent({ html, className }: TrackedBlogConte
     const ctaDestination = anchor.dataset.ctaDestination;
     if (!ctaSource || !ctaDestination) return;
 
+    const destination = attributedHref(anchor.href);
+    if (opensElsewhere(e)) {
+      fireCtaClick({ cta_source: ctaSource, cta_destination: ctaDestination, link_url: destination });
+      return;
+    }
     e.preventDefault();
-    const destination = withAttribution(anchor.href, window.location.pathname, window.location.search);
     fireCtaClick({
       cta_source: ctaSource,
       cta_destination: ctaDestination,
@@ -34,6 +49,6 @@ export default function TrackedBlogContent({ html, className }: TrackedBlogConte
   }
 
   return (
-    <div className={className} onClick={handleClick} dangerouslySetInnerHTML={{ __html: html }} />
+    <div ref={ref} className={className} onClick={handleClick} dangerouslySetInnerHTML={{ __html: html }} />
   );
 }

@@ -72,6 +72,18 @@ This does not change CTA destinations or the demo-first/signup-first split above
 >
 > **Update 2026-11-03 (source check only, not tested live): "by construction" is no longer literally true, but the gap above is still almost entirely open.** Since PR [#93](https://github.com/Lebed-Digital/shorthand-website/pull/93) (2026-09-16), `components/TrackedBlogContent.tsx` renders post bodies with a delegated click handler that runs `withAttribution()` on any in-body link carrying `data-cta-source`. Those attributes are injected only by `addInlineCtaTracking()` in `lib/posts.ts`, from a hardcoded per-slug list. Today that list covers exactly **2 app-bound links** (the "Try ShortHand free" link in `short-welcome-message-to-parents-from-teacher` and in `teacher-introduction-letter-to-parents`); its other entries point at `/back-to-school-toolkit`, which `withAttribution()` leaves unchanged. Every other in-body `app.getshorthandapp.com?demo=true` link is still a plain `<a>` with no `lp`/UTM. The coverage decision above remains unmade.
 
+### Social bio links land on the homepage (2026-11-28, PR #204)
+
+`/ig`, `/tt`, `/yt`, `/fb` and `/th` now redirect to `/?utm_source=<instagram|tiktok|youtube|facebook|threads>&utm_medium=organic_social&utm_campaign=bio_link` instead of straight into the demo (`utm_campaign=guided_demo` before). Reason: most of these visitors come from teacher humor videos and may know nothing about ShortHand, so they meet the product before the demo. `/sub`, `/x`, `/li` and every other redirect are unchanged and still go to the demo with `guided_demo`. Read `bio_link` vs `guided_demo` signups as before and after the switch.
+
+How the tags survive from the homepage to signup:
+- `components/UtmMemory.tsx` (in `app/layout.tsx`) saves the first UTM set the tab arrives with in sessionStorage (`sh_first_touch_utm`, cleared with the tab, never overwritten). Campaign tags only, nothing personal.
+- `withAttribution()` precedence, as one set, never mixed: UTMs already on the href, then that stored first-touch set, then the current page's. So a visitor who lands from `/ig` and later opens a `/behavior` link in the same tab still signs up as `instagram`. `lp` is still the page the visitor clicks from.
+- The attributed URL is rendered on the link itself after hydration (`lib/useAttributedHref.ts`), so long-press, "Copy link" and Ctrl/Cmd-click carry it too. Ctrl/Cmd/Shift/middle clicks now open natively (before, the tracked click paths cancelled them and navigated the same tab) and still send one GA4 `cta_click`. No new analytics events; PostHog code is unchanged (the website already tags each visit with its entry UTMs).
+- Covered: `TrackedLink` (homepage, feature pages, pricing, Quick Grid, workflow bridge), every app link inside post bodies rendered by `TrackedBlogContent` (posts with no inline block marker), the free tool's "Try ShortHand free", and `AppLink` for the plain links in `BlogNav`, `/about`, `/blog` and `/for-schools`. Not covered: in-body links in posts that split around a workflow bridge, resource offer, PDF gate, library or ClassDojo block (`app/blog/[slug]/page.tsx` renders those chunks as plain HTML), the remaining plain links (`/install`, `/not-found`, legal pages), `SignInLink` (sign-in, not acquisition), and `/auth/confirmed` (deliberately untouched).
+- The app side is unchanged: it reads the URL at mount and freezes the row at signup (see the section above).
+- Known gaps, accepted: a different device or a later tab, and App Store / Google Play installs.
+
 ### Applied as of 2026-06-17 (original)
 - Shared blog bottom CTA (`app/blog/[slug]/page.tsx`) — updated to app signup URL
 - All inline blog post links (`posts/*.md`, 56 files) — updated to app signup URL
