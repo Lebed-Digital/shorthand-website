@@ -4,13 +4,12 @@ import { fireCtaClick } from '../lib/gtag';
 
 const LIBRARY_HREF = '/report-card-comment-library';
 
-// What a blog post may say about the paid library. Built on the server from
+// What a blog post may say about the library. Built on the server from
 // lib/report-card-teaser.ts and passed down, so a count or a section name is
 // never typed into copy here and cannot go stale. Numbers and labels only:
 // comment text never reaches these components.
 export interface LibraryFacts {
   totalCount: number;
-  freeCount: number;
   sections: string[];
 }
 
@@ -39,8 +38,8 @@ function trackAndGo(sourceSlug: string, destination: string) {
 
 // One sentence under a post's subtitle, set like the article and not boxed.
 // It is the only library mention every reader of the post is sure to see, so
-// it says the three things that matter: what is different, that trying it is
-// free, and what the full set costs.
+// it says what is different and that it is free. The wording says "free",
+// never "free forever", and makes no claim about how long it stays free.
 export function LibraryCtaLine({ sourceSlug, library }: { sourceSlug: string; library: LibraryFacts }) {
   return (
     <p
@@ -61,8 +60,8 @@ export function LibraryCtaLine({ sourceSlug, library }: { sourceSlug: string; li
       >
         Report Card Comment Library
       </a>{' '}
-      fills in each student&rsquo;s name for you and lets you search {library.totalCount} comments. Try{' '}
-      {library.freeCount} free with no sign-up. The full set is $4.99 once.
+      fills in each student&rsquo;s name for you and lets you search {library.totalCount} comments. Free, no
+      sign-up.
     </p>
   );
 }
@@ -84,10 +83,9 @@ interface LibraryCtaBlockProps {
 // not library size, because a count competes with the free comments the reader
 // is already looking at. That still holds: the count is the last line of the
 // comparison, not the first. 2026-10-08: the block now states the difference
-// between the free page and the paid library side by side, and the button
-// offers the free sample. The paywall has been a working sample since
-// 2026-09-12 (search, filters, name fill and copy on real comments, no
-// sign-up), and the old block never said so: it read as a link to a checkout.
+// between the free page and the library side by side. 2026-12: the library
+// is free (plans/rccl-free-library-2026-11-29.md), so the price lines are gone
+// and the button opens the full library.
 //
 // Every capability named below is real in LibraryClient.tsx: keyword search
 // across all comments, tone and grade band filters, one-click copy, and name
@@ -124,7 +122,7 @@ export default function LibraryCtaBlock({ sourceSlug, placement, intro, library,
           >
             <div style={columnStyle(false)}>
               <p style={columnLabelStyle}>
-                This page <span style={tagStyle(false)}>Free</span>
+                This page <span style={tagStyle(false)}>Quick reference</span>
               </p>
               <ul style={listStyle}>
                 <li style={itemStyle}>Scroll the list to find one that fits</li>
@@ -134,7 +132,7 @@ export default function LibraryCtaBlock({ sourceSlug, placement, intro, library,
             </div>
             <div style={columnStyle(true)}>
               <p style={columnLabelStyle}>
-                The library <span style={tagStyle(true)}>$4.99 once</span>
+                The library <span style={tagStyle(true)}>Interactive tool</span>
               </p>
               <ul style={listStyle}>
                 <li style={itemStyle}>Type the name once and it fills into every comment</li>
@@ -166,11 +164,11 @@ export default function LibraryCtaBlock({ sourceSlug, placement, intro, library,
             textDecoration: 'none',
           }}
         >
-          Try {library.freeCount} comments free
+          Open the free library
         </a>
       </p>
       <p style={{ margin: '0.6rem 0 0', fontSize: '0.9rem', color: 'var(--text-dim)' }}>
-        No sign-up to try it. All {library.totalCount} comments are a one-time $4.99, no subscription.
+        Free, no sign-up.
       </p>
     </div>
   );

@@ -43,7 +43,7 @@ Demo: no account required, opens the app with sample students to explore on your
 - [About the Creator](https://getshorthandapp.com/about): Gregory Lebed's background as a teacher and former RBT, and why he built ShortHand
 - [Free Teacher Resources](https://getshorthandapp.com/resources): Printable classroom documentation and intervention resources
 - [ClassDojo Alternative](https://getshorthandapp.com/classdojo-alternative): Private behavior notes and documentation for middle and high school teachers
-- [Report Card Comment Library](https://getshorthandapp.com/report-card-comment-library): Ready-to-use report card comments for Pre-K through grade 5, with a free sample; the full library is a one-time $4.99
+- [Report Card Comment Library](https://getshorthandapp.com/report-card-comment-library): Ready-to-use report card comments for Pre-K through grade 5, free, no sign-up
 - [Pricing](https://getshorthandapp.com/pricing): What the free plan (no time limit) includes and what Pro adds, with trial and cancellation answers
 - [For Schools](https://getshorthandapp.com/for-schools): How ShortHand handles student data, parent communication, and AI, for district IT and privacy review
 - [Press & Mentions](https://getshorthandapp.com/press): Where ShortHand has been featured and listed, including Tech & Learning, Capterra, Software Advice, and GetApp

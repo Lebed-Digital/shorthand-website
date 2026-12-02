@@ -36,7 +36,7 @@ export default function BlogNav({ showLibraryCta }: { showLibraryCta: boolean })
           {showLibraryCta ? (
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
               <AppLink href="https://app.getshorthandapp.com?demo=true" className="nav-link">Get ShortHand</AppLink>
-              <Link href="/report-card-comment-library" className="btn-primary" onClick={trackLibraryNav}>Comment library: $4.99</Link>
+              <Link href="/report-card-comment-library" className="btn-primary" onClick={trackLibraryNav}>Free comment library</Link>
             </div>
           ) : (
             <AppLink href="https://app.getshorthandapp.com?demo=true" className="btn-primary">Get ShortHand</AppLink>
@@ -54,7 +54,7 @@ export default function BlogNav({ showLibraryCta }: { showLibraryCta: boolean })
           <Link href="/tools" className="nav-mobile-link">Tools</Link>
           <Link href="/resources" className="nav-mobile-link">Resources</Link>
           {showLibraryCta && (
-            <Link href="/report-card-comment-library" className="nav-mobile-link" onClick={trackLibraryNav}>Comment library: $4.99</Link>
+            <Link href="/report-card-comment-library" className="nav-mobile-link" onClick={trackLibraryNav}>Free comment library</Link>
           )}
           <AppLink href="https://app.getshorthandapp.com?demo=true" className="nav-mobile-link nav-mobile-cta">Get ShortHand →</AppLink>
         </div>
