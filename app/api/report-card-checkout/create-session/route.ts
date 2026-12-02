@@ -4,7 +4,22 @@ import { getStripeClient, getSiteUrl } from '@/lib/stripe';
 // nodejs, not edge: the stripe SDK's default HTTP client assumes Node APIs.
 export const runtime = 'nodejs';
 
+// The library has been free since 2026-12 (plans/rccl-free-library-2026-11-29.md),
+// so no new Stripe session may be created. The body below stays so reopening the
+// paid path is a one-line change. This check runs BEFORE the rate limit on
+// purpose: verify-session shares the 'report-card-checkout' limiter, and calls
+// to this closed route must not use up the budget an in-flight buyer needs on
+// the success page.
+const PURCHASES_OPEN = false;
+
 export async function POST(req: Request): Promise<Response> {
+  if (!PURCHASES_OPEN) {
+    return Response.json(
+      { error: { message: 'The library is free now. Refresh the page.' } },
+      { status: 410 }
+    );
+  }
+
   const rl = await checkRateLimit(req, 'report-card-checkout');
   if (rl.blocked) return rl.response!;
 

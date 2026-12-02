@@ -142,11 +142,11 @@ export default function ToolsPage() {
         ))}
 
         {/* Deliberately not in the `tools` array above: that list is the free
-            tools, and this one is paid. Placed after them so the free tools stay
+            tools, and this one is a separate product (free since 2026-12). Placed after them so the tools stay
             the page's first answer. */}
         <div style={{ background: '#f0fdfa', borderRadius: 16, padding: 24, marginBottom: 12, boxShadow: '0 1px 3px rgba(23,45,41,0.12)', borderLeft: '4px solid var(--teal)' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8 }}>
-            <span style={{ fontSize: 11, fontWeight: 700, color: 'var(--teal)', textTransform: 'uppercase', letterSpacing: '0.08em' }}>$4.99 one-time</span>
+            <span style={{ fontSize: 11, fontWeight: 700, color: 'var(--teal)', textTransform: 'uppercase', letterSpacing: '0.08em' }}>Free</span>
           </div>
           <h2 style={{ fontSize: 17, fontWeight: 700, color: '#0f172a', margin: '0 0 8px', lineHeight: 1.3 }}>Report Card Comment Library</h2>
           <p style={{ fontSize: 14, color: '#334155', margin: '0 0 16px', lineHeight: 1.6 }}>
@@ -160,7 +160,7 @@ export default function ToolsPage() {
             See the library &rarr;
           </Link>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 16px', marginTop: 12 }}>
-            {['Try a free sample first', 'No sign-up to buy', 'One-time, no subscription'].map((signal) => (
+            {['374 comments', 'No sign-up'].map((signal) => (
               <span key={signal} style={{ fontSize: 12, color: '#334155', display: 'flex', alignItems: 'center', gap: 4 }}>
                 <span style={{ color: 'var(--teal)', fontWeight: 700 }}>&#10003;</span> {signal}
               </span>

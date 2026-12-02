@@ -91,11 +91,11 @@ const LIBRARY_CTA_INTROS: Record<string, string> = {
 // library" comparison, and a block at the end of the post.
 const LIBRARY_CTA_SHORT_ONLY = new Set(['free-report-card-comment-generator', 'report-card-comments-guide']);
 
-// What the library CTAs quote, read from the same server-only module the
-// paywall uses. Counts and section names only cross to the client components.
+// What the library CTAs quote, read from the library's server-only module.
+// Counts and section names only cross to the client components.
 const LIBRARY_FACTS: LibraryFacts = (() => {
-  const { totalCount, freeCount, sections } = getFreeSliceData();
-  return { totalCount, freeCount, sections: sections.map((s) => s.label) };
+  const { totalCount, sections } = getFreeSliceData();
+  return { totalCount, sections: sections.map((s) => s.label) };
 })();
 
 // A post body that already links the library in its own words (the
@@ -392,6 +392,27 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
               placement="report-card-library-end"
               intro="Still have most of your class to write?"
               library={LIBRARY_FACTS}
+            />
+          </div>
+        )}
+
+        {/* Every report-card post (plans/rccl-free-library-2026-11-29.md, Step
+            4B): the library is free, so this is the ShortHand ask. Copy makes
+            no plan, price or trial claim, and does not claim ShortHand writes
+            report card comments. */}
+        {libraryIntro && (
+          <div className="blog-content">
+            <BlogWorkflowBridge
+              title="Make next term's report cards easier"
+              description="The comments above work best when you remember what each student actually did. That is the part ShortHand is for."
+              steps={[
+                'Log a quick note when something happens',
+                "Keep each student's moments in one place",
+                'Look back at real examples when report cards come around',
+              ]}
+              ctaCopy="Try the ShortHand demo"
+              trackingLabel="report-card-shorthand-bridge"
+              sourceSlug={slug}
             />
           </div>
         )}

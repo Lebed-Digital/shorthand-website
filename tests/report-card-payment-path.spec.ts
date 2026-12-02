@@ -1,10 +1,12 @@
 import { test, expect, type Page } from '@playwright/test';
 
 /**
- * Payment-path contracts for the Report Card Comment Library.
+ * Payment-path contracts for the Report Card Comment Library. Purchases are
+ * closed (the library is free); what remains is the 410 on create-session and
+ * the success and restore pages, which stay live for in-flight checkouts.
  *
- * NO REAL STRIPE CHARGES. Every test here intercepts the two server routes
- * that would talk to Stripe (`create-session`, `verify-session`) and serves a
+ * NO REAL STRIPE CHARGES. The browser tests intercept the server route
+ * that would talk to Stripe (`verify-session`) and serve a
  * fixture. Nothing navigates to Stripe's hosted checkout, so none of these
  * tests depend on Stripe's UI, which would be brittle and slow.
  *
@@ -40,28 +42,6 @@ function eventsNamed(captured: GtagCall[], name: string): Record<string, unknown
   return captured.filter((c) => c[0] === 'event' && c[1] === name).map((c) => c[2]);
 }
 
-/**
- * Stubs create-session so the browser never leaves for Stripe. Returns the
- * request payloads observed, so a test can assert the CTA actually called it.
- */
-async function stubCreateSession(
-  page: Page,
-  respond: { status?: number; body?: unknown } = {}
-): Promise<{ calls: number }> {
-  const state = { calls: 0 };
-  await page.route('**/api/report-card-checkout/create-session', async (route) => {
-    state.calls += 1;
-    await route.fulfill({
-      status: respond.status ?? 200,
-      contentType: 'application/json',
-      // A relative URL keeps the browser on localhost instead of navigating to
-      // Stripe. The redirect target itself is not what these tests are about.
-      body: JSON.stringify(respond.body ?? { url: `${LIBRARY}?stubbed-checkout=1` }),
-    });
-  });
-  return state;
-}
-
 async function stubVerifySession(
   page: Page,
   respond: { status?: number; body: unknown }
@@ -79,110 +59,17 @@ async function stubVerifySession(
 }
 
 // ---------------------------------------------------------------------------
-// Checkout initiation
+// Checkout is closed: the library is free (plans/rccl-free-library-2026-11-29.md)
 // ---------------------------------------------------------------------------
 
-test('purchase CTA calls create-session and fires begin_checkout with product context', async ({
-  page,
-}) => {
-  const captured = await captureEvents(page);
-  const createSession = await stubCreateSession(page);
-
-  await page.goto(LIBRARY);
-  await page.getByRole('button', { name: /get the full library/i }).click();
-
-  await expect.poll(() => createSession.calls).toBe(1);
-
-  await expect.poll(() => eventsNamed(captured, 'begin_checkout').length).toBe(1);
-  const events = eventsNamed(captured, 'begin_checkout');
-  expect(events[0].product_key).toBe('report-card-comment-library');
-  expect(events[0].value).toBe(4.99);
-  expect(events[0].currency).toBe('USD');
-  expect(events[0].cta_source).toBe('paywall-hero');
-});
-
-test('the bottom CTA reports a distinct source so the two buttons can be compared', async ({
-  page,
-}) => {
-  const captured = await captureEvents(page);
-  await stubCreateSession(page);
-
-  await page.goto(LIBRARY);
-  await page.getByRole('button', { name: /get all .* comments for \$4\.99/i }).click();
-
-  await expect.poll(() => eventsNamed(captured, 'begin_checkout').length).toBe(1);
-  expect(eventsNamed(captured, 'begin_checkout')[0].cta_source).toBe('paywall-bottom');
-});
-
-test('the buy strip under the sample filters starts checkout with its own source', async ({
-  page,
-}) => {
-  const captured = await captureEvents(page);
-  const createSession = await stubCreateSession(page);
-
-  await page.goto(LIBRARY);
-  await expect(page.getByText('$4.99 one-time purchase, no subscription.')).toBeVisible();
-  await page.getByRole('button', { name: /unlock all \d+ comments/i }).click();
-
-  await expect.poll(() => createSession.calls).toBe(1);
-  await expect.poll(() => eventsNamed(captured, 'begin_checkout').length).toBe(1);
-  expect(eventsNamed(captured, 'begin_checkout')[0].cta_source).toBe('paywall-sample');
-});
-
-test('a checkout error shows beside the button that was used, not further down the page', async ({
-  page,
-}) => {
-  await stubCreateSession(page, {
-    status: 500,
-    body: { error: { message: 'Could not start checkout. Please try again.' } },
-  });
-
-  await page.goto(LIBRARY);
-  await page.getByRole('button', { name: /unlock all \d+ comments/i }).click();
-
-  // Exactly one message, and it sits above the first free comment, which is
-  // where the strip is. The offer card far below must stay quiet.
-  const alert = page.locator('p[role="alert"]');
-  await expect(alert).toHaveCount(1);
-  await expect(alert).toContainText(/could not start checkout/i);
-  const alertBox = await alert.boundingBox();
-  const firstCopyBox = await page.getByRole('button', { name: /^Copy$/ }).first().boundingBox();
-  expect(alertBox!.y).toBeLessThan(firstCopyBox!.y);
-});
-
-test('a failed create-session reports checkout_start_failed and never a purchase', async ({
-  page,
-}) => {
-  const captured = await captureEvents(page);
-  await stubCreateSession(page, {
-    status: 500,
-    body: { error: { message: 'Could not start checkout. Please try again.' } },
-  });
-
-  await page.goto(LIBRARY);
-  await page.getByRole('button', { name: /get the full library/i }).click();
-
-  // Scoped to <p role="alert">: Next.js renders its own route-announcer with
-  // role=alert, so an unscoped getByRole('alert') is ambiguous.
-  await expect(page.locator('p[role="alert"]')).toContainText(/could not start checkout/i);
-
-  await expect.poll(() => eventsNamed(captured, 'checkout_start_failed').length).toBe(1);
-  expect(eventsNamed(captured, 'begin_checkout')).toHaveLength(1);
-  // The single most important negative assertion on this path.
-  expect(eventsNamed(captured, 'purchase')).toHaveLength(0);
-});
-
-test('a rate-limited checkout is reported as rate_limited, not as a purchase', async ({ page }) => {
-  const captured = await captureEvents(page);
-  await stubCreateSession(page, { status: 429, body: { error: { message: 'Too many requests.' } } });
-
-  await page.goto(LIBRARY);
-  await page.getByRole('button', { name: /get the full library/i }).click();
-
-  await expect.poll(() => eventsNamed(captured, 'checkout_start_failed').length).toBe(1);
-  const failures = eventsNamed(captured, 'checkout_start_failed');
-  expect(failures[0].reason).toBe('rate_limited');
-  expect(eventsNamed(captured, 'purchase')).toHaveLength(0);
+test('create-session refuses with 410 and never reaches Stripe', async ({ request }) => {
+  // 410 is returned before the rate limiter and before any Stripe code, so no
+  // Checkout session can be created from the site.
+  const res = await request.post('/api/report-card-checkout/create-session');
+  expect(res.status()).toBe(410);
+  const body = await res.json();
+  expect(body.error.message).toMatch(/free now/i);
+  expect(body.url).toBeUndefined();
 });
 
 // ---------------------------------------------------------------------------
@@ -259,41 +146,6 @@ test('re-verifying the same session does not double-count the purchase', async (
 });
 
 // ---------------------------------------------------------------------------
-// Access gating
-// ---------------------------------------------------------------------------
-
-test('without an access cookie the paywall is shown and no full library leaks', async ({
-  page,
-}) => {
-  await page.goto(LIBRARY);
-
-  await expect(page.getByRole('button', { name: /get the full library/i })).toBeVisible();
-
-  // The teaser ships two samples per section. If a regression ever renders the
-  // full library on the unauthenticated branch, the page's own text would carry
-  // far more than the teaser count; this is a cheap canary for that.
-  const body = (await page.textContent('body')) ?? '';
-  expect(body).toContain('$4.99');
-  expect(body).not.toContain('Search comments');
-});
-
-test('a forged access cookie does not unlock the library', async ({ page, context }) => {
-  // The gate verifies an HMAC over the payload, so a hand-made cookie must be
-  // rejected locally, with no network call and regardless of Supabase state.
-  await context.addCookies([
-    {
-      name: 'rccl_access',
-      value: 'eyJwdXJjaGFzZUlkIjoiZmFrZSIsImV4cCI6OTk5OTk5OTk5OSwicmV2YWxpZGF0ZUFmdGVyIjo5OTk5OTk5OTk5fQ.forged',
-      domain: 'localhost',
-      path: '/',
-    },
-  ]);
-
-  await page.goto(LIBRARY);
-  await expect(page.getByRole('button', { name: /get the full library/i })).toBeVisible();
-});
-
-// ---------------------------------------------------------------------------
 // Restore flow
 // ---------------------------------------------------------------------------
 
@@ -358,14 +210,4 @@ test('the restore failure page reports the coarse reason only', async ({ page })
     await page.close();
     page = await page.context().newPage();
   }
-});
-
-test('?restored=1 does not fire restore_purchase_success without real access', async ({ page }) => {
-  // The marker is an analytics flag, not an entitlement. Arriving with it while
-  // unauthenticated must show the paywall and report nothing.
-  const captured = await captureEvents(page);
-  await page.goto(`${LIBRARY}?restored=1`);
-
-  await expect(page.getByRole('button', { name: /get the full library/i })).toBeVisible();
-  expect(eventsNamed(captured, 'restore_purchase_success')).toHaveLength(0);
 });

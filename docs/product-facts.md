@@ -12,7 +12,7 @@ Last full check: 2026-11-22 against the app code (`pulse 2.0`). Moved here from 
 - **Pro: $4.99/month on the web.** Eligible accounts get one 30-day Pro trial, no credit card. The iPhone app buys through Apple at Apple's price; a browser on any phone uses Stripe. Source: app code, `/pricing`.
 - **Pro adds:** the Reports tab (Student Documentation Report, Meeting Prep Report, Documentation Coverage), Ask ShortHand, Shoutouts, Class Summary, Class Note mode, bulk parent emails, Import Birthdays, Quick Grade Table, School Calendar and Rotation. Source: app code.
 - **Cancelling:** web subscribers ask support (info@getshorthandapp.com), who cancel in the Stripe Dashboard; the account moves to Free when paid access ends and notes stay. There is no self-service web cancel. App Store purchases cancel in Apple ID settings. The site promises no response time. Source: app code.
-- **Report Card Comment Library: $4.99 one-time, no subscription.** 374 comments, Pre-K through grade 5, free sample with no sign-up, access restored on any device by email. Source: `app/report-card-comment-library/PaywallClient.tsx`, `LibraryClient.tsx` (2026-11-27).
+- **Report Card Comment Library: free, no sign-up.** 374 comments, Pre-K through grade 5. Say "free", never "free forever". Paid checkout closed 2026-12 (`plans/rccl-free-library-2026-11-29.md`); the Stripe code stays dormant. Source: `app/report-card-comment-library/page.tsx`, `LibraryClient.tsx`.
 
 ## What it is and is not
 

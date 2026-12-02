@@ -448,7 +448,7 @@ function FreeToolInner() {
               <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--teal)', marginBottom: 6 }}>Still have the rest of the class?</div>
               <p style={{ fontSize: 14, color: '#1e293b', margin: '0 0 12px', lineHeight: 1.6 }}>
                 That was one comment. If you have the rest of the class to write, the Report Card Comment
-                Library is $4.99 once: search, filter, name fill, 374 comments.
+                Library is free: search, filter, name fill, 374 comments.
               </p>
               <Link
                 href="/report-card-comment-library"
