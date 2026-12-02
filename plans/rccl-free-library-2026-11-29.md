@@ -1,6 +1,6 @@
 # Plan: make the Report Card Comment Library free and use it as a ShortHand on-ramp
 
-Repo: `shorthand-website` (Next.js, getshorthandapp.com). Status: PLAN ONLY, nothing built.
+Repo: `shorthand-website` (Next.js, getshorthandapp.com). Status: SHIPPED. Steps 1-5 merged in PR #205 (`7e09d39`), production verified 2026-12-01 (create-session 410, full library live). Step 6 window 2026-12-01 to 2026-12-28; launch-day GA4 check and Stripe open-session expiry still pending.
 Approved by Greg 2026-11-29: library becomes completely free and ungated. Priority is acquiring and
 activating ShortHand users, because ShortHand will move from freemium to "30 days of full access,
 then $4.99/month". Out of scope: email gating, required registration, new auth, redesign.
