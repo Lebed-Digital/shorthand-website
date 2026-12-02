@@ -42,8 +42,8 @@ test('a comment-list post says the library is free too', async ({ page }) => {
   const article = page.locator('article');
 
   await expect(article.getByText('Writing these for a whole class?')).toBeVisible();
-  await expect(article.getByText('This page Free')).toBeVisible();
-  await expect(article.getByText('The library Also free')).toBeVisible();
+  await expect(article.getByText('This page Quick reference')).toBeVisible();
+  await expect(article.getByText('The library Interactive tool')).toBeVisible();
   await expect(article.getByText('Still have most of your class to write?')).toBeVisible();
   // Note, comparison (link + button), end block (link + button).
   await expect(libraryLinks(page)).toHaveCount(5);
@@ -95,7 +95,7 @@ test('a post that already closes on the library gets no end block', async ({ pag
   const article = page.locator('article');
 
   await expect(article.getByText('Writing these for a whole class?')).toBeVisible();
-  await expect(article.getByText('The library Also free')).toBeVisible();
+  await expect(article.getByText('The library Interactive tool')).toBeVisible();
   await expect(article.getByText('Still have most of your class to write?')).toHaveCount(0);
 });
 
@@ -105,7 +105,7 @@ for (const slug of ['free-report-card-comment-generator', 'report-card-comments-
     const article = page.locator('article');
 
     await expect(article.getByRole('link', { name: /^Open the free library$/ })).toHaveCount(1);
-    await expect(article.getByText('This page Free')).toHaveCount(0);
+    await expect(article.getByText('This page Quick reference')).toHaveCount(0);
     await expect(article.getByText('Writing these for a whole class?')).toHaveCount(0);
     await expect(article.getByText('LIBRARYCTAMARKER')).toHaveCount(0);
   });
@@ -126,7 +126,7 @@ test('the kindergarten post carries the same three library placements', async ({
 
   await expect(article.getByText('Writing these for a whole class?')).toBeVisible();
   await expect(article.getByText('These 75+ examples cover kindergarten skill by skill.')).toBeVisible();
-  await expect(article.getByText('The library Also free')).toBeVisible();
+  await expect(article.getByText('The library Interactive tool')).toBeVisible();
   await expect(article.getByText('Still have most of your class to write?')).toBeVisible();
   await expect(libraryLinks(page)).toHaveCount(5);
   await expect(article.getByText('LIBRARYCTAMARKER')).toHaveCount(0);

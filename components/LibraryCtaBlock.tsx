@@ -122,7 +122,7 @@ export default function LibraryCtaBlock({ sourceSlug, placement, intro, library,
           >
             <div style={columnStyle(false)}>
               <p style={columnLabelStyle}>
-                This page <span style={tagStyle(false)}>Free</span>
+                This page <span style={tagStyle(false)}>Quick reference</span>
               </p>
               <ul style={listStyle}>
                 <li style={itemStyle}>Scroll the list to find one that fits</li>
@@ -132,7 +132,7 @@ export default function LibraryCtaBlock({ sourceSlug, placement, intro, library,
             </div>
             <div style={columnStyle(true)}>
               <p style={columnLabelStyle}>
-                The library <span style={tagStyle(true)}>Also free</span>
+                The library <span style={tagStyle(true)}>Interactive tool</span>
               </p>
               <ul style={listStyle}>
                 <li style={itemStyle}>Type the name once and it fills into every comment</li>
