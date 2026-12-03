@@ -63,3 +63,16 @@ The rest of page one is district SST handbooks (PDFs) and parent Facebook and Ti
 3. After it is live, request indexing in GSC for https://getshorthandapp.com/blog/what-to-bring-to-an-sst-meeting
 4. Optional: an illustration via the Brain illustration workflow (not made, needs your go-ahead).
 5. Decide on the printable SST checklist (recommendation above).
+
+## Revision after review (2026-12-03, afternoon)
+
+ChatGPT review: 9/10, approved with minor changes, applied in this commit. No further Codex pass (Greg's call).
+
+- OSEP Memo 11-07 link re-verified: it opens the official ed.gov IDEA page, which carries the memo text. Both claims checked there: "delay or deny a timely initial evaluation" and a parent may "request an initial evaluation at any time".
+- The "What Is an SST Meeting?" section and the first FAQ now say procedures vary by district and school.
+- The intro, excerpt and "what should a teacher bring" FAQ now list all seven checklist items (before, they said five).
+- The work-samples line now reads: "You do not need to prepare a formal analysis. Bring the results and be ready to explain what you've noticed."
+- Meeting Prep Report wording checked against the production app code (`pulse 2.0` origin/main 1d96b04): date range, organized notes overview, 5 most recent parent communications, goals, active accommodations, PDF, Pro. Changed "on one page" to "in one report", since the PDF can run past one page.
+- Internal links: all 5 blog slugs, 3 PDFs and `/features/meeting-prep-report` exist. FAQ answers are 67 to 84 words.
+- **Printable SST checklist: deferred** (Greg, 2026-12-03) until there are 4 weeks of search data (about 2027-01-01 after publish).
+- lint, test and build pass; the built page has 0 em dashes and 0 JSX spacing hits.
