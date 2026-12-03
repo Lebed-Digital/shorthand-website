@@ -35,6 +35,7 @@ Re-read around 2026-12-25: homepage web-app opens per visitor (test: old 17.5%, 
 ## Pages
 
 /how-it-works redirects to /#walkthrough (a social shortlink in next.config.ts).
+Feature pages `/features/parent-communication-log`, `/features/parent-emails` and `/features/behavior-tracking` are complete for audit item B5 (first pass PR #191, upgrade 2026-12-02 on branch `feat/feature-pages-b5-upgrade`): an orange "Try the demo" button under the H1 with "No account needed" beneath it (GA4 labels `demo_top_<slug>`, unchanged since #191), one filled-in example with made-up first names, and exactly three FAQs (Free/Pro, what parents see, privacy). Shared pieces live in `components/FeatureExtras.tsx`. The privacy FAQs keep storage (encrypted, never sold) separate from AI processing (OpenAI, Groq backup, not used for training), matching `/privacy`; reread them whenever `/privacy` changes. The pages name Pro at $4.99/month and never mention a trial. Do not reopen B5 for these pages.
 /features/class-insights is live but noindexed and left out of the sitemap on purpose (feature hidden 2026-08-05).
 /for-schools is the page for principals and district IT (DPA, security, contact).
 

@@ -5,7 +5,7 @@ import TrackedLink from '../../../components/TrackedLink';
 import FeatureNav from '../../../components/FeatureNav';
 import FeatureVideo from '../../../components/FeatureVideo';
 import Footer from '../../../components/Footer';
-import { FeatureExample, FeatureFaq } from '../../../components/FeatureExtras';
+import { ExampleText, FeatureDemoCta, FeatureExample, FeatureFaq } from '../../../components/FeatureExtras';
 
 export const metadata: Metadata = {
   title: 'Ready-to-Send Parent Emails | ShortHand',
@@ -37,9 +37,7 @@ export default function ParentCommunicationPage() {
 
       <div className="detail-hero">
         <h1 className="detail-title">Parent Emails, <em>Ready to Send</em></h1>
-        <p style={{ margin: '0 0 40px' }}>
-          <TrackedLink href="https://app.getshorthandapp.com/?demo=true" className="btn-ghost" label="demo_top_parent-emails" ctaSource="features_parent-emails">Try the demo, no account needed →</TrackedLink>
-        </p>
+        <FeatureDemoCta slug="parent-emails" />
         <p className="detail-desc">
           Turn behavior notes into parent-ready messages in seconds.
         </p>
@@ -52,17 +50,44 @@ export default function ParentCommunicationPage() {
 
         <FeatureVideo videoId="-Ek-vL61bKc" title="AI parent email generation walkthrough" hideControls />
 
-        <FeatureExample title="a Quick Note Home draft">
-          Dear Family,<br />
-          J. stayed focused through our whole reading block today and helped a classmate find the right page during
-          partner work. J. also finished the worksheet before the timer ended.<br />
-          I am very proud and thought you would be too!
+        <FeatureExample title="two quick notes become an email home">
+          <p style={{ margin: 0 }}>
+            During the week, Ava&apos;s teacher logged two quick notes:
+          </p>
+          <ExampleText>{`Tue · Independent Work
+Finished math centers on her own and checked her answers before turning them in.
+
+Thu · Kindness
+Saw Leo stuck on the word problem and walked him through it without giving him the answer.`}</ExampleText>
+          <p style={{ margin: 0 }}>
+            On Friday she opened Ava, chose <strong>Quick Note Home</strong> for the past 7 days, and got this draft:
+          </p>
+          <ExampleText>{`To: the parent email saved for Ava
+Subject: A note about Ava
+
+Dear Family,
+Ava finished her math centers on her own this week and checked her answers before turning them in. She also helped another student work through a tricky word problem without giving away the answer.
+I am very proud and thought you would be too!`}</ExampleText>
+          <p style={{ margin: 0 }}>
+            Leo&apos;s name became &ldquo;another student,&rdquo; since the email goes to Ava&apos;s family. The draft
+            opens in her own email app, where she can change anything before she sends it.
+          </p>
         </FeatureExample>
 
         <FeatureFaq
           items={[
-            { q: 'Are parent emails free?', a: 'Yes. On the free plan you can draft a Quick Note Home or a Detailed Report for one student at a time. Preparing emails for several students at once is part of Pro.' },
-            { q: 'Does ShortHand send the email for me?', a: "No. The draft opens in your mail app or in Gmail with a subject and the parent's address (if you saved one) filled in. You read it, change anything you want, and send it yourself. A very long draft may open shortened, and the full text is still in ShortHand." },
+            {
+              q: 'Are parent emails free?',
+              a: <>Yes. On the Free plan, which has no time limit, you can draft a Quick Note Home or a Detailed Report for one student at a time. Preparing emails for several students at once is part of Pro, $4.99 a month on the web. See <Link href="/pricing">what Free and Pro include</Link>.</>,
+            },
+            {
+              q: 'What do parents see?',
+              a: "An ordinary email from you. ShortHand never sends anything itself. The draft opens in your mail app or in Gmail with the subject and the parent's address (if you saved one) filled in, and you send it yourself. Parents don't need an account or an app. A very long draft may open shortened, and the full text is still in ShortHand and copied to your clipboard.",
+            },
+            {
+              q: 'How is student information protected?',
+              a: <>Your notes are stored in your ShortHand account, encrypted in storage and whenever they travel between your device and our servers. We never sell student information or use it for ads. Writing a draft is an AI feature: ShortHand sends the notes (and any shoutouts) the draft is based on, along with the student&apos;s name, to our AI providers (currently OpenAI, with Groq as a backup). Both are set up so your data is not used to train their models. You can export or delete your data from Settings at any time. Details: <Link href="/privacy">privacy policy</Link> and <Link href="/for-schools">for schools</Link>.</>,
+            },
           ]}
         />
 
