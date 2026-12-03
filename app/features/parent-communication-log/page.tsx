@@ -6,7 +6,7 @@ import FeatureNav from '../../../components/FeatureNav';
 import FeatureVideo from '../../../components/FeatureVideo';
 import HowToClips from '../../../components/HowToClips';
 import Footer from '../../../components/Footer';
-import { FeatureExample, FeatureFaq } from '../../../components/FeatureExtras';
+import { ExampleText, FeatureDemoCta, FeatureExample, FeatureFaq } from '../../../components/FeatureExtras';
 
 export const metadata: Metadata = {
   title: 'Parent Communication Log | ShortHand',
@@ -38,9 +38,7 @@ export default function ParentCommunicationLogPage() {
 
       <div className="detail-hero">
         <h1 className="detail-title">Parent Communication <em>Log</em></h1>
-        <p style={{ margin: '0 0 40px' }}>
-          <TrackedLink href="https://app.getshorthandapp.com/?demo=true" className="btn-ghost" label="demo_top_parent-communication-log" ctaSource="features_parent-communication-log">Try the demo, no account needed →</TrackedLink>
-        </p>
+        <FeatureDemoCta slug="parent-communication-log" />
         <p className="detail-desc">
           Keep every phone call, email, and meeting organized by student, with the date,
           contact type, and a short summary all in one place. No more searching through
@@ -66,19 +64,57 @@ export default function ParentCommunicationLogPage() {
           ]}
         />
 
-        <FeatureExample title="a logged phone call">
-          <strong>J.M.</strong> · Call · Outgoing · November 12, 3:20 PM<br />
-          Parent: Ms. R.<br />
-          Notes: Called about three missing reading logs. Ms. R. said evenings are busy this month. We agreed J. will
-          finish the logs during morning work.<br />
-          Follow-up: November 19, check the reading logs.
+        <FeatureExample title="one family, three contacts">
+          <p style={{ margin: 0 }}>
+            Maya has turned in one of her last four reading logs. Here is how her teacher logged the next two
+            weeks, copied out with <strong>Copy Full Log</strong> (separator lines left out):
+          </p>
+          <ExampleText>{`PARENT COMMUNICATION LOG
+Student: Maya A.
+Generated: November 12, 2026
+Total Entries: 3
+
+[1] EMAIL · OUTBOUND · 10/28/2026 3:15 PM
+Subject: Missing reading logs
+Parent/Guardian: Mr. Alvarez
+
+Let Dad know Maya has turned in 1 of her last 4 reading logs and asked if anything has changed at home.
+
+Follow-up: 11/4/2026 (COMPLETED)
+
+[2] CALL · INBOUND · 10/30/2026 7:50 AM
+Subject: Reading logs
+Parent/Guardian: Mr. Alvarez
+
+Dad called back. Maya has soccer three nights a week and the log gets forgotten. He will check it with her on Sunday nights.
+
+[3] CALL · OUTBOUND · 11/12/2026 3:20 PM
+Subject: Reading log update
+Parent/Guardian: Mr. Alvarez
+
+Good news call. Maya has turned in 3 logs in a row. Thanked Dad for the Sunday check-ins.
+
+Follow-up: 11/26/2026 (PENDING)`}</ExampleText>
+          <p style={{ margin: 0 }}>
+            If the principal asks what has been done, or the topic comes up at a conference, the whole history
+            is a tap away. Paste it into an email or a meeting note, or send it with <strong>Email Full Log</strong>.
+          </p>
         </FeatureExample>
 
         <FeatureFaq
           items={[
-            { q: 'Is the parent communication log free?', a: 'Yes. The log is on the free plan, with no time limit and no cap on entries.' },
-            { q: 'Can I share a log with my principal or a team?', a: "Yes. Copy Full Log or Email Full Log gives you a student's communication history as plain text, ready to paste into an email, a meeting note, or your school's system." },
-            { q: 'Can parents see the log?', a: "No. Parents and students don't have ShortHand logins. You choose what to send or share." },
+            {
+              q: 'Is the parent communication log free?',
+              a: <>Yes. The log is part of the Free plan, which has no time limit and no cap on entries. Pro ($4.99 a month on the web) adds extras like reports and bulk parent emails. See <Link href="/pricing">what Free and Pro include</Link>.</>,
+            },
+            {
+              q: 'Can parents see the log?',
+              a: "No. Parents and students don't have ShortHand logins, and ShortHand never contacts families on its own. The log is your record. Families see only what you choose to copy or email to them.",
+            },
+            {
+              q: 'How is this information protected?',
+              a: <>Your log is stored in your ShortHand account, encrypted in storage and whenever it travels between your device and our servers. We never sell student information or use it for ads. Saving a log entry does not send it to AI. When you choose an AI feature, the text needed for that task, which can include student names, goes to our AI providers (currently OpenAI, with Groq as a backup). Both are set up so your data is not used to train their models. You can export or delete your data from Settings at any time. Details: <Link href="/privacy">privacy policy</Link> and <Link href="/for-schools">for schools</Link>.</>,
+            },
           ]}
         />
 
