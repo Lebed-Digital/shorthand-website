@@ -21,6 +21,8 @@ faq:
 
 The email is two lines long. "We have [student] on the SST agenda for Thursday. Please bring your data."
 
+Your first instinct might be to bring a ladder, since this student clearly needs more support. (Sorry. Third grade teacher. The puns come with the job.)
+
 You know this student. You could talk about them for twenty minutes. You know the math block is rough, that the hallway after lunch is worse, and that something changed around Halloween. What you might not have is anything written down with a date next to it.
 
 Here is the short answer. Bring five things to an SST meeting: **a one-sentence concern, dated observations from the last several weeks, a record of what you have already tried and how the student responded, your parent contact history, and a few work samples.** A short list of the student's strengths rounds it out. The rest of this post walks through how to pull each one together, including what to do if the meeting is in three days and your notes are thin.
@@ -73,7 +75,7 @@ Keep the notes objective. Compare these two:
 
 The second note is something the team can work with. It shows when the behavior happens, how often, and how he responded. Across several weeks of notes like that, you start to see whether it happens mostly in math, mostly before lunch, or mostly on certain days.
 
-If you want a simple way to see patterns across a week, the [free Student Behavior Pattern Tracker](/student-behavior-pattern-tracker.pdf) is a printable weekly grid built for this. For a longer walkthrough on writing behavior notes, see [The Teacher's Complete Guide to Documenting Student Behavior](/blog/teacher-behavior-documentation-guide).
+If you prefer paper, the [free Classroom Behavior Documentation Log (PDF)](/classroom-behavior-documentation-log.pdf) gives you a page for recording incidents, what you did, and what happened next, and the [free Student Behavior Pattern Tracker](/student-behavior-pattern-tracker.pdf) is a weekly grid for spotting patterns. For a longer walkthrough on writing behavior notes, see [The Teacher's Complete Guide to Documenting Student Behavior](/blog/teacher-behavior-documentation-guide).
 
 ## 3. What You Have Already Tried
 
@@ -112,6 +114,14 @@ Add any recent scores you have: benchmark results, running records, quiz grades.
 Many SST meetings start by talking about what the student does well. Have three real strengths ready, and make them specific. "Kind" is fine. "Notices when a classmate is left out at recess and invites them in" is better.
 
 The team often builds the plan around those strengths. A student who loves being the class helper might respond to a job that gives him a reason to move during math.
+
+## Common Mistakes That Weaken Your Data
+
+- **Bringing a summary instead of dates.** "He's off task all the time" is hard to act on. Five dated notes showing when he is off task are not.
+- **Using labels instead of behavior.** Words like "defiant," "lazy," or a guess at a diagnosis do not help the team, and they read badly to a family sitting across the table. Describe what you saw and heard.
+- **Leaving out what is going well.** If he does fine in science, say so. Where a problem does not show up is useful information too.
+- **Naming other students.** If your notes mention classmates, cover those names before you hand out copies. "A peer" works fine.
+- **Bringing the whole binder.** Forty pages will not get read in a 30-minute meeting. Pick the few pieces that show the pattern most clearly, and keep the rest in your bag in case someone asks.
 
 ## Questions to Ask Before You Leave
 
