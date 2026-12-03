@@ -10,13 +10,13 @@ relatedPosts:
 excerpt: "Bring five things to an SST meeting: a one-sentence concern, dated observations from several weeks, a record of what you have already tried, your parent contact history, and work samples. Here is how to pull each one together."
 faq:
   - q: "What is an SST meeting?"
-    a: "An SST meeting is a general education meeting where a teacher, family members, and school staff talk about a student who is struggling and agree on a plan to support them. SST can stand for Student Support Team, Student Study Team, or Student Success Team, and some schools use another name entirely, such as I&RS or a problem-solving team. It is not a special education meeting, though it can be a step a school takes before deciding whether an evaluation is needed."
+    a: "An SST meeting is a general education meeting where a teacher, family members, and school staff talk about a student who is struggling and agree on a plan to support them. SST can stand for Student Support Team, Student Study Team, or Student Success Team, and some schools use another name entirely, such as I&RS or a problem-solving team. It is not a special education meeting, and it is not an evaluation."
   - q: "What should a teacher bring to an SST meeting?"
     a: "Bring a one-sentence statement of the concern, dated observations collected over several weeks, a list of the strategies or interventions you have tried and how the student responded, your parent contact history, and a few work samples or recent assessment results. Also bring a short list of the student's strengths. Specific, dated notes help the team far more than a general description of how the student is doing."
   - q: "How much data do you need before an SST meeting?"
     a: "It depends on your school. Some teams want a set number of weeks of data, and some want proof that a strategy was tried for a while before they meet. Ask your SST coordinator what they expect before you start collecting. If the meeting is already scheduled, bring what you have, be clear about the dates it covers, and leave with a plan for what to track next."
   - q: "What is the difference between an SST meeting and an IEP meeting?"
-    a: "An SST meeting happens in general education. The team looks at a struggling student, plans supports, and checks whether they work. An IEP meeting is a special education meeting for a student who has been evaluated and found eligible for services, and it follows legal requirements that an SST does not. An SST can come before an evaluation, but many students get the help they need from the SST plan alone."
+    a: "An SST meeting happens in general education. The team plans supports for a struggling student and checks whether they work. An IEP meeting is a special education meeting for a student who has been evaluated and found eligible for services, and it follows legal requirements an SST does not. An SST does not have to come first: under federal guidance, a school cannot use an intervention process to delay an evaluation when a disability is suspected, and parents can request one at any time."
 ---
 
 The email is two lines long. "We have [student] on the SST agenda for Thursday. Please bring your data."
@@ -27,11 +27,11 @@ Here is the short answer. Bring five things to an SST meeting: **a one-sentence 
 
 ## What Is an SST Meeting?
 
-SST usually stands for Student Support Team, Student Study Team, or Student Success Team. Your school might call it something else: a problem-solving team, a student assistance team, a child study meeting, or I&RS here in New Jersey. The names change, but the meeting looks about the same.
+SST usually stands for Student Support Team, Student Study Team, or Student Success Team. Your school might call it something else: a problem-solving team, a student assistance team, or I&RS here in New Jersey. (In New Jersey, the Child Study Team is a different group: it handles special education evaluations.) The names change, but the meeting looks about the same.
 
 A classroom teacher, the family, and a few staff members (often a counselor, an administrator, an interventionist, sometimes a school psychologist) sit down to talk about one student who is struggling. They agree on what the problem is, pick some supports to try, and set a date to check back in.
 
-It is a general education meeting, not special education. It can be a step before an evaluation, but it is not an evaluation, and plenty of students get what they need from the SST plan alone.
+It is a general education meeting, not special education, and it is not an evaluation. Plenty of students get what they need from the SST plan alone. It is also not a gate a student has to pass through first. Federal guidance ([OSEP Memo 11-07](https://sites.ed.gov/idea/idea-files/osep-memo-11-07-response-to-intervention-rti-memo/)) says a school cannot use an intervention process to delay or deny an evaluation for a child suspected of having a disability, and parents can request an evaluation at any time. If you think a student may need one, do not wait for the SST date. Ask your school how to make a referral now.
 
 The team is deciding what to do next, and the most useful thing you bring them is what you actually saw in your classroom.
 
@@ -140,10 +140,10 @@ Then use the SST plan as the start of a better system for the next check-in.
 
 The hardest part of preparing for an SST meeting is having weeks of dated notes when you were busy teaching the whole time.
 
-That is the problem I built ShortHand to solve in my own classroom. You log a short note on a student in a few seconds, on your phone or computer, and it is dated automatically. When a meeting comes up, the notes, parent contacts, goals, and accommodations for that student are already in one place. Pro users can pull them into a [Meeting Prep Report](/features/meeting-prep-report) for a date range and bring it as a PDF.
+That is the problem I built ShortHand to solve in my own classroom. You log a short note on a student from your phone or computer, and it is saved with the date. When a meeting comes up, the notes, parent contacts, goals, and accommodations for that student are already in one place. With Pro, the [Meeting Prep Report](/features/meeting-prep-report) puts an organized overview of your notes from a date range, recent parent communication, current goals, and active accommodations on one page you can export as a PDF.
 
 A notebook works too. So does a clipboard. Whatever you use, start before the email arrives.
 
-[Try the ShortHand demo, no sign-up needed](https://app.getshorthandapp.com?demo=true)
+[Try the ShortHand demo](https://app.getshorthandapp.com?demo=true)
 
 *Part of [The Teacher's Complete Guide to Documenting Student Behavior](/blog/teacher-behavior-documentation-guide).*
