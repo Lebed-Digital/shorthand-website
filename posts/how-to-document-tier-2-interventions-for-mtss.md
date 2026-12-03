@@ -214,7 +214,7 @@ Consistent documentation helps answer important questions:
 * Does the student need a different support?
 * Should the team consider Tier 3 interventions?
 
-Without documentation, those conversations become guesswork. With documentation, teams can make decisions based on patterns instead of memories. If the data eventually points toward a referral or formal evaluation, see [How to Document Student Behavior for IEP Meetings](/blog/how-to-document-student-behavior-for-iep) for how to organize what you have collected.
+Without documentation, those conversations become guesswork. With documentation, teams can make decisions based on patterns instead of memories. When it is time to take that data to a team meeting, [What to Bring to an SST Meeting](/blog/what-to-bring-to-an-sst-meeting) covers how to pull it together. If the data eventually points toward a referral or formal evaluation, see [How to Document Student Behavior for IEP Meetings](/blog/how-to-document-student-behavior-for-iep) for how to organize what you have collected.
 
 Once a few weeks of these notes are logged, that history becomes something you can actually use instead of re-reading every entry before a team meeting. [Ask ShortHand](/features/ask-shorthand) can help you find out something like, "how has work refusal during math changed this month?" and it pulls the answer directly from what you documented. It only knows what you logged, so the documentation habit above is still what makes this useful.
 
