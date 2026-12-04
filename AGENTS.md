@@ -15,6 +15,8 @@ If the word is taken and you want the real page, retire or rename the redirect i
 ## Links to the app carry first-touch attribution
 A new link to `app.getshorthandapp.com` uses `TrackedLink` (with GA4 click tracking) or `AppLink` (without), never a bare `<a>` or `<Link>`. Both render the URL from `lib/attribution.ts`, which adds `lp` and the tab's first UTM set so social bio-link visitors stay attributed through signup. Details: `docs/funnel-decisions.md`, "Social bio links land on the homepage".
 
+**After publishing a new page or blog post (reminder, not automated):** the app stores a signup's landing page only if it is on its allowlist, which is generated from this site's live sitemap. Once the new page is live in production, run `npm run gen:landing-paths` in `pulse 2.0` and ship that small app change. Until then, signups from a new blog post count as `/blog` (new `/features/...` or `/tools/...` pages count as `/features` or `/tools`), and a page in a brand-new section is not recorded at all. A new campaign tag (`utm_source`, `utm_medium` or `utm_campaign`) must be added to `APPROVED_UTM` in `pulse 2.0` `src/lib/analytics.ts` before the campaign launches, or its tags are dropped. Why: pulse 2.0 Plan 32 (`plans/32-first-touch-confirmation.md`), strict allowlists so no personal information can be stored.
+
 ## Stale branch safety — critical
 Before merging any PR that is not freshly based on current `main`, verify it does not remove or revert changes already merged after the branch was created. If stale, update it or recreate the change from current `main` before merging.
 
