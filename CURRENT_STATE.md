@@ -30,7 +30,7 @@ Moved to `docs/product-facts.md` on 2026-11-27: plans, prices, the "Free plan wi
 
 No A/B tests running. Both 2026 tests ended 2026-11-25 (results: `docs/experiments-review-2026-11-25.md`): the modern homepage won and is now `app/page.tsx` for everyone, and the blog CTA kept the original boxed card. Shipped in PR #196 (`c732d92`), production verified 2026-11-25. Feature flags are off. New experiments are time-boxed (AGENTS.md, "Experiments").
 
-Re-read around 2026-12-25: homepage web-app opens per visitor (test: old 17.5%, modern 25.0%) and app signups with first-touch landing page `/` (baseline 4 in 30 days, 25 in 90). Note when reading: PR #197 (2026-11-25, same day) added a nav "Try the demo" button (GA4 `nav_get_shorthand`) plus quote, creator, pricing and privacy rows, so the re-read measures the modern homepage with those additions, not the exact test arm.
+**Homepage redesign experiment: COMPLETE, closed by Greg 2026-12-02. Do not reopen it.** The modern homepage was kept on directional conversion data (web-app opens per visitor in the test: old 17.5%, modern 25.0%). The earlier plan for a ~2026-12-25 "30-day re-read" is cancelled; it is not an active task.
 
 ## Pages
 
