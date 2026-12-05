@@ -51,7 +51,7 @@ The best behavior log is the one you will actually maintain. That usually means 
 
 [The Student Behavior Log: What to Track, How to Track It, and Why It Actually Matters](/blog/student-behavior-log-for-teachers) breaks down exactly what to record for each incident: the date, setting, what the behavior looked like in observable terms, what happened before and after, and any intervention used. Brief is fine. A two-sentence entry made the same day is worth more than a detailed account written a week later.
 
-For a ready-to-use format, [The Only Teacher Documentation Log Template You Actually Need](/blog/teacher-documentation-log-template) gives you a simple structure that works whether you prefer paper, a spreadsheet, or an app.
+For a ready-to-use format, [The Only Teacher Documentation Log Template You Actually Need](/blog/teacher-documentation-log-template) gives you a simple structure that works whether you prefer paper, a spreadsheet, or an app. If you just want the printable page, [download the free behavior documentation log (PDF)](/classroom-behavior-documentation-log.pdf).
 
 Once you have a format, [How to Actually Use a Student Behavior Log](/blog/how-to-use-a-student-behavior-log) covers the harder part: when to log, which details matter, and how to keep it from eating your prep period.
 
@@ -77,7 +77,7 @@ If you are documenting for IEP purposes, for a behavior intervention plan, or ju
 
 [How to Document Student Behavior as a Teacher](/blog/how-to-document-student-behavior-as-a-teacher) covers the day-to-day habit: what to write, when to write it, and how to keep it going when things are busy.
 
-If a student is getting Tier 2 support through your school's MTSS process, [How to Document Tier 2 Interventions for MTSS](/blog/how-to-document-tier-2-interventions-for-mtss) lists common Tier 2 interventions and what to record for each one so the team can tell whether it is working.
+If a student is getting Tier 2 support through your school's MTSS process, [How to Document Tier 2 Interventions for MTSS](/blog/how-to-document-tier-2-interventions-for-mtss) lists common Tier 2 interventions and what to record for each one so the team can tell whether it is working. If you have been asked to bring data to a student support team, [What to Bring to an SST Meeting](/blog/what-to-bring-to-an-sst-meeting) has a checklist for pulling it together.
 
 ---
 

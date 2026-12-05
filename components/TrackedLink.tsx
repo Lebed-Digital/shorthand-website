@@ -1,7 +1,8 @@
 'use client';
 
 import { fireCtaClick } from '../lib/gtag';
-import { withAttribution } from '../lib/attribution';
+import { attributedHref, opensElsewhere } from '../lib/attribution';
+import { useAttributedHref } from '../lib/useAttributedHref';
 
 interface TrackedLinkProps {
   href: string;
@@ -15,10 +16,17 @@ interface TrackedLinkProps {
 }
 
 export default function TrackedLink({ href, label, ctaSource = 'homepage', className, children, style, onClick }: TrackedLinkProps) {
+  const renderedHref = useAttributedHref(href);
+
   function handleClick(e: React.MouseEvent<HTMLAnchorElement>) {
     onClick?.();
+    const destination = attributedHref(href);
+    // New tab or window: let the browser open the (already attributed) href.
+    if (opensElsewhere(e)) {
+      fireCtaClick({ cta_source: ctaSource, cta_destination: label, link_url: destination });
+      return;
+    }
     e.preventDefault();
-    const destination = withAttribution(href, window.location.pathname, window.location.search);
     fireCtaClick({
       cta_source: ctaSource,
       cta_destination: label,
@@ -30,7 +38,7 @@ export default function TrackedLink({ href, label, ctaSource = 'homepage', class
   }
 
   return (
-    <a href={href} className={className} style={style} onClick={handleClick}>
+    <a href={renderedHref} className={className} style={style} onClick={handleClick}>
       {children}
     </a>
   );

@@ -148,6 +148,8 @@ Here are three real examples using that structure. Fill in the details for your 
 
 ---
 
+**Want all 10 templates in one place?** PDFGATEMARKER
+
 **Example 2: Repeated behavior, pattern you're documenting**
 
 > Hi [Parent name],
@@ -192,7 +194,7 @@ I wrote more about this in [The Fastest Way to Turn Behavior Notes Into Parent M
 
 The system that actually works is one where the note gets captured in the moment, and the email gets drafted from that note rather than from memory hours later.
 
-That's the problem I built [ShortHand](https://app.getshorthandapp.com?demo=true) to solve. You log a quick behavior note during the school day -- one tap to select the student, one tap for what you saw, done in a few taps. Later, ShortHand uses that log to draft a parent communication that's already clear, specific, and professional. You review it, adjust the tone if you want, and send.
+That's the problem I built [ShortHand](https://app.getshorthandapp.com?demo=true) to solve. You log a quick behavior note during the school day -- one tap to select the student, one tap for what you saw, done in a few taps. Later, ShortHand uses that log to draft a parent communication that's already clear, specific, and professional. You review it, adjust the tone if you want, and send. [Here is how the email drafting works](/features/parent-emails).
 
 Instead of staring at a blank screen trying to remember what happened, you're reviewing something that's already written. The hardest part is already done.
 
@@ -207,8 +209,6 @@ Clear and consistent communication with families is one of the most powerful too
 The easier it is to do, the more often it will happen. And that is what makes the real difference.
 
 ---
-
-**Want all 10 templates in one place?** PDFGATEMARKER
 
 *Gregory Lebed is a 3rd grade teacher with 20+ years in education and a former Registered Behavior Technician (RBT).*
 

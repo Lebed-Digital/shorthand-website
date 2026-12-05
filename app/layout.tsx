@@ -1,25 +1,20 @@
 import type { Metadata } from 'next';
 import AnalyticsGate from './AnalyticsGate';
-import { Space_Grotesk, Inter, Fredoka } from 'next/font/google';
+import UtmMemory from '../components/UtmMemory';
+import localFont from 'next/font/local';
 import './globals.css';
 
-const spaceGrotesk = Space_Grotesk({
-  subsets: ['latin'],
-  weight: ['300', '400', '500', '600', '700'],
-  variable: '--font-display',
-  display: 'swap',
-});
-
-const inter = Inter({
-  subsets: ['latin'],
-  weight: ['300', '400', '500'],
-  variable: '--font-body',
-  display: 'swap',
-});
-
-const fredoka = Fredoka({
-  subsets: ['latin'],
-  weight: ['600', '700'],
+// Pages render in the system UI font: globals.css :root sets --font-body and
+// --font-display. The unused Inter and Space Grotesk imports were removed.
+//
+// Fredoka (the ShortHand wordmark) is served from app/fonts instead of
+// next/font/google, so a build never downloads from Google Fonts (a failed
+// download there failed a production build, 2026-11-25). The file is Google's
+// own Fredoka variable latin woff2 (weights 300-700); license in
+// app/fonts/Fredoka-OFL.txt.
+const fredoka = localFont({
+  src: './fonts/fredoka-latin.woff2',
+  weight: '300 700',
   variable: '--font-fredoka',
   display: 'swap',
 });
@@ -61,7 +56,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${spaceGrotesk.variable} ${inter.variable} ${fredoka.variable}`}>
+    <html lang="en" className={fredoka.variable}>
       <head>
         {/* Google Analytics (production hostname only, and only for real users — skips headless/automated browsers and Greg's dev flag) */}
         <script dangerouslySetInnerHTML={{ __html: `
@@ -124,7 +119,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           }
         })}} />
       </head>
-      <body>{children}<AnalyticsGate /></body>
+      <body>{children}<AnalyticsGate /><UtmMemory /></body>
     </html>
   );
 }

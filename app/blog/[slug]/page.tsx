@@ -10,10 +10,9 @@ import ClassDojoProductProof from '../../../components/ClassDojoProductProof';
 import BlogWorkflowBridge from '../../../components/BlogWorkflowBridge';
 import TrackedBlogContent from '../../../components/TrackedBlogContent';
 import BlogExampleCopyTracker from '../../../components/BlogExampleCopyTracker';
-import BlogCtaExperiment from '../../../components/BlogCtaExperiment';
 import { getAllPosts, getPost, getRelatedPosts } from '../../../lib/posts';
 import { getFreeSliceData } from '../../../lib/report-card-teaser';
-import { BLOG_CTA_EXPERIMENT_POST, blogExampleType } from '../../../lib/posthog-events';
+import { blogExampleType } from '../../../lib/posthog-events';
 import Footer from '../../../components/Footer';
 
 const PDF_GATE_MARKER = 'PDFGATEMARKER';
@@ -92,11 +91,11 @@ const LIBRARY_CTA_INTROS: Record<string, string> = {
 // library" comparison, and a block at the end of the post.
 const LIBRARY_CTA_SHORT_ONLY = new Set(['free-report-card-comment-generator', 'report-card-comments-guide']);
 
-// What the library CTAs quote, read from the same server-only module the
-// paywall uses. Counts and section names only cross to the client components.
+// What the library CTAs quote, read from the library's server-only module.
+// Counts and section names only cross to the client components.
 const LIBRARY_FACTS: LibraryFacts = (() => {
-  const { totalCount, freeCount, sections } = getFreeSliceData();
-  return { totalCount, freeCount, sections: sections.map((s) => s.label) };
+  const { totalCount, sections } = getFreeSliceData();
+  return { totalCount, sections: sections.map((s) => s.label) };
 })();
 
 // A post body that already links the library in its own words (the
@@ -316,7 +315,6 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
           exactly that set of posts, so the two cannot drift apart. */}
       <BlogNav showLibraryCta={Boolean(libraryIntro)} />
       {exampleType && <BlogExampleCopyTracker exampleType={exampleType} />}
-      {slug === BLOG_CTA_EXPERIMENT_POST && <BlogCtaExperiment />}
 
       <main>
       <article style={{ maxWidth: '720px', margin: '0 auto', padding: '6rem 1.5rem 5rem' }}>
@@ -328,7 +326,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
           {new Date(post.date + 'T12:00:00').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })} · <Link href="/about" style={{ color: 'var(--text-dim)', textDecoration: 'none' }}>{post.author}</Link>
         </div>
 
-        <h1 style={{ fontSize: 'clamp(1.8rem, 5vw, 2.75rem)', fontWeight: 800, lineHeight: 1.1, marginBottom: '0.5rem' }}>
+        <h1 style={{ fontSize: 'clamp(1.8rem, 5vw, 2.75rem)', fontWeight: 600, lineHeight: 1.1, marginBottom: '0.5rem' }}>
           {post.title}
         </h1>
         {post.subtitle && (
@@ -398,13 +396,34 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
           </div>
         )}
 
+        {/* Every report-card post (plans/rccl-free-library-2026-11-29.md, Step
+            4B): the library is free, so this is the ShortHand ask. Copy makes
+            no plan, price or trial claim, and does not claim ShortHand writes
+            report card comments. */}
+        {libraryIntro && (
+          <div className="blog-content">
+            <BlogWorkflowBridge
+              title="Make next term's report cards easier"
+              description="The comments above work best when you remember what each student actually did. That is the part ShortHand is for."
+              steps={[
+                'Log a quick note when something happens',
+                "Keep each student's moments in one place",
+                'Look back at real examples when report cards come around',
+              ]}
+              ctaCopy="Try the ShortHand demo"
+              trackingLabel="report-card-shorthand-bridge"
+              sourceSlug={slug}
+            />
+          </div>
+        )}
+
         {post.faq && post.faq.length > 0 && (
           <div style={{ marginTop: '3rem' }}>
             <h2 style={{ fontSize: '1.4rem', fontWeight: 700, marginBottom: '1rem' }}>Frequently Asked Questions</h2>
             {post.faq.map((item: { q: string; a: string }, i: number) => (
               <details key={i} style={{
                 marginBottom: '0.75rem',
-                border: '1px solid rgba(255,255,255,0.08)',
+                border: '1px solid var(--border)',
                 borderRadius: '10px',
                 overflow: 'hidden',
               }}>
@@ -412,7 +431,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
                   padding: '1rem 1.25rem',
                   fontWeight: 600,
                   cursor: 'pointer',
-                  background: 'rgba(255,255,255,0.03)',
+                  background: 'var(--surface)',
                   listStyle: 'none',
                   display: 'flex',
                   justifyContent: 'space-between',
@@ -450,8 +469,8 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
                   >
                     <div className="blog-related-card" style={{
                       padding: '1.25rem',
-                      background: 'rgba(255,255,255,0.03)',
-                      border: '1px solid rgba(255,255,255,0.08)',
+                      background: 'var(--surface)',
+                      border: '1px solid var(--border)',
                       borderRadius: '12px',
                       height: '100%',
                       transition: 'border-color 0.2s, background 0.2s',
@@ -478,8 +497,8 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
         <div style={{
           marginTop: '3rem',
           padding: '1.75rem',
-          background: 'rgba(255,255,255,0.04)',
-          border: '1px solid rgba(255,255,255,0.08)',
+          background: 'var(--surface)',
+          border: '1px solid var(--border)',
           borderRadius: '16px',
           textAlign: 'center',
         }}>

@@ -10,6 +10,8 @@ import { test, expect, type Page } from '@playwright/test';
 
 const PAGE = '/features/quick-note';
 const APP_HOST = 'https://app.getshorthandapp.com';
+// The rendered href also carries lp (and any first-touch UTMs), see lib/useAttributedHref.ts.
+const DEMO_HREF = new RegExp(`^${APP_HOST.replace(/\./g, '\\.')}/\\?demo=true(&|$)`);
 
 const tile = (page: Page, name: string) =>
   page.getByRole('button', { name: new RegExp(`^Log a note for ${name}`) });
@@ -123,10 +125,10 @@ test.describe('behavior', () => {
     await page.goto(PAGE);
     await tile(page, 'Comet').click();
     await expect(sheet(page).getByRole('link', { name: /More options are in the full app/ }))
-      .toHaveAttribute('href', `${APP_HOST}/?demo=true`);
+      .toHaveAttribute('href', DEMO_HREF);
     await chip(page, 'On Task').click();
     await saveButton(page).click();
-    await expect(page.getByRole('link', { name: 'Try the full demo →' })).toHaveAttribute('href', `${APP_HOST}/?demo=true`);
+    await expect(page.getByRole('link', { name: 'Try the full demo →' })).toHaveAttribute('href', DEMO_HREF);
   });
 });
 
@@ -210,7 +212,7 @@ test.describe('try again', () => {
       await logNote(page, 'Pickle', ['Participation']);
       await expect(page.getByText('1 logged', { exact: true })).toBeVisible();
       await expect(page.getByText(/You logged 1 note for 1 student\./)).toBeVisible();
-      await expect(page.getByRole('link', { name: 'Try the full demo →' })).toHaveAttribute('href', `${APP_HOST}/?demo=true`);
+      await expect(page.getByRole('link', { name: 'Try the full demo →' })).toHaveAttribute('href', DEMO_HREF);
       await tryAgain(page).click();
       await expect(checkedTiles(page)).toHaveCount(0);
     }

@@ -16,33 +16,32 @@ Three app entry links, each opening a different first screen:
 
 The demo is free play with seeded data (the guided tour was removed in 2026-10).
 
+Social bio links `/ig /tt /yt /fb /th` land on the homepage with `utm_campaign=bio_link` (since 2026-11-28, PR #204); app links carry the tab's first UTM set on to the app. `/sub /x /li` still go straight to the demo.
+
 Full list of which page uses which link, and why: docs/funnel-decisions.md.
 
 ## Plans (what the site may say)
 
-Checked against the app code 2026-11-22 (`pulse 2.0`):
+Moved to `docs/product-facts.md` on 2026-11-27: plans, prices, the "Free plan with no time limit" wording rule, what Pro adds, cancelling, the comment library, platforms. Read it before writing any price, plan or feature claim.
 
-- Free is permanent, not a trial. Notes, students, classes, parent communication log, goals and accommodations are free with no cap. AI parent notes (Quick Note Home, Detailed Report) are free.
-- Pro is $4.99/month on the web. Eligible accounts get one 30-day Pro trial, no credit card. The iPhone app buys through Apple at Apple's price; a browser on any phone uses Stripe.
-- Cancelling: web subscribers ask support (info@getshorthandapp.com), who cancel in the Stripe Dashboard; the app's Stripe webhook moves the account to Free when paid access ends (immediately, or at period end if scheduled) and notes stay. No self-service web cancel exists (Customer Portal only in an unmerged app draft). App Store purchases (iPhone app): Apple ID settings. The site promises no response time.
-- Pricing page: /pricing (Free vs Pro). Wording rule: "Free plan with no time limit", never "free forever".
-- Pro adds: the Reports tab (Student Documentation Report, Meeting Prep Report, Documentation Coverage), Ask ShortHand, Shoutouts, Class Summary, Class Note mode, bulk parent emails, Import Birthdays, Quick Grade Table, School Calendar and Rotation.
-- Each teacher has their own account. No school, team or district accounts exist.
-- ShortHand never sends messages itself. Drafts open in the teacher's mail app or Gmail.
+## Experiments
 
-Re-check the app before adding numbers or new Pro claims to the site.
+**Free comment library + ShortHand CTAs (before/after, not a split test).** Launched 2026-12-01, PR #205 (`7e09d39`), production verified (create-session 410, full library renders). Window 2026-12-01 to 2026-12-28; baseline is the 28 days before. Activation read on 2027-01-04. Primary metric: real registrations whose `first_touch_attribution.landing_page` is `/report-card-comment-library` or one of the 11 report-card `/blog/<slug>` paths. Decision rule (Greg picks): keep the bridges if there are at least 3 such registrations, or if the library ShortHand card is clicked by at least 3% of library users. If library usage rises but app clicks and registrations stay near zero, leave the library free and stop investing in it. Judge rates, not counts, since December report-card season raises traffic on its own. Metric definitions: `plans/rccl-free-library-2026-11-29.md` Step 6. Readout goes to `docs/experiments-review-2026-12-29.md`. Launch checks closed 2026-12-02: production free with no RCCL price text, all 11 posts carry the bridge, both demo links carry `lp`; GA4 hits captured in production with correct params (`library_page_view`, `free_comment_copied`, `cta_click` with `library-shorthand-cta` / `report-card-shorthand-bridge`). The library click is batched by GA4 and sent at page unload, so a headless test that blocks the navigation will not see it; that is expected. 0 `begin_checkout` since 2026-11-29 and sessions use Stripe's 24h default expiry, so no library Checkout session can be open after about 22:15 ET 2026-12-02. **Readout exclusion:** Playwright test sessions on 2026-12-02, about 17:30 to 17:45 ET (Chrome, Windows, screen 1280x900), may have leaked a few `library_page_view`, `free_comment_copied` and `library-shorthand-cta` events; exclude 2026-12-02 events with `screenResolution = 1280x900`.
 
-## Live experiments (do not change their tracking or allocation)
+No A/B tests running. Both 2026 tests ended 2026-11-25 (results: `docs/experiments-review-2026-11-25.md`): the modern homepage won and is now `app/page.tsx` for everyone, and the blog CTA kept the original boxed card. Shipped in PR #196 (`c732d92`), production verified 2026-11-25. Feature flags are off. New experiments are time-boxed (AGENTS.md, "Experiments").
 
-- `homepage-modern`: 25% of human visitors get `app/modern-preview` at `/` (cookie `sh_home`, `proxy.ts`). Results read from 2026-11-16.
-  - Minor change during the test, on the date PR #190 deploys (opened 2026-11-22, Greg approved keeping it): footer text contrast raised (control arm only, the test arm has its own footer); demo hint contrast raised (both arms); "SGO" wording and the whole-school FAQ answer changed (control arm only). Text and color only, no tracking or allocation change.
-- `blog-cta-presentation`: CTA presentation test on the behavior emails post.
+**Homepage redesign experiment: COMPLETE, closed by Greg 2026-12-02. Do not reopen it.** The modern homepage was kept on directional conversion data (web-app opens per visitor in the test: old 17.5%, modern 25.0%). The earlier plan for a ~2026-12-25 "30-day re-read" is cancelled; it is not an active task.
 
 ## Pages
 
 /how-it-works redirects to /#walkthrough (a social shortlink in next.config.ts).
+Feature pages `/features/parent-communication-log`, `/features/parent-emails` and `/features/behavior-tracking` are complete for audit item B5 (first pass PR #191, upgrade PR #206, `2f5fe01`, merged 2026-12-02): an orange "Try the demo" button under the H1 with "No account needed" beneath it (GA4 labels `demo_top_<slug>`, unchanged since #191), one filled-in example with made-up first names, and exactly three FAQs (Free/Pro, what parents see, privacy). Shared pieces live in `components/FeatureExtras.tsx`. The privacy FAQs keep storage (encrypted, never sold) separate from AI processing (OpenAI, Groq backup, not used for training), matching `/privacy`; reread them whenever `/privacy` changes. The pages name Pro at $4.99/month and never mention a trial. Do not reopen B5 for these pages.
 /features/class-insights is live but noindexed and left out of the sitemap on purpose (feature hidden 2026-08-05).
 /for-schools is the page for principals and district IT (DPA, security, contact).
+
+Design: the whole public site is light (PR #196, #197, #198, #199). The website design consistency project is complete (2026-11-25), done as 3 approved PRs, each production verified the same day: A homepage restore + organized shared footer (#197), B light theme for shared-stylesheet pages and `/tools` via `app/globals.css` tokens (#198), C the self-contained free tool pages (#199, `31e4ddc`: comment generator, comment library and its paywall/restore/success pages, welcome letter, Week at a Glance, ChatGPT freebies, seating chart prompt, resources, parent communication log screen colors; print layout unchanged). Tool pages use `var(--bg)` for the page, `var(--hero-bg)` for the top band, and keep their white and pastel cards; the selected length/tone option buttons stay navy `#0f172a` on purpose. Plan decisions: inner pages adopt the homepage typography, italic serif accents only on prominent headings; inner-page navs keep their structure, colors only; use shared tokens wherever practical, tool pages included.
+Colors come from the `:root` tokens in `app/globals.css` (contrast for each noted there): `--accent` is a text color (filled controls pair it with white), buttons use `--cta-bg`/`--cta-text`, `--teal*` is the comment library and tool color, `--error` for form errors, `--input-border` for fields. The shared footer (`components/Footer.tsx`) reads only tokens. Privacy, terms, dpa and delete-account keep their own simple `<footer>`.
+Fonts: every page renders the device's system UI font, the homepage included (`:root` `--font-body`/`--font-display` in globals.css). The only web font is Fredoka, the ShortHand wordmark, served from `app/fonts/fredoka-latin.woff2` by `next/font/local` (license `app/fonts/Fredoka-OFL.txt`). Since 2026-11-25 builds download nothing from Google Fonts: a failed Google Fonts download had failed a production build, so the unused Inter import was removed and Fredoka self-hosted (same file Google served, logo renders identically).
 
 ## SEO
 
@@ -57,7 +56,8 @@ Sitemap: blog posts carry real dates; static pages carry no lastmod (no fake "mo
 
 Reference docs/funnel-decisions.md for funnel implementation details.
 Open audit items: Brain `Website Audit - 2026-11-15.md`, "Implementation Status".
+Known issues (Brain Known Bugs.md): the PostHog privacy check flags the comment generator's "Frequently asked questions" heading, likely a false positive in the check script (same heading is on public `/chatgpt-teacher-freebies`); `TrackedLink` cancels Ctrl/Cmd-click on tracked CTAs (includes the homepage nav demo button since #197); the Playwright test `tests/report-card-generator.spec.ts` fails on main because a strict `getByRole('status')` matches two status regions on the page (test issue, seen 2026-11-25, not caused by the design PRs).
 
 ## Last reviewed
 
-2026-11-22
+2026-11-25
