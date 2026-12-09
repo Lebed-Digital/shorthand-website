@@ -21,6 +21,15 @@ const demo = 'https://app.getshorthandapp.com/?demo=true';
 const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.lebeddigital.shorthand';
 const APP_STORE_URL = 'https://apps.apple.com/us/app/shorthand-for-teachers/id6811725040';
 const TECH_LEARNING_URL = 'https://www.techlearning.com/learning/edtech/edtech-show-and-tell-november-2026';
+// G2 aggregate rating. G2's Community Guidelines (Vendor Content Guidelines
+// Cheat Sheet, checked 2026-12-08) let a free-plan seller show its own
+// aggregated star rating with a backlink to its G2 profile and the citation
+// "Source: G2.com, Inc.". No G2 logo, badge, star graphics or review quotes:
+// those need a license or a paid plan. Keep the rating and count in sync with
+// the live G2 page whenever a new review is published.
+const G2_URL = 'https://www.g2.com/products/lebed-digital-shorthand/reviews';
+const G2_RATING = '5/5';
+const G2_REVIEW_COUNT = 1;
 
 const FAQ: { q: string; a: React.ReactNode }[] = [
   {
@@ -76,7 +85,7 @@ export default function Home() {
           <TrackedLink href={APP_STORE_URL} label="app_store_badge"><Image src="/badges/app-store-badge.svg" alt="Download on the App Store" width={126} height={42} unoptimized /></TrackedLink>
           <TrackedLink href={PLAY_STORE_URL} label="google_play_badge"><Image src="/badges/google-play-badge.png" alt="Get it on Google Play" width={162} height={63} /></TrackedLink>
         </div>
-        <p className={styles.press}>Featured in <a href={TECH_LEARNING_URL} target="_blank" rel="noopener noreferrer">Tech &amp; Learning&apos;s Edtech Show &amp; Tell</a>, November 2026</p>
+        <p className={styles.press}>Featured in <a href={TECH_LEARNING_URL} target="_blank" rel="noopener noreferrer">Tech &amp; Learning&apos;s Edtech Show &amp; Tell</a>, November 2026<br /><a href={G2_URL} target="_blank" rel="noopener noreferrer">Rated {G2_RATING} on G2 ({G2_REVIEW_COUNT} {G2_REVIEW_COUNT === 1 ? 'review' : 'reviews'})</a>. Source: G2.com, Inc.</p>
       </section>
       <section id="features" className={styles.features}>
         <div className={styles.sectionIntro} data-reveal><span className={styles.eyebrow}>FROM A QUICK NOTE TO A CLEAR PICTURE</span><h2>Your memory is doing enough.<br /><em>Give it some backup.</em></h2></div>
