@@ -31,7 +31,7 @@ export default function TermsPage() {
       <div className="detail-hero">
         <div className="detail-label">Legal</div>
         <h1 className="detail-heading">Terms of Service</h1>
-        <p className="detail-sub">Last updated: April 2, 2026</p>
+        <p className="detail-sub">Last updated: December 10, 2026</p>
       </div>
 
       <div className="detail-body" style={{ maxWidth: '720px', margin: '0 auto', padding: '0 1.5rem 4rem' }}>
@@ -74,10 +74,13 @@ export default function TermsPage() {
         <h2>8. Limitation of Liability</h2>
         <p>To the maximum extent permitted by law, Lebed Digital LLC shall not be liable for any indirect, incidental, or consequential damages arising from your use of the App.</p>
 
-        <h2>9. Changes to Terms</h2>
+        <h2>9. Subscriptions and Account Deletion</h2>
+        <p>If you pay for ShortHand Pro on the website, deleting your ShortHand account cancels that subscription first. If you subscribed in the iPhone app, Apple bills you, and deleting your ShortHand account does not cancel it. To cancel, open iPhone Settings, tap your name, then Subscriptions. If you subscribed in the Android app, Google Play bills you, and deleting your ShortHand account does not cancel it. To cancel, open the Google Play Store app and go to Payments and subscriptions.</p>
+
+        <h2>10. Changes to Terms</h2>
         <p>We may update these Terms from time to time. Continued use of the App after changes are posted constitutes your acceptance of the revised Terms.</p>
 
-        <h2>10. Contact</h2>
+        <h2>11. Contact</h2>
         <p>Questions about these Terms? Contact us at <a href="mailto:info@getshorthandapp.com" style={{ color: 'var(--accent)' }}>info@getshorthandapp.com</a>.</p>
 
       </div>
