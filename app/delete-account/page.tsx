@@ -114,6 +114,21 @@ export default function DeleteAccountPage() {
           </div>
 
           <div className="privacy-card">
+            <div className="privacy-icon">💳</div>
+            <div className="privacy-title">If You Pay for ShortHand Pro</div>
+            <div className="privacy-desc">
+              If you pay on the website, deleting your account from inside the app cancels
+              that subscription first.<br /><br />
+              If you subscribed in the iPhone app, Apple bills you, and deleting your
+              ShortHand account does not cancel it. To cancel, open iPhone Settings, tap your
+              name, then Subscriptions.<br /><br />
+              If you subscribed in the Android app, Google Play bills you, and deleting your
+              ShortHand account does not cancel it. To cancel, open the Google Play Store app,
+              tap your profile picture, then Payments and subscriptions, then Subscriptions.
+            </div>
+          </div>
+
+          <div className="privacy-card">
             <div className="privacy-icon">📊</div>
             <div className="privacy-title">What May Be Retained</div>
             <div className="privacy-desc">
