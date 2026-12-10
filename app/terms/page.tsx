@@ -75,7 +75,7 @@ export default function TermsPage() {
         <p>To the maximum extent permitted by law, Lebed Digital LLC shall not be liable for any indirect, incidental, or consequential damages arising from your use of the App.</p>
 
         <h2>9. Subscriptions and Account Deletion</h2>
-        <p>If you pay for ShortHand Pro on the website, deleting your ShortHand account cancels that subscription first. If you subscribed in the iPhone app, Apple bills you, and deleting your ShortHand account does not cancel it. To cancel, open iPhone Settings, tap your name, then Subscriptions. If you subscribed in the Android app, Google Play bills you, and deleting your ShortHand account does not cancel it. To cancel, open the Google Play Store app and go to Payments and subscriptions.</p>
+        <p>If you pay for ShortHand Pro on the website, deleting your ShortHand account from inside the app cancels that subscription first. If you subscribed in the iPhone app, Apple bills you, and deleting your ShortHand account does not cancel it. To cancel, open iPhone Settings, tap your name, then Subscriptions. If you subscribed in the Android app, Google Play bills you, and deleting your ShortHand account does not cancel it. To cancel, open the Google Play Store app, tap your profile picture, then Payments and subscriptions, then Subscriptions.</p>
 
         <h2>10. Changes to Terms</h2>
         <p>We may update these Terms from time to time. Continued use of the App after changes are posted constitutes your acceptance of the revised Terms.</p>
