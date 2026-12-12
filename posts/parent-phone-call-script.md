@@ -88,6 +88,8 @@ You are the professional in the room. Even when the room is a phone call. I have
 
 ## Document Everything Immediately
 
+Before you hang up, ask, "When should we check back?" Then [write a short follow-up email](/blog/parent-email-after-difficult-phone-call) while the conversation is fresh.
+
 The moment you hang up the phone, your job is not over. You have to document the call.
 
 If it is not written down, it did not happen. That is the golden rule of teaching.
