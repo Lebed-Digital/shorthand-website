@@ -73,6 +73,12 @@ Best regards,
 
 [Your Name]
 
+**One conversation, two short notes**
+
+Here is a made-up example of how one call turns into two notes. In your [parent contact log](/tools/parent-communication-log), write: "Agreed to try a quieter workspace. Check Friday whether getting started was easier."
+
+For the family: "Thanks for talking with me today. We'll try a quieter spot during independent work. I'll check in Friday to let you know how it went."
+
 #### Template 2: Factual follow-up for a heated or confrontational call
 
 Subject: Summary of phone call: [Date]

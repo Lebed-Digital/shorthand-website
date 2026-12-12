@@ -144,7 +144,9 @@ This is the most underused template on the list. After any verbal conversation a
 > Best,
 > [Your Name]
 
-**Why it works:** No ambiguity about what was agreed. No "I thought you said" conversations later. If the situation ever escalates to an IEP or administrative level, you have documentation that shows you communicated proactively and established a plan. And if the call itself went badly, here is [how to write a follow-up email after a difficult parent phone call](/blog/parent-email-after-difficult-phone-call) without reigniting the conflict.
+**Why it works:** No ambiguity about what was agreed. No "I thought you said" conversations later.
+
+**After you send it, save one line for yourself.** What did you agree to try, and when will you check back? For example, "Try a quieter spot for independent work. Check in Friday." Write it in the [free parent contact log](/tools/parent-communication-log) while the conversation is fresh. And if the call itself went badly, here is [how to write a follow-up email after a difficult parent phone call](/blog/parent-email-after-difficult-phone-call) without reigniting the conflict.
 
 ---
 
@@ -188,8 +190,6 @@ If you're relying on memory at 4 PM, you're going to write vague emails. "He was
 That second version is a professional document. It's useful in a parent meeting. It's useful in an IEP. The first version is noise.
 
 This is exactly the problem I built [ShortHand](https://app.getshorthandapp.com?demo=true) to solve. You log notes in under 5 seconds during the day: voice-to-text while walking, one tap to select the student. When 4 PM rolls around, choose your notes and ask ShortHand to draft a parent email. You review it, adjust the tone if needed, and send.
-
-If you're not ready for an app yet and just want somewhere to jot down every call and email as it happens, our free [parent communication log](/tools/parent-communication-log) is a printable option you can fill in on screen or by hand.
 
 One more thing worth naming: when a behavior incident was genuinely hard, the first instinct is to write an email that sounds like how you feel. That email is usually not the one to send. The templates above are intentionally calm and factual. That is not minimizing what happened. It is protecting you and making it more likely the parent can actually hear what you are saying. Objective, professional wording lands better than emotional wording, especially when the relationship is already under strain.
 
