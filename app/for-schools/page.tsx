@@ -126,6 +126,16 @@ export default function ForSchoolsPage() {
               <ul style={listStyle}>
                 <li><strong style={strong}>Features:</strong>{' '}automatic note tagging, report and parent-message drafts, summaries, answers to questions about the teacher&apos;s own notes, and roster, birthday, and calendar imports.</li>
                 <li>Requests go from ShortHand&apos;s servers, not the teacher&apos;s browser. Most features use OpenAI first and send the same request to Groq if OpenAI times out or returns certain errors. School calendar PDF scanning uses OpenAI only.</li>
+                <li>
+                  <strong style={strong}>Models (verified December 2026):</strong>
+                  <ul style={{ ...listStyle, marginTop: '0.6rem' }}>
+                    <li><strong style={strong}>Primary:</strong>{' '}OpenAI <code>gpt-5.6-luna</code>.</li>
+                    <li><strong style={strong}>Fallback:</strong>{' '}<code>openai/gpt-oss-120b</code>, an open-weight model that runs on Groq&apos;s servers. It is used only if the OpenAI request times out or returns certain errors, and those requests go to Groq, not OpenAI.</li>
+                    <li><strong style={strong}>Limited retry:</strong>{' '}if that Groq model is unavailable, four features try once more with <code>qwen/qwen3.6-27b</code>, also on Groq: detailed reports, Quick Note parent messages, documentation summaries, and questions about a student&apos;s notes.</li>
+                    <li><strong style={strong}>Write Report:</strong>{' '}Quick Note and Detailed drafts start with OpenAI and can use both fallback steps if needed. Refining a draft can fall back to Groq&apos;s GPT-OSS model only.</li>
+                    <li><strong style={strong}>Free tool:</strong>{' '}the free comment generator at app.getshorthandapp.com/free-tool needs no account and uses Groq <code>openai/gpt-oss-120b</code> only.</li>
+                  </ul>
+                </li>
                 <li>When a note is saved without tags chosen by the teacher, its text is sent to the AI provider in the background to suggest tags. A provider receives whatever is in that text, which can include full names, accommodations, or goals. Imports can also send pasted parent contact details.</li>
                 <li>Neither provider uses this data to train models. ShortHand has turned off optional data sharing with OpenAI. Under standard API data controls, OpenAI may retain inputs and outputs for up to 30 days, primarily for abuse monitoring. Groq is configured for Zero Data Retention.</li>
                 <li>Teachers review drafts before using them and choose whether to add suggested goals. Automatic tagging can add tags to saved notes. Decisions about grades, placement, and discipline stay with educators.</li>
