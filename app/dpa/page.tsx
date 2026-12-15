@@ -36,7 +36,7 @@ export default function DpaPage() {
           in compliance with FERPA, COPPA, and applicable state privacy laws.
         </p>
         <p style={{ color: 'var(--text-dim)', fontSize: '0.85rem', marginTop: '0.5rem' }}>
-          Last updated: November 2026
+          Last updated: December 2026
         </p>
       </div>
 
@@ -79,6 +79,7 @@ export default function DpaPage() {
             <div className="privacy-title">Scope and Purpose</div>
             <div className="privacy-desc">
               ShortHand processes Student Data solely to provide the services described in the ShortHand application: classroom note-taking, behavior tracking, AI-assisted features (automatic note tagging, report and message drafting, summaries, and roster and calendar imports), and related teacher productivity features.<br /><br />
+              ShortHand does not use any customer data, including teacher-authored notes, reports, messages and student information, to train, fine-tune or improve AI models. This includes notes that contain no student information.<br /><br />
               ShortHand acts as a &quot;School Official&quot; under FERPA with a legitimate educational interest, processing Student Data only on behalf of and under the instructions of the School.
             </div>
           </div>
