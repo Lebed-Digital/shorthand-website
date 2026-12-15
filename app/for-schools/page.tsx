@@ -130,9 +130,9 @@ export default function ForSchoolsPage() {
                   <strong style={strong}>Models (verified December 2026):</strong>
                   <ul style={{ ...listStyle, marginTop: '0.6rem' }}>
                     <li><strong style={strong}>Primary:</strong>{' '}OpenAI <code>gpt-5.6-luna</code>.</li>
-                    <li><strong style={strong}>Fallback:</strong>{' '}<code>openai/gpt-oss-120b</code>, an open-weight model that runs on Groq&apos;s servers. Fallback requests go to Groq, not OpenAI.</li>
+                    <li><strong style={strong}>Fallback:</strong>{' '}<code>openai/gpt-oss-120b</code>, an open-weight model that runs on Groq&apos;s servers. It is used only if the OpenAI request times out or returns certain errors, and those requests go to Groq, not OpenAI.</li>
                     <li><strong style={strong}>Limited retry:</strong>{' '}if that Groq model is unavailable, four features try once more with <code>qwen/qwen3.6-27b</code>, also on Groq: detailed reports, Quick Note parent messages, documentation summaries, and questions about a student&apos;s notes.</li>
-                    <li><strong style={strong}>Write Report:</strong>{' '}Quick Note and Detailed drafts use all three steps above. Refining a draft uses OpenAI, then Groq, with no Qwen retry.</li>
+                    <li><strong style={strong}>Write Report:</strong>{' '}Quick Note and Detailed drafts start with OpenAI and can use both fallback steps if needed. Refining a draft can fall back to Groq&apos;s GPT-OSS model only.</li>
                     <li><strong style={strong}>Free tool:</strong>{' '}the free comment generator at app.getshorthandapp.com/free-tool needs no account and uses Groq <code>openai/gpt-oss-120b</code> only.</li>
                   </ul>
                 </li>
