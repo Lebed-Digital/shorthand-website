@@ -56,7 +56,7 @@ export default function Home() {
     <nav className={styles.nav} aria-label="Main navigation">
       <Link href="/" className={styles.logo}><Image src="/branding/shorthand/sh-teachers-icon.png" alt="" width={40} height={40} priority style={{ borderRadius: 9 }} /> ShortHand</Link>
       <div className={styles.links}><a href="#features">Features</a><a href="#walkthrough">Walkthrough</a><Link href="/tools">Free tools</Link><Link href="/blog">Blog</Link></div>
-      <div className={styles.navRight}><span className={styles.navSignIn}><SignInLink /></span><TrackedLink href={demo} label="nav_get_shorthand" className={styles.navCta}>Try the demo</TrackedLink><MobileMenu /></div>
+      <div className={styles.navRight}><span className={styles.navSignIn}><SignInLink /></span><TrackedLink href={demo} label="nav_get_shorthand" className={styles.navCta}>Get ShortHand</TrackedLink><MobileMenu /></div>
     </nav>
     <ScrollMotion><main>
       <section className={styles.hero}>
