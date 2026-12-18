@@ -35,7 +35,7 @@ function isQuotation(el: Element): boolean {
 }
 
 // The element that stands for the whole example `node` sits in, or null.
-function exampleAt(node: Node): Element | null {
+export function exampleAt(node: Node): Element | null {
   const start = node instanceof Element ? node : node.parentElement;
   if (!start?.closest('.blog-content')) return null;
 

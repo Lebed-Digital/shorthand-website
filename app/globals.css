@@ -1294,6 +1294,16 @@ footer {
   max-width: 520px;
 }
 
+/* One line under a copied example comment (components/CopyAppNudge.tsx). */
+.blog-content .blog-copy-nudge { list-style: none; }
+.blog-content .blog-copy-nudge p {
+  margin: 0.25rem 0 1rem;
+  padding-left: 0.85rem;
+  border-left: 2px solid var(--accent-border);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
 .blog-workflow-bridge {
   margin: 2rem 0;
   padding: 1.4rem;
