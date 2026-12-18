@@ -1295,8 +1295,9 @@ footer {
 }
 
 /* One line under a copied example comment (components/CopyAppNudge.tsx). */
+.blog-content .blog-copy-nudge { list-style: none; }
 .blog-content .blog-copy-nudge p {
-  margin: -0.5rem 0 1.5rem;
+  margin: 0.25rem 0 1rem;
   padding-left: 0.85rem;
   border-left: 2px solid var(--accent-border);
   font-size: 0.92rem;

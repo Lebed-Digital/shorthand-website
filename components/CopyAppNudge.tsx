@@ -6,16 +6,17 @@ import TrackedLink from './TrackedLink';
 import { exampleAt } from './BlogExampleCopyTracker';
 
 // After a reader copies one of the post's example comments, one quiet line
-// appears under that example's list pointing to ShortHand. Once per page load.
+// appears right under that comment pointing to ShortHand. Once per page load.
 //
 // Like BlogExampleCopyTracker, only where the selection sits is read. The
 // copied text and the clipboard are never read, and nothing new is sent to
 // analytics: a click on the link is counted by the existing app_link_clicked
-// (blog_body) and GA4 cta_click events.
+// (blog_body) and GA4 cta_click events. Only GA4 (cta_destination
+// report-card-copy-nudge) tells this link apart from the post's other in-body
+// app links.
 //
-// The line goes after the example's top-level block (the whole list, not the
-// list item), so the item's text stays exactly what the copy tracker matches
-// and every example keeps its position number.
+// The line is a sibling of the copied example, never inside it, so every
+// example's text stays what the copy tracker matches and keeps its number.
 export default function CopyAppNudge({ sourceSlug }: { sourceSlug: string }) {
   const [host, setHost] = useState<HTMLElement | null>(null);
 
@@ -27,13 +28,11 @@ export default function CopyAppNudge({ sourceSlug }: { sourceSlug: string }) {
       const example = exampleAt(range.startContainer) ?? (range.endOffset > 0 ? exampleAt(range.endContainer) : null);
       if (!example) return;
 
-      let block: Element = example;
-      while (block.parentElement && block.parentElement.tagName !== 'DIV') block = block.parentElement;
-      const aside = document.createElement('aside');
-      aside.className = 'blog-copy-nudge';
-      aside.setAttribute('aria-label', 'ShortHand');
-      block.after(aside);
-      setHost(aside);
+      // A list item gets a sibling item, so the list stays valid HTML.
+      const line = document.createElement(example.tagName === 'LI' ? 'li' : 'aside');
+      line.className = 'blog-copy-nudge';
+      example.after(line);
+      setHost(line);
       document.removeEventListener('copy', handleCopy);
     }
 
@@ -43,7 +42,7 @@ export default function CopyAppNudge({ sourceSlug }: { sourceSlug: string }) {
 
   if (!host) return null;
   return createPortal(
-    <p role="status">
+    <p>
       Copied. The best comments add one real moment from this child. ShortHand keeps those quick notes by student, so next term they are already there.{' '}
       <TrackedLink href="https://app.getshorthandapp.com?demo=true" label="report-card-copy-nudge" ctaSource={sourceSlug}>
         Try the demo ↗
