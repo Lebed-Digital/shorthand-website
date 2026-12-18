@@ -10,6 +10,7 @@ import ClassDojoProductProof from '../../../components/ClassDojoProductProof';
 import BlogWorkflowBridge from '../../../components/BlogWorkflowBridge';
 import TrackedBlogContent from '../../../components/TrackedBlogContent';
 import BlogExampleCopyTracker from '../../../components/BlogExampleCopyTracker';
+import CopyAppNudge from '../../../components/CopyAppNudge';
 import { getAllPosts, getPost, getRelatedPosts } from '../../../lib/posts';
 import { getFreeSliceData } from '../../../lib/report-card-teaser';
 import { blogExampleType } from '../../../lib/posthog-events';
@@ -23,6 +24,10 @@ const RESOURCE_OFFER_MARKER = '<p>RESOURCEOFFERMARKER</p>';
 const LIBRARY_CTA_MARKER = 'LIBRARYCTAMARKER';
 const CLASSDOJO_PRODUCT_PROOF_MARKER = '<p>CLASSDOJOPRODUCTPROOFMARKER</p>';
 const WORKFLOW_BRIDGE_MARKER = '<p>WORKFLOWBRIDGEMARKER</p>';
+
+// The two most-read report card posts, where readers copy comments but almost
+// never open the app (PostHog, Oct-Dec 2026). See components/CopyAppNudge.tsx.
+const COPY_APP_NUDGE_POSTS = new Set(['preschool-report-card-comments', 'report-card-comments-for-behavior']);
 
 const WORKFLOW_BRIDGES: Record<string, {
   title: string;
@@ -315,6 +320,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
           exactly that set of posts, so the two cannot drift apart. */}
       <BlogNav showLibraryCta={Boolean(libraryIntro)} />
       {exampleType && <BlogExampleCopyTracker exampleType={exampleType} />}
+      {COPY_APP_NUDGE_POSTS.has(slug) && <CopyAppNudge sourceSlug={slug} />}
 
       <main>
       <article style={{ maxWidth: '720px', margin: '0 auto', padding: '6rem 1.5rem 5rem' }}>
