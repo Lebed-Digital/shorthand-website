@@ -3,6 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import AnimatedLogo from '../../components/AnimatedLogo';
 import Footer from '../../components/Footer';
+import HonorlyPrivacyGold, { honorlyLink } from '../../components/HonorlyPrivacyGold';
 
 export const metadata: Metadata = {
   title: 'Press & Mentions | ShortHand',
@@ -17,12 +18,20 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://getshorthandapp.com/press' },
 };
 
-const mentions = [
+const mentions: { id?: string; name: string; mark?: React.ReactNode; desc: string; href: string; cta: string }[] = [
   {
     name: 'Tech & Learning',
     desc: 'ShortHand was featured in Edtech Show & Tell, November 2026, a roundup of classroom tools from the editors of Tech & Learning.',
     href: 'https://www.techlearning.com/learning/edtech/edtech-show-and-tell-november-2026',
     cta: 'Read the feature',
+  },
+  {
+    id: 'honorly-privacy-gold',
+    name: 'Honorly K-12 AI Index',
+    mark: <HonorlyPrivacyGold />,
+    desc: '9/12 for ShortHand’s public privacy documentation and written confirmations, reviewed December 15, 2026. Honorly’s separate verdict on Write Reports, tested the same day, was “Recommended with caveats.”',
+    href: honorlyLink.href,
+    cta: 'Read the review',
   },
   {
     name: 'SaaS Browser',
@@ -91,6 +100,7 @@ export default function PressPage() {
           {mentions.map((m) => (
             <a
               key={m.name}
+              id={m.id}
               href={m.href}
               target="_blank"
               rel="noopener noreferrer"
@@ -106,12 +116,14 @@ export default function PressPage() {
                 textDecoration: 'none',
                 color: 'inherit',
                 flexWrap: 'wrap',
+                scrollMarginTop: '110px',
               }}
             >
               <div style={{ maxWidth: '520px' }}>
                 <div style={{ fontWeight: 700, fontSize: '1.1rem', color: 'var(--text)', marginBottom: '0.35rem' }}>
                   {m.name}
                 </div>
+                {m.mark}
                 <p style={{ margin: 0, fontSize: '0.92rem', color: 'var(--text-dim)', lineHeight: 1.6 }}>
                   {m.desc}
                 </p>

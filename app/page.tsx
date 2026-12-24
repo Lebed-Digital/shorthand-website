@@ -8,6 +8,7 @@ import MobileMenu from './MobileMenu';
 import WalkthroughVideo from './WalkthroughVideo';
 import SignInLink from './SignInLink';
 import Footer from '../components/Footer';
+import HonorlyPrivacyGold, { honorlyLink } from '../components/HonorlyPrivacyGold';
 import { features } from '../components/FeatureNav';
 
 // The homepage. It won the `homepage-modern` test (2026-11-25, results in
@@ -76,7 +77,10 @@ export default function Home() {
           <TrackedLink href={APP_STORE_URL} label="app_store_badge"><Image src="/badges/app-store-badge.svg" alt="Download on the App Store" width={126} height={42} unoptimized /></TrackedLink>
           <TrackedLink href={PLAY_STORE_URL} label="google_play_badge"><Image src="/badges/google-play-badge.png" alt="Get it on Google Play" width={162} height={63} /></TrackedLink>
         </div>
-        <p className={styles.press}>Featured in <a href={TECH_LEARNING_URL} target="_blank" rel="noopener noreferrer">Tech &amp; Learning&apos;s Edtech Show &amp; Tell</a>, November 2026</p>
+        <p id="recognition" className={styles.press}>
+          Featured in <a href={TECH_LEARNING_URL} target="_blank" rel="noopener noreferrer">Tech &amp; Learning&apos;s Edtech Show &amp; Tell</a><br />
+          Rated <b>Privacy Gold</b>{' '}by the <a {...honorlyLink}>Honorly K-12 AI Index</a>
+        </p>
       </section>
       <section id="features" className={styles.features}>
         <div className={styles.sectionIntro} data-reveal><span className={styles.eyebrow}>FROM A QUICK NOTE TO A CLEAR PICTURE</span><h2>Your memory is doing enough.<br /><em>Give it some backup.</em></h2></div>
@@ -126,6 +130,11 @@ export default function Home() {
             <li><b>No data selling</b><span>Your notes and student information are never sold or used for advertising.</span></li>
             <li><b>Your notes, your account</b><span>Your classroom records are protected with encryption and account-level access controls. You can delete your account and notes when you stop using ShortHand.</span></li>
           </ul>
+          <div id="honorly-privacy-gold" className={styles.honorly}>
+            <HonorlyPrivacyGold />
+            <p>9/12 from the Honorly K-12 AI Index for our public privacy documentation and written confirmations, reviewed December 15, 2026.</p>
+            <a {...honorlyLink}>Read the Honorly review ↗</a>
+          </div>
           <div className={styles.cardLinks}><Link href="/for-schools">For schools and district IT ↗</Link><Link href="/privacy">Privacy policy ↗</Link></div>
         </article>
       </section>

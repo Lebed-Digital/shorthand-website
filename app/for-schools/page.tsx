@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import AppLink from '../../components/AppLink';
 import Footer from '../../components/Footer';
+import HonorlyPrivacyGold, { honorlyLink } from '../../components/HonorlyPrivacyGold';
 import CopyEmail from './CopyEmail';
 
 const PAGE_URL = 'https://getshorthandapp.com/for-schools';
@@ -165,6 +166,10 @@ export default function ForSchoolsPage() {
             <div className="privacy-desc">
               <ul style={listStyle}>
                 <li><strong style={strong}>Documents:</strong>{' '}<Link href="/privacy" style={link}>Privacy Policy</Link>,{' '}<Link href="/dpa" style={link}>Data Processing Agreement</Link>,{' '}<Link href="/terms" style={link}>Terms of Service</Link>,{' '}<Link href="/delete-account" style={link}>Account Deletion</Link>.</li>
+                <li id="honorly-privacy-gold" style={{ scrollMarginTop: '110px' }}>
+                  <HonorlyPrivacyGold />
+                  9/12 from the Honorly K-12 AI Index, reviewed December 15, 2026. The score covers ShortHand&apos;s public privacy documentation and written confirmations. It doesn&apos;t measure how the app behaves in practice, and it isn&apos;t a certification.{' '}<a {...honorlyLink} style={link}>Read the Honorly review</a>.
+                </li>
                 <li><strong style={strong}>Signed DPA:</strong>{' '}email <a href="mailto:info@getshorthandapp.com?subject=Signed%20DPA%20request" style={link}>info@getshorthandapp.com</a>{' '}with your district name for a countersigned copy of ShortHand&apos;s DPA, returned within 2 business days.</li>
                 <li><strong style={strong}>District-specific agreements or review questions:</strong>{' '}email <a href="mailto:info@getshorthandapp.com" style={link}>info@getshorthandapp.com</a>. Any agreement is reviewed before it is signed.</li>
                 <li>Under the DPA, schools decide who may enter Student Data and obtain any required consents.</li>
