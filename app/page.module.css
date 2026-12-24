@@ -29,7 +29,8 @@
 .heroDemo{grid-area:demo}
 .badges{grid-area:badges;display:flex;gap:14px;align-items:center;margin-top:28px}
 .badges img{display:block;height:44px;width:auto}
-.press{grid-area:press;margin:18px 0 0;font-size:13px;font-weight:400;color:#4d5f58}
+.press{grid-area:press;scroll-margin-top:110px;margin:18px 0 0;font-size:13px;font-weight:400;color:#4d5f58}
+.press b{font-weight:600}
 .page .press a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .hero h1{font-size:clamp(42px,5.2vw,72px);line-height:1.05;letter-spacing:-.04em;font-weight:600;margin:24px 0}
 .heroCopy>p{max-width:520px;font-size:18px;color:#58645e}
@@ -97,6 +98,8 @@
 .planList{list-style:none;padding:0;margin:4px 0 0;display:flex;flex-direction:column;gap:12px}
 .planList b{display:block;font-size:15px;font-weight:700;color:#172d29}
 .cardLinks{display:flex;flex-wrap:wrap;gap:0 24px}
+.honorly{margin-top:18px;padding-top:18px;border-top:1px solid #172d2924;scroll-margin-top:110px}
+.honorly a{margin-top:6px}
 
 /* Shared <Footer />: its colors come from the :root tokens. These rules only
    undo `.page a{color:inherit}` for its links. */
