@@ -8,6 +8,13 @@ test('parent communication log: fill fields, add rows, and toggle print view', a
   await expect(page.getByRole('heading', { name: 'Free Parent Communication Log' })).toBeVisible();
 
   await page.getByPlaceholder('Your name').fill('Ms. Rivera');
+
+  // The blank sheet downloads as is, and leaves what was typed alone.
+  const [blank] = await Promise.all([
+    page.waitForEvent('download'),
+    page.getByRole('link', { name: 'Download blank PDF' }).click(),
+  ]);
+  expect(blank.suggestedFilename()).toBe('parent-contact-documentation-log.pdf');
   await expect(page.getByPlaceholder('Your name')).toHaveValue('Ms. Rivera');
 
   await page.getByPlaceholder('Student name').first().fill('Jordan P.');

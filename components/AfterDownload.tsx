@@ -10,7 +10,9 @@ import TrackedLink from './TrackedLink';
  *
  * Nothing is asked for and nothing new is stored. A click on the button is the
  * ordinary GA4 cta_click with cta_destination "post-download-note" and this
- * placement's own `source`, separate from the click on the PDF. It says the
+ * placement's own `source`, separate from the click on the PDF. In PostHog it is
+ * app_link_clicked with cta_location "post_download", read off the
+ * data-post-download attribute by instrumentation-client.ts. Both say the
  * button was clicked, not that the app opened or a note was saved.
  * How to read it: docs/post-download-next-step.md.
  */
@@ -27,7 +29,7 @@ export default function AfterDownload({ source, children }: { source: string; ch
       {/* Always in the page, so a screen reader announces the line when it appears. */}
       <div role="status">
         {downloaded && (
-          <div style={{ marginTop: 18, borderTop: '1px solid #cbd5e1', paddingTop: 16 }}>
+          <div data-post-download style={{ marginTop: 18, borderTop: '1px solid #cbd5e1', paddingTop: 16 }}>
             <p style={{ fontSize: 15, color: '#334155', margin: '0 0 12px', lineHeight: 1.6 }}>
               Want to try the next step? Save one note for a sample student. No sign-up needed.
             </p>

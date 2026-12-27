@@ -20,6 +20,7 @@ const marketingLink = {
   inNav: false,
   inFooter: false,
   inBlogBody: false,
+  inPostDownload: false,
 };
 const appLink = { ...marketingLink, hostname: 'app.getshorthandapp.com', pathname: '/', search: '?demo=true', sameSite: false };
 
@@ -44,6 +45,10 @@ test('a link to the app is an app_link_clicked, located by where it sits on the 
   assert.deepEqual(located({ inNav: true }), { destination: 'web_app', cta_location: 'nav' });
   assert.deepEqual(located({ inFooter: true }), { destination: 'web_app', cta_location: 'footer' });
   assert.deepEqual(located({ inBlogBody: true }), { destination: 'web_app', cta_location: 'blog_body' });
+  // Shown after a download it is its own place, even inside a post.
+  const afterDownload = located({ inBlogBody: true, inPostDownload: true })!;
+  assert.deepEqual(afterDownload, { destination: 'web_app', cta_location: 'post_download' });
+  assert.deepEqual(filterCustomEvent({ event: 'app_link_clicked', properties: { ...afterDownload } })?.properties, afterDownload);
 });
 
 test("only ShortHand's own Play Store listing counts as an app link", () => {
@@ -81,6 +86,14 @@ test('the blank planner and its filled-in example are counted separately, and bo
     assert.deepEqual(hit, { name: 'resource_downloaded', props: { resource, resource_type: 'pdf' } });
     assert.deepEqual(filterCustomEvent({ event: hit!.name, properties: { ...hit!.props } })?.properties, hit!.props);
   }
+});
+
+test('every PDF in /public has its own key, and each key survives the filter', () => {
+  const files = fs.readdirSync('public').filter((f) => f.endsWith('.pdf'));
+  const keys = files.map((f) => pdfResource(`/${f}`));
+  assert.deepEqual(files.filter((_, i) => keys[i] === 'other'), []);
+  assert.equal(new Set(keys).size, files.length);
+  for (const resource of keys) assert.ok((CUSTOM_EVENTS.resource_downloaded.resource as readonly string[]).includes(resource));
 });
 
 test('a PDF that is not listed is counted as "other", never by its file name', () => {

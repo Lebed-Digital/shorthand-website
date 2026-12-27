@@ -419,12 +419,27 @@ marketing = marketing.concat(await pageTexts(page));
 const download = page.waitForEvent('download');
 await page.locator('a[download]').first().click();
 await (await download).cancel().catch(() => {});
-for (const file of ['positive-parent-phone-call-planner.pdf', 'positive-parent-phone-call-planner-example.pdf']) {
-  const planner = page.waitForEvent('download');
+for (const file of [
+  'positive-parent-phone-call-planner.pdf',
+  'positive-parent-phone-call-planner-example.pdf',
+  'positive-email-starters.pdf',
+  'missing-work-message-planner.pdf',
+  'student-behavior-report-form.pdf',
+  'behavior-plan-at-a-glance.pdf',
+  'iep-meeting-notes-sheet.pdf',
+  'kindergarten-comment-planner.pdf',
+  'behavior-tracking-app-checklist.pdf',
+]) {
+  const sheet = page.waitForEvent('download');
   await page.locator(`a[href="/${file}"]`).click();
-  await (await planner).cancel().catch(() => {});
+  await (await sheet).cancel().catch(() => {});
 }
 await rest();
+// The link to the app that appears under a PDF once it has been clicked.
+await page.locator('[data-post-download] a').last().click();
+await page.waitForURL(/app\.getshorthandapp\.com/, { timeout: 15000 }).catch(() => {});
+check('after a download: the click really left the site for the app stand-in', /app\.getshorthandapp\.com/.test(page.url()), page.url());
+await page.waitForTimeout(3000);
 
 // The email-gated PDF, then the nav link to the app from the same post. The
 // second click really leaves the page, so it also shows the event survives.
@@ -564,6 +579,7 @@ const sent = customEvents.map((e) => `${e.event} ${JSON.stringify(own(e))}`).sor
 const expected = [
   'app_link_clicked {"cta_location":"nav","destination":"web_app"}',
   'app_link_clicked {"cta_location":"page","destination":"play_store"}',
+  'app_link_clicked {"cta_location":"post_download","destination":"web_app"}',
   // Once, for the template. The prose copied just before it sent nothing.
   'blog_example_copied {"copy_method":"text_selection","example_number":"1","example_type":"email"}',
   'free_tool_completed {"action":"generate","tool":"report-card-comment"}',
@@ -576,6 +592,13 @@ const expected = [
   // The blank planner and its filled-in example, one click each.
   'resource_downloaded {"resource":"positive-call-planner","resource_type":"pdf"}',
   'resource_downloaded {"resource":"positive-call-planner-example","resource_type":"pdf"}',
+  'resource_downloaded {"resource":"positive-email-starters","resource_type":"pdf"}',
+  'resource_downloaded {"resource":"missing-work-planner","resource_type":"pdf"}',
+  'resource_downloaded {"resource":"behavior-report-form","resource_type":"pdf"}',
+  'resource_downloaded {"resource":"behavior-plan-at-a-glance","resource_type":"pdf"}',
+  'resource_downloaded {"resource":"iep-meeting-notes","resource_type":"pdf"}',
+  'resource_downloaded {"resource":"kindergarten-comment-planner","resource_type":"pdf"}',
+  'resource_downloaded {"resource":"behavior-app-checklist","resource_type":"pdf"}',
   'tool_output_copied {"tool":"comment-library"}',
   'tool_output_copied {"tool":"freebie-hunter-gmail-addon"}',
   'tool_output_copied {"tool":"freebie-hunter-prompt"}',
