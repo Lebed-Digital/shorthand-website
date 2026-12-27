@@ -27,6 +27,8 @@ And you think: I have a hundred mental snapshots of this kid and nothing on pape
 
 I have been on both sides of this document. As a Registered Behavior Technician, behavior reports were my daily output, read by BCBAs and parents. As a teacher, I have written them for IEP teams and intervention meetings. The format below is the one that has never failed me: five sections, all facts, everything traceable to a dated note.
 
+RESOURCEOFFERMARKER
+
 ## First, know what you are being asked for
 
 A behavior report is not an incident report. An incident report covers one event. A behavior report summarizes a **pattern**: what behaviors, how often, in which settings, what has been tried, and whether it is getting better or worse. If your school wants a single-event write-up instead, that is a different document with different rules.

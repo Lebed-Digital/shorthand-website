@@ -28,6 +28,8 @@ I have been there. In my years teaching third grade and working as a Registered 
 
 If you are struggling with missing work in your classroom, you do not have to guess at what works. Below are three copy-paste email templates, one for the first missed assignment, one for a chronic pattern, and one for a student who has checked out completely, along with the strategy behind when to send each one.
 
+RESOURCEOFFERMARKER
+
 ### The Mistake of the First Offense: When to Email
 
 One common mistake is emailing parents every single time a student forgets to turn in a sheet of paper. We do it out of a desire to be proactive, but it backfires. If you email a parent for every single forgotten worksheet, two things happen. First, you will spend your entire planning period typing emails in Outlook. Second, the parent will quickly develop email fatigue. They will stop opening your messages because they feel like you are micromanaging their child.

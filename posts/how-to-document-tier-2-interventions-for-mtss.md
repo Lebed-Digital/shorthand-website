@@ -28,6 +28,8 @@ The challenge is not knowing what to do. The challenge is finding time and energ
 
 ![A teacher helping a student with a Tier 2 intervention while classroom interruptions compete with the data trail](/blog-illustrations/mtss-tier-2-intervention-data-trail.webp)
 
+RESOURCEOFFERMARKER
+
 ## What Is a Tier 2 Intervention?
 
 Tier 2 interventions are targeted supports for students who need more help than the core instruction provided to the entire class.
@@ -55,7 +57,7 @@ You don't remember exactly what happened.
 
 That is how documentation systems slowly fall apart.
 
-A one-page sheet on your clipboard fixes most of that. The [free MTSS Tier 2 intervention tracking sheet](/mtss-tier-2-intervention-tracking-sheet.pdf) gives you a row for each session: the date, the target behavior, what you tried, and how the student responded.
+A one-page sheet on your clipboard fixes most of that. The free tracking sheet at the top of this page gives you a row for each session: the date, the target behavior, what you tried, and how the student responded.
 
 ## What Data Should You Collect?
 
