@@ -39,7 +39,7 @@
 /* Top bar */
 .bar { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 16px 20px 16px 32px; background: #f8f7f2b8; border-bottom: 1px solid #d9dfd3b3; }
 .logo { display: flex; align-items: center; gap: 10px; font-size: 19px; font-weight: 700; letter-spacing: -0.03em; }
-.logo img { border-radius: 9px; }
+.logo img { width: 32px; height: 32px; border-radius: 9px; }
 .logo small { padding-left: 12px; border-left: 1px solid #c5ccbf; font-size: 12px; font-weight: 600; letter-spacing: 0; color: #58645e; }
 .track { display: flex; gap: 8px; list-style: none; font-size: 13px; font-weight: 600; color: #58645e; }
 .track li { display: flex; align-items: center; gap: 8px; }
@@ -113,7 +113,7 @@
 /* Step 3: edit, then the finished note */
 .editLabel { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; font-size: 15px; font-weight: 700; color: var(--slate-900); }
 .editLabel svg { color: #a74415; }
-.app textarea { display: block; width: 100%; min-height: 150px; padding: 15px 16px; resize: none; overflow: hidden; font: inherit; font-size: 16px; line-height: 1.55; color: var(--slate-700); background: #fffaf6; border: 2px dashed #dd8a5a; border-radius: 16px; }
+.app textarea { display: block; width: 100%; min-height: 150px; padding: 15px 16px; resize: none; overflow: hidden; font: inherit; font-size: 16px; line-height: 1.55; color: var(--slate-700); background: #fffaf6; border: 2px dashed #cd7541; border-radius: 16px; }
 .app textarea:hover { border-color: #a74415; }
 .app textarea:focus { background: #fff; border-style: solid; border-color: #a74415; }
 .app textarea:focus-visible { outline: 4px solid #f8a87466; outline-offset: 0; }
@@ -131,6 +131,10 @@
 .back:hover { text-decoration: underline; text-underline-offset: 4px; }
 .srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
+/* Keeps the story in view beside a card taller than the window (a long draft). */
+@media (min-width: 901px) {
+  .story { position: sticky; top: 32px; bottom: 32px; }
+}
 @media (min-width: 901px) and (max-width: 1060px) {
   .stage { padding: 32px 40px; gap: 40px; }
   .logo small { display: none; }

@@ -135,13 +135,20 @@ test('leaving by browser Back with the dialog open unlocks the page', async ({ p
 });
 
 test('sends and stores nothing, and is hidden from session replay', async ({ page }) => {
-  await openDemo(page);
+  // Opening counts too, so watch from before it. The page's own lazy images and
+  // prefetches near the card have to finish first.
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/');
+  await opener(page).scrollIntoViewIfNeeded();
   await page.waitForLoadState('networkidle');
+  await page.waitForTimeout(1500);
   const requests: string[] = [];
   // __nextjs: the dev server's own overlay.
   page.on('request', r => { if (!r.url().includes('/__nextjs')) requests.push(r.url()); });
   const stored = () => page.evaluate(() => JSON.stringify([{ ...localStorage }, { ...sessionStorage }, document.cookie]));
   const before = await stored();
+  await clickOpener(page);
+  await expect(dialog(page).locator('img')).toBeVisible();
   await toDraft(page);
   await draft(page).fill('CANARYDRAFT');
   await button(page, 'See the finished note').click();
@@ -152,6 +159,21 @@ test('sends and stores nothing, and is hidden from session replay', async ({ pag
   // Both classes matter: see the note at the top of the component.
   await expect(page.locator('dialog')).toHaveClass(/(^| )ph-no-capture( |$)/);
   await expect(page.locator('dialog')).toHaveClass(/(^| )ph-mask( |$)/);
+});
+
+test('a long draft on desktop keeps the focused heading on screen', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openDemo(page);
+  await toDraft(page);
+  await draft(page).fill('One more sentence about the week. '.repeat(400));
+  const heading = dialog(page).getByRole('heading', { level: 2 });
+  await button(page, 'See the finished note').click();
+  await expect(heading).toBeFocused();
+  await expect(heading).toBeInViewport({ ratio: 1 });
+  await page.keyboard.press('Escape');
+  await opener(page).click();
+  await expect(heading).toBeFocused();
+  await expect(heading).toBeInViewport({ ratio: 1 });
 });
 
 for (const [width, height] of [[320, 640], [390, 844], [820, 1100], [1100, 680], [1440, 900]]) {

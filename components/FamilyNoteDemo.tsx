@@ -211,7 +211,8 @@ export default function FamilyNoteDemo({ className }: { className?: string }) {
         <dialog ref={dialog} className={`${styles.demo} ph-no-capture ph-mask`} aria-labelledby="family-note-title" onClose={handleClose}>
           <div className={styles.bar}>
             <span className={styles.logo}>
-              <Image src="/branding/shorthand/sh-teachers-icon.png" alt="" width={32} height={32} /> ShortHand <small>Interactive demo</small>
+              {/* 40 matches the nav logo, so the file already on the page is reused and opening requests nothing. */}
+              <Image src="/branding/shorthand/sh-teachers-icon.png" alt="" width={40} height={40} /> ShortHand <small>Interactive demo</small>
             </span>
             <ol className={styles.track} aria-label="Demo progress">
               {TRACK.map((label, i) => {
