@@ -1,6 +1,6 @@
 # After a free download: one next step
 
-Started 2026-12-27, approved by Greg from that day's Morning Brief. Not merged yet: fill in the release row in the change log when it is.
+Approved by Greg from the 2026-12-27 Morning Brief. Live since 2026-12-27, 11:56 ET (PR #223, `170c4c2`).
 
 ## What changed
 
@@ -96,4 +96,4 @@ Read it as a description, in time order, page by page. Conference season drives 
 | Date | Change | Affects |
 | --- | --- | --- |
 | 2026-12-26 | PR #221: call planner card on `/resources`, linked from six posts | `/resources`, positive email post |
-| not released yet | Everything above | All pages in the table |
+| 2026-12-27, 11:56 ET | PR #223: everything above, and `/resources` went from one narrow list to a card grid (3, 2 or 1 across) | All pages in the table, and `/resources` |
