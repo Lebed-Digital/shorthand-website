@@ -759,6 +759,50 @@ for (const path of ['/', '/blog/sample-emails-to-parents-about-student-behavior'
   check('quick grid forged event: arrives once, with exactly {"demo":"quick_grid"}', props.length === 1 && props[0] === '{"demo":"quick_grid"}', props.join(' ; ') || 'none arrived');
 }
 
+// ---------- 2c. The homepage family note demo (components/FamilyNoteDemo.tsx) ----------
+// A visitor can type a real name into its draft, and the finished step shows
+// the draft as ordinary text, on a page whose text is otherwise readable. The
+// dialog is wrapped in ph-no-capture and ph-mask and sends no event of its own.
+{
+  const TYPED = 'CANARYFAMILYDRAFT';
+  const s = await newSession(browser);
+  const p = await s.context.newPage();
+  await p.goto(`${ORIGIN}/`, { waitUntil: 'load' });
+  await p.waitForTimeout(3000);
+  const demo = p.getByRole('dialog', { name: /.+/ });
+  const press = (name) => demo.getByRole('button', { name }).click();
+  await p.getByRole('button', { name: 'Try drafting a family note' }).click();
+  await press('Save');
+  await press(/^Teamwork/);
+  await press('Write a Quick Note Home');
+  await press('Generate Quick Note');
+  await demo.getByRole('textbox').pressSequentially(` ${TYPED}`);
+  await p.waitForTimeout(1500);
+  await press('See the finished note');
+  const shown = await demo.getByText(TYPED).first().isVisible();
+  check('family note: the typed draft really is rendered as plain page text (the leak vector exists)', shown);
+  await p.waitForTimeout(8000);
+  // Closed and reopened: the kept draft must stay out of a later recording too.
+  await p.keyboard.press('Escape');
+  await p.getByRole('button', { name: 'Try drafting a family note' }).click();
+  await p.waitForTimeout(3000);
+  await p.evaluate(() => window.dispatchEvent(new Event('pagehide')));
+  await p.waitForTimeout(3000);
+  await s.context.close();
+
+  const events = eventsOf(s.rec);
+  const names = [...new Set(events.map((e) => e.event))].sort();
+  const uploads = JSON.stringify(s.rec.uploads);
+  const rrweb = events.filter((e) => e.event === '$snapshot').flatMap((e) => e.properties.$snapshot_data || []);
+  const texts = replayTexts(rrweb);
+  check('family note: recording really ran on the page', rrweb.some((r) => r.type === 2), `${rrweb.length} replay events`);
+  check('family note: positive control, the card around the button is readable in the replay', texts.some((t) => t.includes('Turn the notes you’ve logged')));
+  check('family note: the typed draft appears nowhere in what PostHog would receive', !uploads.includes(TYPED));
+  const inside = ['Mira', 'Dear Family', 'paper plane', 'Quick Note Home'].filter((t) => uploads.includes(t));
+  check('family note: no other dialog text is recorded either', inside.length === 0, inside.join(', '));
+  check('family note: sends no event beyond pageviews and replay', names.every((n) => ['$pageview', '$pageleave', '$snapshot'].includes(n)), names.join(', '));
+}
+
 // ---------- 3. Gates: none of these may contact PostHog at all ----------
 async function gateRun(label, urlPath, opts = {}) {
   const s = await newSession(opts.browser || browser, { initScript: opts.initScript });
