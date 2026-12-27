@@ -125,7 +125,11 @@ test('/resources: every PDF card downloads, then offers the same next step under
   const links = page.locator('a[download]');
   const hrefs = await links.evaluateAll((els) => els.map((el) => el.getAttribute('href')!));
   expect(new Set(hrefs).size).toBe(hrefs.length);
-  for (const { file } of PLACEMENTS.slice(-7)) expect(hrefs).toContain(`/${file}`);
+  for (const { slug, file } of PLACEMENTS) {
+    // These two cards lead to the post, which has the download.
+    if (['abc-data-examples', 'anecdotal-records-examples'].includes(slug)) continue;
+    expect(hrefs).toContain(`/${file}`);
+  }
   for (const href of hrefs) {
     const res = await request.get(href);
     expect(res.status(), href).toBe(200);
