@@ -198,6 +198,17 @@
 .cards article{background:linear-gradient(160deg,#f3f2ea,#e6eadb)}
 .cards article:nth-child(2){background:linear-gradient(160deg,#f7ece3,#efd9c8)}
 .cardImage{box-shadow:0 -10px 30px -12px #172d2933}
+/* Card 2 pairs the family note button with its link, so it is the taller card.
+   Card 1's screenshot grows to match and both cards still end flush. */
+.cards article{display:flex;flex-direction:column;align-items:flex-start}
+.cards .number{height:24px;padding-top:7px}
+.cardImage{flex:1 0 280px;width:100%;height:auto;contain:size}
+.cardActions{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin:24px 0 30px;font-size:15px}
+.cardActions a{margin:0}
+.cardActions button{border:0;font:inherit;font-weight:700;cursor:pointer}
+.cardActions button:focus-visible{outline:3px solid #ba582f;outline-offset:4px}
+@media(max-width:900px){.cardImage{flex:none;height:280px}}
+@media(max-width:520px){.cardActions button{width:100%;text-align:left}}
 
 /* Closing band: layered gradient glow. */
 .closing{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(160deg,#e3ecd6,#f4e2d3)}

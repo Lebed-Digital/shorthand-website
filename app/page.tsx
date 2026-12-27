@@ -3,6 +3,7 @@ import Link from 'next/link';
 import TrackedLink from '../components/TrackedLink';
 import styles from './page.module.css';
 import QuickGridDemo from '../components/QuickGridDemo';
+import FamilyNoteDemo from '../components/FamilyNoteDemo';
 import ScrollMotion from './ScrollMotion';
 import MobileMenu from './MobileMenu';
 import WalkthroughVideo from './WalkthroughVideo';
@@ -86,7 +87,7 @@ export default function Home() {
         <div className={styles.sectionIntro} data-reveal><span className={styles.eyebrow}>FROM A QUICK NOTE TO A CLEAR PICTURE</span><h2>Your memory is doing enough.<br /><em>Give it some backup.</em></h2></div>
         <div className={styles.cards}>
           <article data-reveal><span className={styles.number}>01 / FIND THE THREAD</span><h3>The whole story.<br />In one place.</h3><p>Parent conversations, classroom observations, and follow-ups stay organized for the moments you need them.</p><Link href="/features/parent-communication-log">Explore communication logs ↗</Link><div className={styles.cardImage}><Image src="/parent-comms-log.png" alt="ShortHand parent communication log" width={700} height={700} /></div></article>
-          <article data-reveal><span className={styles.number}>02 / MAKE IT USEFUL</span><h3>Good notes become<br />better conversations.</h3><p>Turn the notes you’ve logged into a parent-ready draft. Review, edit, and send from your own email.</p><Link href="/features/ai-reports">Explore reports ↗</Link><div className={styles.cardImage}><Image src="/3.png" alt="ShortHand generated parent report" width={700} height={700} /></div></article>
+          <article data-reveal><span className={styles.number}>02 / MAKE IT USEFUL</span><h3>Good notes become<br />better conversations.</h3><p>Turn the notes you’ve logged into a parent-ready draft. Review, edit, and send from your own email.</p><div className={styles.cardActions}><FamilyNoteDemo className={styles.button} /><Link href="/features/ai-reports">Explore reports ↗</Link></div><div className={styles.cardImage}><Image src="/3.png" alt="ShortHand generated parent report" width={700} height={700} /></div></article>
         </div>
         <div className={styles.allFeatures} data-reveal>
           <span className={styles.eyebrow}>EVERY FEATURE</span>
