@@ -53,6 +53,7 @@
 .yes, .yes:hover { background: var(--mint); border-color: var(--deep-green); }
 .box.no, .box.yes { margin-top: 14px; }
 
+.page .day h2 { font-size: 16px; line-height: 1.5; margin: 0 0 6px; }
 .day ol { list-style: none; padding: 0; }
 .day li { display: grid; grid-template-columns: 48px 1fr; margin: 0; padding: 9px 6px; border-top: 1px solid var(--border); font-size: 16px; }
 .day time { font-weight: 700; color: var(--text-dim); }

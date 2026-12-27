@@ -101,7 +101,7 @@ With Sam’s three notes, I’d open Quick Note Home, read the draft and change 
 
 The [free plan](/pricing) covers classroom notes, a parent contact log, follow-ups and drafts for one student at a time. Pro adds options such as meeting prep reports and batch drafting. You can start with an individual teacher account. For a timed ABC observation or a school store, I’d choose another tool.
 
-Curious what that looks like? [Try the guided example on the homepage](/) and edit a sentence in the family message.
+Curious what that looks like? [Try the guided example on the homepage](/#features) and edit a sentence in the family message.
 
 > **Before using a real name**
 >

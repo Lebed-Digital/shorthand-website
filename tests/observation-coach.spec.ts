@@ -143,7 +143,8 @@ test('works by keyboard alone on a phone, with nothing cut off, saved or sent', 
   const stored = () => page.evaluate(() => JSON.stringify([{ ...localStorage }, { ...sessionStorage }, document.cookie]));
   const before = await stored();
   const requests: string[] = [];
-  page.on('request', (r) => { if (r.method() !== 'GET') requests.push(`${r.method()} ${r.url()}`); });
+  // Anything but Next's own files and link prefetches, GETs included.
+  page.on('request', (r) => { if (!/\/_next\/|[?&]_rsc=/.test(r.url())) requests.push(`${r.method()} ${r.url()}`); });
   const fits = async () => expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBe(0);
   // Tabs to a button from wherever focus is, as a visitor would.
   const press = async (name: string | RegExp, key = 'Enter') => {

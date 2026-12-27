@@ -156,7 +156,7 @@ function Board({ showCue = false }: { showCue?: boolean }) {
     <div className={styles.two}>
       {DAYS.map(({ day, rows }) => (
         <div key={day} className={`${styles.box} ${styles.day}`}>
-          <h3>{day}</h3>
+          <h2>{day}</h2>
           <ol>
             {rows.map(({ time, text, cue }) => (
               <li key={time} className={showCue && cue ? styles.cue : undefined}><time>{time}</time><span>{text}</span></li>
