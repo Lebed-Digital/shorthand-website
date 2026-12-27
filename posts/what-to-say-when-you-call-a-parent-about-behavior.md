@@ -104,7 +104,7 @@ Then stop talking. Let them respond. Most parents, once they feel heard, will dr
 **When following up after a good week:**
 "I just wanted to call with some good news. [Student name] had a really strong week. Whatever you said at home made a difference. I noticed it right away."
 
-That last one is underused. A positive call out of nowhere builds more goodwill than ten concerned calls.
+That last one is underused. A positive call out of nowhere builds more goodwill than ten concerned calls. To make sure a few actually happen, put them on a [printable planner for positive calls home](/resources#positive-parent-phone-call-planner) before the week fills up.
 
 ---
 

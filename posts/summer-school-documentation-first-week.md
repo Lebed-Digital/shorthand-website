@@ -110,7 +110,7 @@ One rough morning means nothing. The same rough morning happening at 9:15 every 
 
 Summer school programs move quickly and families are often anxious about the placement.
 
-A positive phone call or email during the first week can establish trust that carries through the rest of the session. If something does go sideways later, parents who heard from you early are much easier to work with.
+A positive phone call or email during the first week can establish trust that carries through the rest of the session. If something does go sideways later, parents who heard from you early are much easier to work with. If you want to call, the free [positive phone call planner](/resources#positive-parent-phone-call-planner) gives you space to schedule three calls that week and carry over any family you miss.
 
 I document:
 

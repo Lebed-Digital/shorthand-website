@@ -45,7 +45,7 @@ For example, try opening like this:
 
 By starting with a strength, you remind the parent that you see their child as a whole person, not just a problem to be solved.
 
-If you are communicating about minor issues beforehand, you can check out our [positive behavior email to parents template](/blog/positive-behavior-email-to-parents-template) collection to establish that relationship bank account before you ever have to make a tough call.
+If you are communicating about minor issues beforehand, you can check out our [positive behavior email to parents template](/blog/positive-behavior-email-to-parents-template) collection to establish that relationship bank account before you ever have to make a tough call. If you prefer the phone, you can [plan a few positive calls home](/resources#positive-parent-phone-call-planner) with our free printable.
 
 ## Step 2: Use Factual, Behavior-Specific Language
 

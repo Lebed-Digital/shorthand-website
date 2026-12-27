@@ -32,6 +32,8 @@ If you want to make your life infinitely easier, make the positive calls early i
 
 I try to make at least two positive calls a week. It does not always happen. Some weeks I am just trying to survive until Friday. When I do make them, it changes the entire dynamic with that family. They stop seeing my name on Caller ID as a threat. They start seeing me as a partner.
 
+If your weeks go the same way, choose the calls and the times on Monday. This free [Positive Parent Phone Call Planner](/resources#positive-parent-phone-call-planner) has room for three calls: the good news you want to share, when you will dial, and a second try if nobody picks up.
+
 ## The Script for a Positive Call
 
 A positive phone call home script should be brief. Parents are busy. You are busy. Get to the point quickly so they know nobody is in trouble.

@@ -146,6 +146,8 @@ Teachers are busy. If you do not have a system, positive emails will fall off yo
 * **Use templates.** Save these draft templates in a place where you can quickly copy, paste, and customize them in under two minutes.
 * **Write it down.** Note the date and the student in a [parent contact log](/tools/parent-communication-log) so you can see which families have not heard good news from you yet.
 
+Some good news is better out loud. When you would rather call than write, use this free [good-news call planner](/resources#positive-parent-phone-call-planner) to jot down what you noticed and pick a time.
+
 If you ever need to pivot back to documenting more serious behaviors, having a solid collection of templates is key. You can find more structured communication ideas in our article on [5 sample emails to parents about student behavior](/blog/sample-emails-to-parents-about-student-behavior).
 
 ## Streamlining Your Parent Outreach
