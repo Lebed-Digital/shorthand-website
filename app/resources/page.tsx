@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import AfterDownload from '../../components/AfterDownload';
+import styles from './resources.module.css';
 
 export const metadata: Metadata = {
   title: 'Free Teacher Resources | ShortHand',
@@ -63,6 +65,30 @@ const resources = [
     signals: ['No sign-up required', 'Blank and filled-in example', 'One page, US Letter'],
   },
   {
+    title: 'Positive Email Starters and Tracker',
+    description:
+      'Five short good-news messages with blanks to fill in, plus a list so every family hears from you. Works for an email or a paper note.',
+    href: '/positive-email-starters.pdf',
+    download: true,
+    label: 'Download Free PDF',
+    accent: '#15803d',
+    bg: '#f0fdf4',
+    tag: 'Printable PDF',
+    signals: ['No sign-up required', 'One page, US Letter', 'Print and handwrite'],
+  },
+  {
+    title: 'Missing Work Message Planner',
+    description:
+      'List what is missing, fill in the message, then type it into your email. Includes a spot to note what happened after you sent it.',
+    href: '/missing-work-message-planner.pdf',
+    download: true,
+    label: 'Download Free PDF',
+    accent: '#0369a1',
+    bg: '#f0f9ff',
+    tag: 'Printable PDF',
+    signals: ['No sign-up required', 'One page, US Letter', 'Print and handwrite'],
+  },
+  {
     title: 'Classroom Behavior Documentation Log',
     description:
       'Keep a clear record of behavior incidents, interventions, and outcomes. Everything you need when a parent asks "Why didn\'t anyone tell me?"',
@@ -73,6 +99,30 @@ const resources = [
     bg: '#f5f3ff',
     tag: 'Printable PDF',
     signals: ['No sign-up required', 'Instant PDF download', 'Created by a classroom teacher'],
+  },
+  {
+    title: 'Student Behavior Report Form',
+    description:
+      'Five sections for turning weeks of dated notes into one clear report. A working form, not a replacement for your school\'s own.',
+    href: '/student-behavior-report-form.pdf',
+    download: true,
+    label: 'Download Free PDF',
+    accent: '#c2410c',
+    bg: '#fff7ed',
+    tag: 'Printable PDF',
+    signals: ['No sign-up required', 'One page, US Letter', 'Print and handwrite'],
+  },
+  {
+    title: 'Behavior Plan at a Glance',
+    description:
+      'Keep the parts of a student\'s plan you need during class on one page. A classroom summary that does not replace the official plan or the IEP.',
+    href: '/behavior-plan-at-a-glance.pdf',
+    download: true,
+    label: 'Download Free PDF',
+    accent: '#0f766e',
+    bg: '#f8fafc',
+    tag: 'Printable PDF',
+    signals: ['No sign-up required', 'One page, US Letter', 'Print and handwrite'],
   },
   {
     title: 'Student Behavior Pattern Tracker',
@@ -126,6 +176,42 @@ const resources = [
     tag: 'Printable PDF',
     signals: ['No sign-up required', 'Instant PDF download', 'Created by a classroom teacher'],
   },
+  {
+    title: 'IEP Meeting Notes Sheet for Teachers',
+    description:
+      'Your own notes from the meeting: what the family said, who agreed to do what, and what changes in your classroom.',
+    href: '/iep-meeting-notes-sheet.pdf',
+    download: true,
+    label: 'Download Free PDF',
+    accent: '#7c3aed',
+    bg: '#f5f3ff',
+    tag: 'Printable PDF',
+    signals: ['No sign-up required', 'One page, US Letter', 'Print and handwrite'],
+  },
+  {
+    title: 'Kindergarten Comment Planner',
+    description:
+      'Report card starters for six skill areas, then a row per student for a strength, one thing you saw, and a next step.',
+    href: '/kindergarten-comment-planner.pdf',
+    download: true,
+    label: 'Download Free PDF',
+    accent: '#b45309',
+    bg: '#fffbeb',
+    tag: 'Printable PDF',
+    signals: ['No sign-up required', 'One page, US Letter', 'Print and handwrite'],
+  },
+  {
+    title: 'Behavior Tracking App Checklist',
+    description:
+      'Compare up to three apps on privacy, cost, and a ten-minute test before you commit. We make one of them, ShortHand, so score it the same way as the rest.',
+    href: '/behavior-tracking-app-checklist.pdf',
+    download: true,
+    label: 'Download Free PDF',
+    accent: '#94410e',
+    bg: '#fffaef',
+    tag: 'Printable PDF',
+    signals: ['No sign-up required', 'One page, US Letter', 'Print and handwrite'],
+  },
 ];
 
 export default function ResourcesPage() {
@@ -157,50 +243,53 @@ export default function ResourcesPage() {
         </div>
       </div>
 
-      <div style={{ maxWidth: 560, margin: '0 auto', padding: '24px 16px 48px' }}>
-
+      <div className={styles.grid}>
         {resources.map((resource) => (
-          <div key={resource.href} id={resource.id} style={{ scrollMarginTop: 24, background: resource.bg, borderRadius: 16, padding: 24, marginBottom: 12, boxShadow: '0 1px 3px rgba(23,45,41,0.12)', borderLeft: `4px solid ${resource.accent}` }}>
+          <div key={resource.href} id={resource.id} className={styles.card} style={{ scrollMarginTop: 24, background: resource.bg, borderRadius: 16, padding: 24, boxShadow: '0 1px 3px rgba(23,45,41,0.12)', borderLeft: `4px solid ${resource.accent}` }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8 }}>
               <span style={{ fontSize: 11, fontWeight: 700, color: resource.accent, textTransform: 'uppercase', letterSpacing: '0.08em' }}>{resource.tag}</span>
             </div>
             <h2 style={{ fontSize: 17, fontWeight: 700, color: '#0f172a', margin: '0 0 8px', lineHeight: 1.3 }}>{resource.title}</h2>
             <p style={{ fontSize: 14, color: '#475569', margin: '0 0 16px', lineHeight: 1.6 }}>{resource.description}</p>
-            {resource.download ? (
-              <a
-                href={resource.href}
-                download
-                style={{ display: 'inline-block', marginRight: 12, background: resource.accent, color: '#fff', fontWeight: 700, fontSize: 13, padding: '10px 20px', borderRadius: 10, textDecoration: 'none', letterSpacing: '0.01em' }}
-              >
-                {resource.label} →
-              </a>
-            ) : (
-              <Link
-                href={resource.href}
-                style={{ display: 'inline-block', background: resource.accent, color: '#fff', fontWeight: 700, fontSize: 13, padding: '10px 20px', borderRadius: 10, textDecoration: 'none', letterSpacing: '0.01em' }}
-              >
-                {resource.label} →
-              </Link>
-            )}
-            {resource.exampleHref && (
-              <a
-                href={resource.exampleHref}
-                download
-                style={{ display: 'inline-block', color: resource.accent, fontWeight: 700, fontSize: 13, padding: '10px 0', textDecoration: 'underline', textUnderlineOffset: 3, letterSpacing: '0.01em' }}
-              >
-                Download Filled-In Example
-              </a>
-            )}
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 16px', marginTop: 12 }}>
-              {resource.signals.map((signal) => (
-                <span key={signal} style={{ fontSize: 12, color: '#475569', display: 'flex', alignItems: 'center', gap: 4 }}>
-                  <span style={{ color: resource.accent, fontWeight: 700 }}>✓</span> {signal}
-                </span>
-              ))}
-            </div>
+            <AfterDownload source="resources-page">
+              {resource.download ? (
+                <a
+                  href={resource.href}
+                  download
+                  style={{ display: 'inline-block', marginRight: 12, background: resource.accent, color: '#fff', fontWeight: 700, fontSize: 13, padding: '10px 20px', borderRadius: 10, textDecoration: 'none', letterSpacing: '0.01em' }}
+                >
+                  {resource.label} →
+                </a>
+              ) : (
+                <Link
+                  href={resource.href}
+                  style={{ display: 'inline-block', background: resource.accent, color: '#fff', fontWeight: 700, fontSize: 13, padding: '10px 20px', borderRadius: 10, textDecoration: 'none', letterSpacing: '0.01em' }}
+                >
+                  {resource.label} →
+                </Link>
+              )}
+              {resource.exampleHref && (
+                <a
+                  href={resource.exampleHref}
+                  download
+                  style={{ display: 'inline-block', color: resource.accent, fontWeight: 700, fontSize: 13, padding: '10px 0', textDecoration: 'underline', textUnderlineOffset: 3, letterSpacing: '0.01em' }}
+                >
+                  Download Filled-In Example
+                </a>
+              )}
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 16px', marginTop: 12 }}>
+                {resource.signals.map((signal) => (
+                  <span key={signal} style={{ fontSize: 12, color: '#475569', display: 'flex', alignItems: 'center', gap: 4 }}>
+                    <span style={{ color: resource.accent, fontWeight: 700 }}>✓</span> {signal}
+                  </span>
+                ))}
+              </div>
+            </AfterDownload>
           </div>
         ))}
+      </div>
 
+      <div style={{ maxWidth: 560, margin: '0 auto', padding: '0 16px 48px' }}>
         <div style={{ background: 'var(--surface)', borderRadius: 16, padding: 24, marginTop: 8, border: '1px solid var(--border)', textAlign: 'center' }}>
           <p style={{ fontSize: 14, color: 'var(--text-dim)', margin: '0 0 6px' }}>More free resources coming soon.</p>
           <p style={{ fontSize: 13, color: 'var(--text-fine)', margin: 0 }}>Follow along at <a href="https://www.instagram.com/getshorthand_app" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--green)', textDecoration: 'underline' }}>@getshorthand_app</a> on Instagram.</p>

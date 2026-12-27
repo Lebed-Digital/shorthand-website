@@ -35,6 +35,8 @@ I learned that lesson the hard way. I'd walk into a parent meeting knowing a pat
 
 Keeping a log sounds like just one more chore to add to your endless list. It does not have to be a giant spreadsheet. It just has to be consistent. Here is what you actually need to know about keeping a record that works.
 
+RESOURCEOFFERMARKER
+
 ## What a Behavior Log Actually Is
 
 A student behavior log is simply a running record of significant events. It helps you, and it helps the student.
@@ -62,8 +64,6 @@ Never write down your emotions. Never write that you are frustrated or at your w
 Never use labels. Do not call a student lazy. Do not call them defiant. Do not call them a bully. Those are subjective interpretations.
 
 Stick to the facts. Facts are much harder to dispute than labels. Anyone reviewing your log can argue with "he was defiant." It is much harder to argue with a time and a specific action.
-
-RESOURCEOFFERMARKER
 
 ## When You Should Log the Behavior
 

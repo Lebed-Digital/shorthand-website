@@ -143,7 +143,8 @@ if (
       // One listener covers every link to the app and every PDF on the site,
       // including pages added later, so no link has to opt in. This is not
       // autocapture: it reads where a clicked link points and whether it sits
-      // in the nav, the footer or a blog post body, and never its text.
+      // in the nav, the footer, a blog post body or the line shown after a
+      // download, and never its text.
       // Capture phase, so it runs before a link's own handler navigates away.
       document.addEventListener(
         'click',
@@ -158,6 +159,7 @@ if (
             inNav: Boolean(link.closest('nav')),
             inFooter: Boolean(link.closest('footer')),
             inBlogBody: Boolean(link.closest('.blog-content')),
+            inPostDownload: Boolean(link.closest('[data-post-download]')),
           });
           if (hit) window.__shTrack?.(hit.name, hit.props);
         },

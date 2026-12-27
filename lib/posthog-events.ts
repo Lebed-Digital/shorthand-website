@@ -30,7 +30,9 @@ export const CUSTOM_EVENTS = {
   // A click on any link to the app or to its store listing.
   app_link_clicked: {
     destination: ['web_app', 'play_store', 'app_store'],
-    cta_location: ['nav', 'footer', 'blog_body', 'page'],
+    // post_download: the button that appears under a free PDF once it has been
+    // clicked (components/AfterDownload.tsx), on whatever page that is.
+    cta_location: ['nav', 'footer', 'blog_body', 'page', 'post_download'],
   },
   // A free PDF was downloaded. See PDF_RESOURCES for what 'other' means.
   resource_downloaded: {
@@ -43,6 +45,15 @@ export const CUSTOM_EVENTS = {
       'behavior-pattern-tracker',
       'positive-call-planner',
       'positive-call-planner-example',
+      'positive-email-starters',
+      'missing-work-planner',
+      'behavior-report-form',
+      'behavior-plan-at-a-glance',
+      'iep-meeting-notes',
+      'kindergarten-comment-planner',
+      'behavior-app-checklist',
+      'abc-data-sheet',
+      'anecdotal-records',
       'other',
     ],
     resource_type: ['pdf'],
@@ -109,6 +120,16 @@ const PDF_RESOURCES: Record<string, Resource> = {
   '/positive-parent-phone-call-planner.pdf': 'positive-call-planner',
   '/positive-parent-phone-call-planner-example.pdf': 'positive-call-planner-example',
   '/student-behavior-pattern-tracker.pdf': 'behavior-pattern-tracker',
+  '/positive-email-starters.pdf': 'positive-email-starters',
+  '/missing-work-message-planner.pdf': 'missing-work-planner',
+  '/student-behavior-report-form.pdf': 'behavior-report-form',
+  '/behavior-plan-at-a-glance.pdf': 'behavior-plan-at-a-glance',
+  '/iep-meeting-notes-sheet.pdf': 'iep-meeting-notes',
+  '/kindergarten-comment-planner.pdf': 'kindergarten-comment-planner',
+  '/behavior-tracking-app-checklist.pdf': 'behavior-app-checklist',
+  // Both were counted as 'other' until 2026-12.
+  '/abc-behavior-data-sheet.pdf': 'abc-data-sheet',
+  '/anecdotal-records-template.pdf': 'anecdotal-records',
 };
 
 type ExampleType = CustomEventProps<'blog_example_copied'>['example_type'];
@@ -166,6 +187,7 @@ export type LinkClick = {
   inNav: boolean;
   inFooter: boolean;
   inBlogBody: boolean;
+  inPostDownload: boolean;
 };
 
 type ClassifiedClick = { [N in CustomEventName]: { name: N; props: CustomEventProps<N> } }[CustomEventName];
@@ -185,7 +207,7 @@ export function classifyLinkClick(link: LinkClick): ClassifiedClick | null {
           ? 'app_store'
           : null;
   if (destination) {
-    const cta_location = link.inNav ? 'nav' : link.inFooter ? 'footer' : link.inBlogBody ? 'blog_body' : 'page';
+    const cta_location = link.inNav ? 'nav' : link.inFooter ? 'footer' : link.inPostDownload ? 'post_download' : link.inBlogBody ? 'blog_body' : 'page';
     return { name: 'app_link_clicked', props: { destination, cta_location } };
   }
   if (link.sameSite && link.pathname.toLowerCase().endsWith('.pdf')) {

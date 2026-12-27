@@ -27,6 +27,8 @@ When you sit down to look at the paperwork, it feels overwhelming. It is filled 
 
 This post is going to break down exactly what a behavior intervention plan looks like in the real world. You will get a simplified template that makes sense to a classroom teacher. More importantly, we are going to talk about why that template alone is completely useless unless you have a sustainable way to document it every single day.
 
+RESOURCEOFFERMARKER
+
 ## What Exactly Is a Behavior Intervention Plan
 
 Before we get to the template, we have to strip away the clinical language. A behavior intervention plan, often just called a BIP, is a formal document that tells a school team exactly how to respond when a student acts out. It is not just a list of punishments. It is a legally binding roadmap designed to teach the student a better way to handle their frustration.

@@ -112,6 +112,9 @@ export default function ParentLogClient() {
             <button onClick={addRows} className={styles.btnSecondary}>
               + Add 5 rows
             </button>
+            <a href="/parent-contact-documentation-log.pdf" download className={styles.btnSecondary}>
+              Download blank PDF
+            </a>
             <button onClick={handlePrint} className={styles.btnPrimary}>
               Print / Save as PDF
             </button>

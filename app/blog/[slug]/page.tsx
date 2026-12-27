@@ -108,28 +108,82 @@ const LIBRARY_FACTS: LibraryFacts = (() => {
 const LIBRARY_BODY_LINK = 'href="/report-card-comment-library"';
 
 // Ungated resource placements. Unlike PDF_GATES below, these hand over the file
-// immediately and only then offer an optional email, matching the "No sign-up
-// required" promise already made on /resources.
+// immediately, then offer the sample class (components/AfterDownload.tsx),
+// matching the "No sign-up required" promise already made on /resources.
 //
 // `source` is the tracking key for the article/resource pairing. It is sent as
-// `resource_source` on the GA4 `resource_download` event and as `source` on any
-// optional email_leads row, so a placement's downloads and its leads can be
-// joined. Keep these ids stable once live; changing one splits its history.
+// `resource_source` on the GA4 `resource_download` event and as `cta_source` on
+// the click that follows it, so the two can be compared per placement. Keep
+// these ids stable once live; changing one splits its history.
 const RESOURCE_OFFERS: Record<
   string,
   { source: string; href: string; linkText: string; blurb: string; buttonLabel?: string }
 > = {
-  // Step 2 — highest-value placement. Head query "positive email home to parents
-  // template" converts at 25% CTR from position 4.2 and the page offered nothing.
-  // Copy leads with the positive template explicitly: the PDF's own title says
-  // "Behavior Emails", which reads as off-topic on a good-news page.
+  // Until 2026-12 this offered the ten behavior emails, of which one is
+  // positive. That PDF is still linked, ungated, in the post itself.
   'positive-behavior-email-to-parents-template': {
     source: 'positive-email-post',
-    href: '/Ready_to_Send_Behavior_Emails_x7k2.pdf',
-    linkText: '10 fill-in-the-blank parent emails, including the positive behavior note',
+    href: '/positive-email-starters.pdf',
+    linkText: 'One page, for an email or a paper note home',
     blurb:
-      'Template 8 in this free PDF is the positive behavior note, ready to fill in and send. The other nine cover the harder conversations, from a first small incident to the end of a rough week.',
-    buttonLabel: 'Get the free email templates',
+      'Want this on paper? This free sheet has five short good-news starters with blanks to fill in, plus a list for tracking which families you have written to.',
+    buttonLabel: 'Download the positive email sheet',
+  },
+  'iep-meeting-notes-template': {
+    source: 'iep-notes-post',
+    href: '/iep-meeting-notes-sheet.pdf',
+    linkText: 'One page, print and handwrite during the meeting',
+    blurb:
+      'Here is a print-ready notes sheet to bring with you: who was there, what the family said, who agreed to do what, and what changes in your classroom. It is for your own notes, not the official record.',
+    buttonLabel: 'Download the IEP notes sheet',
+  },
+  'how-to-write-a-student-behavior-report': {
+    source: 'behavior-report-post',
+    href: '/student-behavior-report-form.pdf',
+    linkText: 'One page, the same five sections',
+    blurb:
+      'Prefer to start on paper? This free form has all five sections with room to write, plus a quick check before you share it. If your school has its own report form, use that one for the final copy.',
+    buttonLabel: 'Download the behavior report form',
+  },
+  'best-behavior-tracking-apps-for-teachers-2026': {
+    source: 'tracking-apps-post',
+    href: '/behavior-tracking-app-checklist.pdf',
+    linkText: 'One page, compare up to three choices',
+    blurb:
+      'Trying a few of these? This free checklist scores up to three side by side on privacy, cost, and how each one holds up in a ten-minute test. Paper counts as a choice too.',
+    buttonLabel: 'Download the app checklist',
+  },
+  'sample-emails-to-parents-about-missing-homework': {
+    source: 'missing-homework-post',
+    href: '/missing-work-message-planner.pdf',
+    linkText: 'One page, print and fill in before you type',
+    blurb:
+      'Want to gather the facts first? This free planner has a table for the missing assignments, a fill-in-the-blank message, and a spot to note what happened after you sent it.',
+    buttonLabel: 'Download the message planner',
+  },
+  'behavior-intervention-plan-template': {
+    source: 'behavior-plan-post',
+    href: '/behavior-plan-at-a-glance.pdf',
+    linkText: 'One page, copied from the plan the team wrote',
+    blurb:
+      'If you were just handed a plan, this free one-page summary keeps the parts you need during class in one place: early signs, what to do in order, what to avoid, and what to write down. It does not replace the official plan or the IEP.',
+    buttonLabel: 'Download the one-page summary',
+  },
+  'kindergarten-report-card-comments': {
+    source: 'kindergarten-comments-post',
+    href: '/kindergarten-comment-planner.pdf',
+    linkText: 'One page, print one for every six students',
+    blurb:
+      'This free planner puts that formula on paper: starters for six skill areas, then a row per student for a strength, one thing you saw, and a next step.',
+    buttonLabel: 'Download the comment planner',
+  },
+  'how-to-document-tier-2-interventions-for-mtss': {
+    source: 'tier-2-post',
+    href: '/mtss-tier-2-intervention-tracking-sheet.pdf',
+    linkText: 'Print-ready, made for a 6-8 week cycle',
+    blurb:
+      'Here is a free tracking sheet for your clipboard, with a row for each session: the date, the target behavior, what you tried, and how the student responded.',
+    buttonLabel: 'Download the Tier 2 tracking sheet',
   },
 
   // Step 3 — log/template pages whose titles promise a printable and deliver prose.
@@ -146,7 +200,7 @@ const RESOURCE_OFFERS: Record<
     href: '/classroom-behavior-documentation-log.pdf',
     linkText: 'Print-ready, no account needed',
     blurb:
-      'If you want to start logging today, this is the same six-column log as a printable PDF. Keep it on a clipboard or in the binder you already carry.',
+      'If you want to start logging today, here is a one-page log to print: date and time, student, what happened, what you did, whether you contacted home, and the follow-up. Keep it on a clipboard or in the binder you already carry.',
     buttonLabel: 'Download the behavior log',
   },
   'free-behavior-log-template-for-teachers': {
@@ -222,6 +276,20 @@ const PDF_GATES: Record<string, { source: string; href: string; linkText: string
     linkText: '10 Ready-to-Send Behavior Emails for Teachers',
   },
 };
+
+// A stretch of post body, with the post's printable placed where its marker sits.
+function PostBody({ slug, html }: { slug: string; html: string }) {
+  const offer = RESOURCE_OFFERS[slug];
+  if (!offer || !html.includes(RESOURCE_OFFER_MARKER)) return <TrackedBlogContent html={html} />;
+  const [before, after] = html.split(RESOURCE_OFFER_MARKER);
+  return (
+    <>
+      <TrackedBlogContent html={before} />
+      <ResourceOffer {...offer} />
+      <TrackedBlogContent html={after} />
+    </>
+  );
+}
 
 export async function generateStaticParams() {
   return getAllPosts().map((p) => ({ slug: p.slug }));
@@ -345,7 +413,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
 
         {WORKFLOW_BRIDGES[slug] && post.contentHtml.includes(WORKFLOW_BRIDGE_MARKER) ? (
           <div className="blog-content">
-            <div dangerouslySetInnerHTML={{ __html: post.contentHtml.split(WORKFLOW_BRIDGE_MARKER)[0] }} />
+            <PostBody slug={slug} html={post.contentHtml.split(WORKFLOW_BRIDGE_MARKER)[0]} />
             <BlogWorkflowBridge {...WORKFLOW_BRIDGES[slug]} sourceSlug={slug} />
             {PDF_GATES[slug] && post.contentHtml.split(WORKFLOW_BRIDGE_MARKER)[1].includes(PDF_GATE_MARKER) ? (
               <>
@@ -357,12 +425,6 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
               <div dangerouslySetInnerHTML={{ __html: post.contentHtml.split(WORKFLOW_BRIDGE_MARKER)[1] }} />
             )}
           </div>
-        ) : RESOURCE_OFFERS[slug] && post.contentHtml.includes(RESOURCE_OFFER_MARKER) ? (
-          <div className="blog-content">
-            <div dangerouslySetInnerHTML={{ __html: post.contentHtml.split(RESOURCE_OFFER_MARKER)[0] }} />
-            <ResourceOffer {...RESOURCE_OFFERS[slug]} />
-            <div dangerouslySetInnerHTML={{ __html: post.contentHtml.split(RESOURCE_OFFER_MARKER)[1] }} />
-          </div>
         ) : PDF_GATES[slug] && post.contentHtml.includes(PDF_GATE_MARKER) ? (
           <div className="blog-content">
             <div dangerouslySetInnerHTML={{ __html: post.contentHtml.split(PDF_GATE_MARKER)[0] }} />
@@ -371,7 +433,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
           </div>
         ) : libraryIntro && post.contentHtml.includes(LIBRARY_CTA_MARKER) ? (
           <div className="blog-content">
-            <div dangerouslySetInnerHTML={{ __html: post.contentHtml.split(LIBRARY_CTA_MARKER)[0] }} />
+            <PostBody slug={slug} html={post.contentHtml.split(LIBRARY_CTA_MARKER)[0]} />
             <LibraryCtaBlock
               sourceSlug={slug}
               placement="report-card-library-inline"
@@ -386,6 +448,10 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
             <div dangerouslySetInnerHTML={{ __html: post.contentHtml.split(CLASSDOJO_PRODUCT_PROOF_MARKER)[0] }} />
             <ClassDojoProductProof />
             <div dangerouslySetInnerHTML={{ __html: post.contentHtml.split(CLASSDOJO_PRODUCT_PROOF_MARKER)[1] }} />
+          </div>
+        ) : RESOURCE_OFFERS[slug] ? (
+          <div className="blog-content">
+            <PostBody slug={slug} html={post.contentHtml} />
           </div>
         ) : (
           <TrackedBlogContent className="blog-content" html={post.contentHtml} />

@@ -43,6 +43,8 @@ Short on time? Here is where each app fits best. The full comparison is below.
 - **PBIS Rewards:** schools running a formal PBIS program.
 - **ShortHand:** individual classroom teachers who want a private record of behavior notes and parent contacts, without a school-wide purchase.
 
+RESOURCEOFFERMARKER
+
 ---
 
 ## Why behavior tracking sheets aren't enough

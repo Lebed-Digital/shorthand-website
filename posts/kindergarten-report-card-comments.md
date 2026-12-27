@@ -41,6 +41,8 @@ Instead of writing, "[Name] is doing well in reading," try something more useful
 
 Many districts use standards-based kindergarten report cards, where families see marks or performance levels for individual skills. The written comment gives those marks context by explaining what the student is actually doing in class.
 
+RESOURCEOFFERMARKER
+
 ## Kindergarten Reading and Letter Sound Comments
 
 1. "[Name] recognizes all 26 uppercase letters and nearly all lowercase letters. We are practicing the remaining letters in different books and classroom materials to strengthen recognition."

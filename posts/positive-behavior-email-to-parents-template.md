@@ -37,7 +37,7 @@ A positive email usually does three things at once. The student feels recognized
 
 If you later need to send an email about a difficult behavior, the parent already knows you care about their child and see their strengths. They are far more likely to partner with you rather than get defensive.
 
-If you are currently facing those harder classroom scenarios, our guide on [5 Sample Emails to Parents About Student Behavior](/blog/sample-emails-to-parents-about-student-behavior) covers those. This post is for the good news.
+If you are currently facing those harder classroom scenarios, our guide on [5 Sample Emails to Parents About Student Behavior](/blog/sample-emails-to-parents-about-student-behavior) covers those, and there is a free PDF of [10 ready-to-send behavior emails](/Ready_to_Send_Behavior_Emails_x7k2.pdf). This post is for the good news.
 
 ## 5 Positive Behavior Email to Parents Templates
 
