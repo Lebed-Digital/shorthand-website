@@ -43,6 +43,9 @@ export default function AfterDownload({ source, children }: { source: string; ch
             >
               Try logging a note
             </TrackedLink>
+            <p style={{ fontSize: 13, color: '#475569', margin: '10px 0 0', lineHeight: 1.5 }}>
+              Already signed in? Open in a private window to try the sample class.
+            </p>
           </div>
         )}
       </div>

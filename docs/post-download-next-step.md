@@ -5,7 +5,7 @@ Started 2026-12-27, approved by Greg from that day's Morning Brief. Not merged y
 ## What changed
 
 - Seven new one-page printables, each offered near the top of the post it belongs to and on `/resources`. Four pages use a sheet that already existed.
-- After any ungated PDF is clicked in a post's offer box or on `/resources`, one line and a button appear under it: "Want to try the next step? Save one note for a sample student. No sign-up needed." / **Try logging a note**. It opens `?demo=true`, the same sample class every other demo link opens.
+- After any ungated PDF is clicked in a post's offer box or on `/resources`, one line and a button appear under it: "Want to try the next step? Save one note for a sample student. No sign-up needed." / **Try logging a note**. It opens `?demo=true`, the same sample class every other demo link opens. A smaller line under the button says "Already signed in? Open in a private window to try the sample class.", because a signed-in teacher sees their own account instead.
 - It replaces the optional email box in those offers, which brought in 2 addresses between 2026-09-27 and 2026-12-27. Email-gated PDFs (`PdfGate`) and the box on the free generator are untouched.
 
 | Page | Sheet | `source` id |

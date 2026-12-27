@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import AfterDownload from '../../components/AfterDownload';
+import styles from './resources.module.css';
 
 export const metadata: Metadata = {
   title: 'Free Teacher Resources | ShortHand',
@@ -242,10 +243,9 @@ export default function ResourcesPage() {
         </div>
       </div>
 
-      <div style={{ maxWidth: 560, margin: '0 auto', padding: '24px 16px 48px' }}>
-
+      <div className={styles.grid}>
         {resources.map((resource) => (
-          <div key={resource.href} id={resource.id} style={{ scrollMarginTop: 24, background: resource.bg, borderRadius: 16, padding: 24, marginBottom: 12, boxShadow: '0 1px 3px rgba(23,45,41,0.12)', borderLeft: `4px solid ${resource.accent}` }}>
+          <div key={resource.href} id={resource.id} className={styles.card} style={{ scrollMarginTop: 24, background: resource.bg, borderRadius: 16, padding: 24, boxShadow: '0 1px 3px rgba(23,45,41,0.12)', borderLeft: `4px solid ${resource.accent}` }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8 }}>
               <span style={{ fontSize: 11, fontWeight: 700, color: resource.accent, textTransform: 'uppercase', letterSpacing: '0.08em' }}>{resource.tag}</span>
             </div>
@@ -287,7 +287,9 @@ export default function ResourcesPage() {
             </AfterDownload>
           </div>
         ))}
+      </div>
 
+      <div style={{ maxWidth: 560, margin: '0 auto', padding: '0 16px 48px' }}>
         <div style={{ background: 'var(--surface)', borderRadius: 16, padding: 24, marginTop: 8, border: '1px solid var(--border)', textAlign: 'center' }}>
           <p style={{ fontSize: 14, color: 'var(--text-dim)', margin: '0 0 6px' }}>More free resources coming soon.</p>
           <p style={{ fontSize: 13, color: 'var(--text-fine)', margin: 0 }}>Follow along at <a href="https://www.instagram.com/getshorthand_app" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--green)', textDecoration: 'underline' }}>@getshorthand_app</a> on Instagram.</p>

@@ -67,6 +67,7 @@ const PLACEMENTS = [
 ];
 
 const NEXT_STEP = 'Want to try the next step? Save one note for a sample student. No sign-up needed.';
+const SIGNED_IN = 'Already signed in? Open in a private window to try the sample class.';
 
 for (const { slug, source, file } of PLACEMENTS) {
   test(`${slug}: downloads ungated and reports source "${source}"`, async ({ page }) => {
@@ -95,6 +96,7 @@ for (const { slug, source, file } of PLACEMENTS) {
 
     // The next step appears, still with no email box, and the link stays.
     await expect(page.getByText(NEXT_STEP, { exact: true })).toBeVisible();
+    await expect(page.getByText(SIGNED_IN, { exact: true })).toBeVisible();
     await expect(page.locator('input[type="email"]')).toHaveCount(0);
     await expect(download).toBeVisible();
     const cta = page.getByRole('link', { name: 'Try logging a note' });
@@ -140,5 +142,35 @@ test('/resources: every PDF card downloads, then offers the same next step under
   const [dl] = await Promise.all([page.waitForEvent('download'), link.click()]);
   expect(dl.suggestedFilename()).toBe('iep-meeting-notes-sheet.pdf');
   await expect(page.getByText(NEXT_STEP, { exact: true })).toHaveCount(1);
+  await expect(page.getByText(SIGNED_IN, { exact: true })).toHaveCount(1);
   await expect(page.locator('form, input')).toHaveCount(0);
+});
+
+test('/resources: 3 columns on desktop, 2 on tablets, 1 on phones, with the buttons in a row lined up', async ({ page }) => {
+  for (const [width, columns] of [[1900, 3], [1280, 3], [820, 2], [390, 1], [320, 1]]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto('/resources');
+    const layout = () =>
+      page.evaluate(() => {
+        const cards = [...document.querySelectorAll('h2')].map((h) => h.parentElement!).filter((c) => c.querySelector('[role="status"]'));
+        return {
+          lefts: cards.map((c) => Math.round(c.getBoundingClientRect().left)),
+          buttonTops: cards.map((c) => Math.round(c.querySelector('a')!.getBoundingClientRect().top + scrollY)),
+          overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+          clipped: cards.filter((c) => c.scrollWidth > c.clientWidth || c.scrollHeight > c.clientHeight).length,
+        };
+      });
+    // Once as loaded, once with one card grown by a download.
+    for (const grow of [false, true]) {
+      if (grow) {
+        await Promise.all([page.waitForEvent('download'), page.locator('a[href="/positive-parent-phone-call-planner.pdf"]').click()]);
+        await expect(page.getByText(SIGNED_IN)).toBeVisible();
+      }
+      const { lefts, buttonTops, overflow, clipped } = await layout();
+      expect(lefts).toHaveLength(15);
+      expect(new Set(lefts).size, `columns at ${width}`).toBe(columns);
+      for (let i = 0; i < 15; i += columns) expect(new Set(buttonTops.slice(i, i + columns)).size, `row at ${i}, ${width}`).toBe(1);
+      expect([overflow, clipped], `overflow at ${width}`).toEqual([0, 0]);
+    }
+  }
 });
