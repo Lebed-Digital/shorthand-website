@@ -61,6 +61,8 @@ For the call itself, [How to Talk to Parents About Student Behavior](/blog/how-t
 
 After the call, send a brief written summary within 24 hours. It creates a shared record and reduces the chance of "I never heard about this" coming up later.
 
+Positive calls are the easiest ones to keep putting off. The free [Positive Parent Phone Call Planner](/resources#positive-parent-phone-call-planner) is a one-page printable for scheduling up to three in a week and deciding how you will follow up on each.
+
 ---
 
 ## When parents do not respond

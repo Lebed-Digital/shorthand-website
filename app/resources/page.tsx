@@ -48,6 +48,21 @@ const resources = [
     signals: ['No sign-up required', 'Instant PDF download', 'Created by a classroom teacher'],
   },
   {
+    // Blog posts link straight to this card by its id, so keep the id stable.
+    id: 'positive-parent-phone-call-planner',
+    title: 'Positive Parent Phone Call Planner',
+    description:
+      'Plan up to three good-news calls home in any week. Jot down what to share, pick a time, and set a check-in or a second try.',
+    href: '/positive-parent-phone-call-planner.pdf',
+    download: true,
+    label: 'Download Blank PDF',
+    exampleHref: '/positive-parent-phone-call-planner-example.pdf',
+    accent: '#94410e',
+    bg: '#fffaef',
+    tag: 'Printable PDF',
+    signals: ['No sign-up required', 'Blank and filled-in example', 'One page, US Letter'],
+  },
+  {
     title: 'Classroom Behavior Documentation Log',
     description:
       'Keep a clear record of behavior incidents, interventions, and outcomes. Everything you need when a parent asks "Why didn\'t anyone tell me?"',
@@ -145,7 +160,7 @@ export default function ResourcesPage() {
       <div style={{ maxWidth: 560, margin: '0 auto', padding: '24px 16px 48px' }}>
 
         {resources.map((resource) => (
-          <div key={resource.href} style={{ background: resource.bg, borderRadius: 16, padding: 24, marginBottom: 12, boxShadow: '0 1px 3px rgba(23,45,41,0.12)', borderLeft: `4px solid ${resource.accent}` }}>
+          <div key={resource.href} id={resource.id} style={{ scrollMarginTop: 24, background: resource.bg, borderRadius: 16, padding: 24, marginBottom: 12, boxShadow: '0 1px 3px rgba(23,45,41,0.12)', borderLeft: `4px solid ${resource.accent}` }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8 }}>
               <span style={{ fontSize: 11, fontWeight: 700, color: resource.accent, textTransform: 'uppercase', letterSpacing: '0.08em' }}>{resource.tag}</span>
             </div>
@@ -155,7 +170,7 @@ export default function ResourcesPage() {
               <a
                 href={resource.href}
                 download
-                style={{ display: 'inline-block', background: resource.accent, color: '#fff', fontWeight: 700, fontSize: 13, padding: '10px 20px', borderRadius: 10, textDecoration: 'none', letterSpacing: '0.01em' }}
+                style={{ display: 'inline-block', marginRight: 12, background: resource.accent, color: '#fff', fontWeight: 700, fontSize: 13, padding: '10px 20px', borderRadius: 10, textDecoration: 'none', letterSpacing: '0.01em' }}
               >
                 {resource.label} →
               </a>
@@ -166,6 +181,15 @@ export default function ResourcesPage() {
               >
                 {resource.label} →
               </Link>
+            )}
+            {resource.exampleHref && (
+              <a
+                href={resource.exampleHref}
+                download
+                style={{ display: 'inline-block', color: resource.accent, fontWeight: 700, fontSize: 13, padding: '10px 0', textDecoration: 'underline', textUnderlineOffset: 3, letterSpacing: '0.01em' }}
+              >
+                Download Filled-In Example
+              </a>
             )}
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 16px', marginTop: 12 }}>
               {resource.signals.map((signal) => (

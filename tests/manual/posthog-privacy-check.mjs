@@ -419,6 +419,11 @@ marketing = marketing.concat(await pageTexts(page));
 const download = page.waitForEvent('download');
 await page.locator('a[download]').first().click();
 await (await download).cancel().catch(() => {});
+for (const file of ['positive-parent-phone-call-planner.pdf', 'positive-parent-phone-call-planner-example.pdf']) {
+  const planner = page.waitForEvent('download');
+  await page.locator(`a[href="/${file}"]`).click();
+  await (await planner).cancel().catch(() => {});
+}
 await rest();
 
 // The email-gated PDF, then the nav link to the app from the same post. The
@@ -568,6 +573,9 @@ const expected = [
   'free_tool_completed {"action":"refine"}',
   'resource_downloaded {"resource":"behavior-emails","resource_type":"pdf"}',
   'resource_downloaded {"resource":"mtss-tier-2-tracking-sheet","resource_type":"pdf"}',
+  // The blank planner and its filled-in example, one click each.
+  'resource_downloaded {"resource":"positive-call-planner","resource_type":"pdf"}',
+  'resource_downloaded {"resource":"positive-call-planner-example","resource_type":"pdf"}',
   'tool_output_copied {"tool":"comment-library"}',
   'tool_output_copied {"tool":"freebie-hunter-gmail-addon"}',
   'tool_output_copied {"tool":"freebie-hunter-prompt"}',
