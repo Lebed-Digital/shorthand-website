@@ -72,6 +72,17 @@ test('a PDF on this site is a resource_downloaded with a stable key', () => {
   assert.equal(pdfResource('/Ready_to_Send_Behavior_Emails_x7k2.pdf'), 'behavior-emails');
 });
 
+test('the blank planner and its filled-in example are counted separately, and both survive the filter', () => {
+  for (const [pathname, resource] of [
+    ['/positive-parent-phone-call-planner.pdf', 'positive-call-planner'],
+    ['/positive-parent-phone-call-planner-example.pdf', 'positive-call-planner-example'],
+  ]) {
+    const hit = classifyLinkClick({ ...marketingLink, pathname });
+    assert.deepEqual(hit, { name: 'resource_downloaded', props: { resource, resource_type: 'pdf' } });
+    assert.deepEqual(filterCustomEvent({ event: hit!.name, properties: { ...hit!.props } })?.properties, hit!.props);
+  }
+});
+
 test('a PDF that is not listed is counted as "other", never by its file name', () => {
   assert.equal(pdfResource('/some-new-printable.pdf'), 'other');
   assert.equal(pdfResource('constructor'), 'other');

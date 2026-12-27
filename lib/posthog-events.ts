@@ -41,6 +41,8 @@ export const CUSTOM_EVENTS = {
       'parent-contact-log',
       'conference-notes',
       'behavior-pattern-tracker',
+      'positive-call-planner',
+      'positive-call-planner-example',
       'other',
     ],
     resource_type: ['pdf'],
@@ -104,6 +106,8 @@ const PDF_RESOURCES: Record<string, Resource> = {
   '/mtss-tier-2-intervention-tracking-sheet.pdf': 'mtss-tier-2-tracking-sheet',
   '/parent-contact-documentation-log.pdf': 'parent-contact-log',
   '/parent-teacher-conference-notes.pdf': 'conference-notes',
+  '/positive-parent-phone-call-planner.pdf': 'positive-call-planner',
+  '/positive-parent-phone-call-planner-example.pdf': 'positive-call-planner-example',
   '/student-behavior-pattern-tracker.pdf': 'behavior-pattern-tracker',
 };
 
