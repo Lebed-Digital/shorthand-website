@@ -7,7 +7,7 @@ import TrackedLink from '../components/TrackedLink';
 import DemoLink from './DemoLink';
 import styles from './page.module.css';
 
-// The homepage's top bar. Up to 940px the links fold into the Menu button.
+// The homepage's top bar. Up to 1220px the links fold into the Menu button.
 export default function HomeHeader() {
   const [open, setOpen] = useState(false);
   const menu = useRef<HTMLButtonElement>(null);
@@ -41,6 +41,8 @@ export default function HomeHeader() {
           <a href="#features">Features</a>
           <a href="#pricing">Pricing</a>
           <Link href="/blog">Blog</Link>
+          <Link href="/tools">Tools</Link>
+          <Link href="/resources">Resources</Link>
           <a href="#faq">FAQ</a>
           <TrackedLink href="https://app.getshorthandapp.com" label="nav_sign_in">Sign in</TrackedLink>
         </nav>

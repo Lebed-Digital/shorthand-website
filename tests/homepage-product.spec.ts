@@ -88,10 +88,12 @@ test('with a student open, "Try the free demo" goes to the open sheet', async ({
   await expect(sheet.getByRole('heading', { name: 'Comet' })).toBeInViewport();
 });
 
-for (const width of [821, 940, 941, 1024]) {
+for (const width of [821, 940, 941, 1024, 1220, 1221, 1280]) {
   test(`top bar controls never overlap or leave the page at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
     await page.goto('/');
+    await expect(page.getByRole('navigation', { name: 'Main' })).toBeVisible({ visible: width > 1220 });
+    await expect(page.getByRole('button', { name: 'Menu' })).toBeVisible({ visible: width <= 1220 });
     // scrollWidth: a squeezed name spills out of its own box.
     const boxes = await page.locator('header > div > *').evaluateAll((els) => els.map((el) => ({ el, r: el.getBoundingClientRect() })).filter(({ r }) => r.width).map(({ el, r }) => [r.left, Math.max(r.right, r.left + el.scrollWidth)]));
     for (let i = 1; i < boxes.length; i++) expect(boxes[i][0]).toBeGreaterThanOrEqual(boxes[i - 1][1]);
@@ -129,6 +131,25 @@ test('store, sign-in and press links open the real addresses', async ({ page }) 
   }
 });
 
+for (const width of [390, 1440]) {
+  test(`Tools, Resources and Press are linked from the homepage at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto('/');
+    const nav = page.getByRole('navigation', { name: 'Main' });
+    const menu = page.getByRole('button', { name: 'Menu' });
+    if (width === 390) await menu.click();
+    await expect(nav.getByRole('link')).toHaveText(['How it works', 'Features', 'Pricing', 'Blog', 'Tools', 'Resources', 'FAQ', 'Sign in']);
+    await expect(page.locator('footer').getByRole('link')).toHaveText(['ShortHand', 'Free tools', 'Resources', 'Blog', 'For schools', 'Press & Mentions', 'Support', 'Privacy', 'Terms']);
+    for (const [area, name, path] of [['nav', 'Tools', '/tools'], ['nav', 'Resources', '/resources'], ['footer', 'Free tools', '/tools'], ['footer', 'Resources', '/resources'], ['footer', 'Press & Mentions', '/press']]) {
+      await page.goto('/');
+      if (area === 'nav' && width === 390) await menu.click();
+      await (area === 'nav' ? nav : page.locator('footer')).getByRole('link', { name, exact: true }).click();
+      await expect(page).toHaveURL(new RegExp(`${path}$`));
+      await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+    }
+  });
+}
+
 test('phone menu: Blog is in it, Escape closes it, a link closes it', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
@@ -155,7 +176,7 @@ test('phone menu closes when Tab leaves the top bar', async ({ page }) => {
   const nav = page.getByRole('navigation', { name: 'Main' });
   await page.getByRole('button', { name: 'Menu' }).press('Enter');
   await expect(nav.getByRole('link', { name: 'How it works' })).toBeFocused();
-  for (let i = 0; i < 7; i++) await page.keyboard.press('Tab');
+  for (let i = 0; i < 9; i++) await page.keyboard.press('Tab');
   await expect(page.getByRole('button', { name: 'Menu' })).toBeFocused();
   await expect(nav).toBeVisible();
   await page.keyboard.press('Tab');
