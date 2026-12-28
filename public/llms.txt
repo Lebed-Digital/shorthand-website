@@ -65,6 +65,7 @@ Demo: no account required, opens the app with sample students to explore on your
 - [All Free Tools](https://getshorthandapp.com/tools): Every free teacher tool in one place
 - [Free Comment Generator](https://getshorthandapp.com/report-card-comment-generator): Generate report card comments without signing up
 - [Free Parent Communication Log](https://getshorthandapp.com/tools/parent-communication-log): Standalone log tool, no account required
+- [Free Observation Coach](https://getshorthandapp.com/tools/observation-coach): Practice writing factual classroom notes with two short fictional scenes, no sign-up and nothing to type
 - [Free Welcome Letter Generator](https://getshorthandapp.com/back-to-school-toolkit): Create a personalized back-to-school welcome letter in seconds, no sign-up required
 - [Free AI Seating Chart Prompt](https://getshorthandapp.com/free-seating-chart-prompt): A ChatGPT prompt that turns a photo or sketch of an empty classroom into a printable seating chart
 - [Free Week at a Glance Prompt](https://getshorthandapp.com/week-at-a-glance): A ChatGPT prompt that turns weekly lesson plans into a one-page Monday to Friday week at a glance
