@@ -8,9 +8,9 @@ The app reads three entry styles. Each opens a different first screen:
 
 | Link | First screen | Used on |
 |---|---|---|
-| `https://app.getshorthandapp.com?demo=true` | Live demo with sample students, no account | Blog posts and the blog index, homepage hero and homepage nav "Get ShortHand" (back from "Try the demo" in PR #218, 2026-12-17), blog nav "Get ShortHand", `/about`, `/install`, `/press`, `/tools`, `/resources` (top bar since PR #226, 2026-12-27), `/back-to-school-toolkit`, legal pages |
-| `https://app.getshorthandapp.com/?signup=1` | **Create Account** tab | Every body button that promises a new account: "Get Started Free" on 8 `/features/*` pages and `/classdojo-alternative`, "Get Started" on the 3 Pro feature pages (Ask ShortHand, Meeting Prep Report, Student Documentation Report), "Create a free account" in the homepage plans section, "Try ShortHand free" on `/report-card-comment-generator`, "Try ShortHand Free" on `/resources` (PR #179, 2026-11-16) |
-| `https://app.getshorthandapp.com` (bare) | **Sign In** tab | Nav "Get ShortHand" on all 11 `/features/*` pages and `/classdojo-alternative`, homepage phone menu "Open ShortHand", test homepage "Sign in" |
+| `https://app.getshorthandapp.com?demo=true` | Live demo with sample students, no account | Blog posts and the blog index, the two links inside the homepage's practice Quick Grid (since 2026-12-28 the homepage buttons go to that grid, not to the app), blog nav "Get ShortHand", `/about`, `/install`, `/press`, `/tools`, `/resources` (top bar since PR #226, 2026-12-27), `/back-to-school-toolkit`, legal pages |
+| `https://app.getshorthandapp.com/?signup=1` | **Create Account** tab | Every body button that promises a new account: "Get Started Free" on 8 `/features/*` pages and `/classdojo-alternative`, "Get Started" on the 3 Pro feature pages (Ask ShortHand, Meeting Prep Report, Student Documentation Report), "Try ShortHand free" on `/report-card-comment-generator`, "Try ShortHand Free" on `/resources` (PR #179, 2026-11-16) |
+| `https://app.getshorthandapp.com` (bare) | **Sign In** tab | Nav "Get ShortHand" on all 11 `/features/*` pages and `/classdojo-alternative`, homepage "Sign in" |
 
 PR #179 kept the nav "Get ShortHand" buttons bare on purpose (the 2026-07-15 reasoning below: nav buttons get clicked by returning teachers). Whether that still fits the feature pages, which are mostly first visits from search, is an open question for Greg (Website Audit 2026-11-15, item A1).
 
@@ -71,6 +71,10 @@ This does not change CTA destinations or the demo-first/signup-first split above
 > Previously flagged qualitatively in `docs/gsc-ga4-cross-source-analysis-2026-09.md` §0.2 (blog = 6% of `cta_click` despite driving most traffic). **The decision this doc already framed — add click handlers, or accept null attribution for that share — is still unmade.** Note the sample is small (7 signups, 8 days); the finding rests on the verifiable mechanism in source, not on the counts.
 >
 > **Update 2026-11-03 (source check only, not tested live): "by construction" is no longer literally true, but the gap above is still almost entirely open.** Since PR [#93](https://github.com/Lebed-Digital/shorthand-website/pull/93) (2026-09-16), `components/TrackedBlogContent.tsx` renders post bodies with a delegated click handler that runs `withAttribution()` on any in-body link carrying `data-cta-source`. Those attributes are injected only by `addInlineCtaTracking()` in `lib/posts.ts`, from a hardcoded per-slug list. Today that list covers exactly **2 app-bound links** (the "Try ShortHand free" link in `short-welcome-message-to-parents-from-teacher` and in `teacher-introduction-letter-to-parents`); its other entries point at `/back-to-school-toolkit`, which `withAttribution()` leaves unchanged. Every other in-body `app.getshorthandapp.com?demo=true` link is still a plain `<a>` with no `lp`/UTM. The coverage decision above remains unmade.
+
+### Homepage: the practice grid first, then the app (2026-12-28)
+
+Every "Try the free demo" button on the homepage goes to the practice Quick Grid on the same page (`#demo`) and puts focus on the first student. The link to the app's own demo (`?demo=true`) is inside the grid, after a note is saved ("Try the full demo") and in the note sheet. Greg approved this with the "Little notes. Big picture." design. GA4 `cta_destination` for the buttons is `nav_quick_grid`, `hero_quick_grid` and `closing_quick_grid`, new names on purpose: the old ones (`hero_try_free_demo`, `nav_get_shorthand`, `cta_get_shorthand`) counted clicks into the app. Comparison cautions: CURRENT_STATE.md, "Experiments".
 
 ### Social bio links land on the homepage (2026-11-28, PR #204)
 

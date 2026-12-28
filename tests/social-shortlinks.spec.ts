@@ -65,22 +65,30 @@ function expectInstagram(href: string | null, lp: string) {
   expect(q.get('lp')).toBe(lp);
 }
 
+// The homepage's top bar link to the app.
+const appLink = (page: Page) => page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Sign in' });
+
 // Never reach production: answer every app request with a blank page.
 async function stubApp(page: Page) {
   await page.context().route(APP, (route) => route.fulfill({ status: 200, contentType: 'text/html', body: '<p>app</p>' }));
 }
 
-test('the homepage demo link carries the bio-link UTMs before it is clicked', async ({ page }) => {
+test('the homepage app links carry the bio-link UTMs before they are clicked', async ({ page }) => {
   await page.goto('/ig');
-  const hero = page.locator('a', { hasText: 'Try the free demo' }).first();
-  await expect(hero).toHaveAttribute('href', /utm_source=instagram/);
-  expectInstagram(await hero.getAttribute('href'), '/');
+  const signIn = appLink(page);
+  await expect(signIn).toHaveAttribute('href', /utm_source=instagram/);
+  expectInstagram(await signIn.getAttribute('href'), '/');
+
+  await page.getByRole('button', { name: 'Log a note for Comet', exact: true }).click();
+  const demo = page.getByRole('link', { name: /More options are in the full app/ });
+  await expect(demo).toHaveAttribute('href', /demo=true/);
+  expectInstagram(await demo.getAttribute('href'), '/');
 });
 
 test('the UTMs survive client-side navigation to a feature page and a normal click', async ({ page }) => {
   await stubApp(page);
   await page.goto('/ig');
-  await page.getByRole('link', { name: /Explore communication logs/ }).click();
+  await page.getByRole('link', { name: /^Parent Communication Log/ }).click();
   await expect(page).toHaveURL(/\/features\/parent-communication-log$/);
   const cta = page.locator('a[href^="https://app.getshorthandapp.com"]').first();
   await expect(cta).toHaveAttribute('href', /utm_source=instagram/);
@@ -91,16 +99,16 @@ test('the UTMs survive client-side navigation to a feature page and a normal cli
 test('a modified click opens the attributed link in a new tab and leaves this one alone', async ({ page }) => {
   await stubApp(page);
   await page.goto('/ig');
-  const hero = page.locator('a', { hasText: 'Try the free demo' }).first();
-  await expect(hero).toHaveAttribute('href', /utm_source=instagram/);
-  const [request] = await Promise.all([page.context().waitForEvent('request', (r) => APP.test(r.url())), hero.click({ modifiers: ['ControlOrMeta'] })]);
+  const signIn = appLink(page);
+  await expect(signIn).toHaveAttribute('href', /utm_source=instagram/);
+  const [request] = await Promise.all([page.context().waitForEvent('request', (r) => APP.test(r.url())), signIn.click({ modifiers: ['ControlOrMeta'] })]);
   expectInstagram(request.url(), '/');
   expect(new URL(page.url()).pathname).toBe('/');
 });
 
 test('a plain app link (blog nav) carries the stored UTMs after a full page load', async ({ page }) => {
   await page.goto('/ig');
-  await expect(page.locator('a', { hasText: 'Try the free demo' }).first()).toHaveAttribute('href', /utm_source=instagram/);
+  await expect(appLink(page)).toHaveAttribute('href', /utm_source=instagram/);
   await page.goto('/blog');
   const nav = page.locator('a.btn-primary', { hasText: 'Get ShortHand' }).first();
   await expect(nav).toHaveAttribute('href', /utm_source=instagram/);
@@ -109,7 +117,7 @@ test('a plain app link (blog nav) carries the stored UTMs after a full page load
 
 test('the first touch wins over a later tagged arrival in the same tab', async ({ page }) => {
   await page.goto('/ig');
-  await expect(page.locator('a', { hasText: 'Try the free demo' }).first()).toHaveAttribute('href', /utm_source=instagram/);
+  await expect(appLink(page)).toHaveAttribute('href', /utm_source=instagram/);
   await page.goto('/behavior');
   await expect(page).toHaveURL(/utm_source=social/);
   const nav = page.locator('a[href^="https://app.getshorthandapp.com"]').first();
@@ -118,7 +126,7 @@ test('the first touch wins over a later tagged arrival in the same tab', async (
 
 test('a visitor with no UTMs gets lp only', async ({ page }) => {
   await page.goto('/');
-  const hero = page.locator('a', { hasText: 'Try the free demo' }).first();
-  await expect(hero).toHaveAttribute('href', /lp=%2F/);
-  expect(new URL((await hero.getAttribute('href'))!).searchParams.get('utm_source')).toBeNull();
+  const signIn = appLink(page);
+  await expect(signIn).toHaveAttribute('href', /lp=%2F/);
+  expect(new URL((await signIn.getAttribute('href'))!).searchParams.get('utm_source')).toBeNull();
 });

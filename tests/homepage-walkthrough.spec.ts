@@ -1,9 +1,9 @@
 import { test, expect, type Page } from '@playwright/test';
 
 /**
- * Homepage full-walkthrough video: facade loads nothing from YouTube until
- * clicked, the hero "See How It Works" button lands on it, both GA4 events
- * fire, and the existing vertical FeatureVideo embeds are unchanged.
+ * The full walkthrough video at /#walkthrough: hidden on an ordinary homepage
+ * visit, shown to visitors who follow a link to it, loads nothing from YouTube
+ * until clicked. The vertical FeatureVideo embeds are unchanged.
  */
 
 type GtagCall = [string, string, Record<string, unknown>];
@@ -42,11 +42,22 @@ async function ratio(page: Page, selector: string): Promise<number> {
 
 const FRAME = '#walkthrough .video-frame-wrap';
 
+test('an ordinary homepage visit has no walkthrough and loads no thumbnail', async ({ page }) => {
+  const thumbs: string[] = [];
+  page.on('request', (r) => { if (r.url().includes('ytimg.com')) thumbs.push(r.url()); });
+  await page.goto('/');
+  await page.getByRole('heading', { name: 'Questions from the classroom.' }).scrollIntoViewIfNeeded();
+  await page.waitForTimeout(500);
+  await expect(page.locator(FRAME)).toHaveCount(0);
+  expect((await page.locator('#walkthrough').boundingBox())!.height).toBe(0);
+  expect(thumbs).toEqual([]);
+});
+
 test('walkthrough player does not load until clicked, then plays and fires video_play', async ({ page }) => {
   const events = await captureEvents(page);
   const youtube = await recordYouTube(page);
 
-  await page.goto('/');
+  await page.goto('/#walkthrough');
   const section = page.locator('#walkthrough');
   await section.scrollIntoViewIfNeeded();
   await expect(section.getByRole('button', { name: 'Play ShortHand full walkthrough' })).toBeVisible();
@@ -65,22 +76,6 @@ test('walkthrough player does not load until clicked, then plays and fires video
   expect(eventsNamed(events, 'video_play')).toEqual([
     { video_id: 'FGeXjIG_c8c', video_placement: 'homepage_walkthrough' },
   ]);
-});
-
-test('hero "See how it works" lands on the walkthrough heading, clear of the fixed nav', async ({ page }) => {
-  const events = await captureEvents(page);
-  await page.goto('/');
-
-  await page.getByRole('link', { name: /See how it works/ }).click();
-
-  await expect(page).toHaveURL(/\/#walkthrough$/);
-  const heading = page.locator('#walkthrough h2');
-  // Wait for the scroll to arrive, then check the heading is not under the nav.
-  await expect.poll(async () => (await heading.boundingBox())!.y).toBeLessThan(300);
-  expect((await heading.boundingBox())!.y).toBeGreaterThanOrEqual(64); // nav is 64-100px tall
-  await expect(page.locator(FRAME)).toBeInViewport();
-
-  expect(eventsNamed(events, 'cta_click').map((e) => e.cta_destination)).toContain('hero_see_how_it_works');
 });
 
 test('/how-it-works redirects to the walkthrough', async ({ request }) => {
@@ -204,21 +199,15 @@ test.describe('phone width', () => {
     expect(box.width / box.height).toBeCloseTo(16 / 9, 1);
   });
 
-  test('hamburger menu "Walkthrough" lands on the walkthrough from the homepage and a blog post', async ({ page }) => {
-    for (const path of ['/', '/blog/welcome-letter-to-parents-from-teacher']) {
-      await page.goto(path);
-      await page.getByRole('button', { name: 'Menu' }).click();
-      await page.locator('.nav-mobile-menu, #home-mobile-menu').getByRole('link', { name: 'Walkthrough' }).click();
-      await expect(page).toHaveURL(/\/#walkthrough$/);
-      await expect(page.locator(FRAME)).toBeInViewport();
-    }
+  test('the blog menu link "Walkthrough" lands on the walkthrough', async ({ page }) => {
+    await page.goto('/blog/welcome-letter-to-parents-from-teacher');
+    await page.getByRole('button', { name: 'Menu' }).click();
+    await page.locator('.nav-mobile-menu').getByRole('link', { name: 'Walkthrough' }).click();
+    await expect(page).toHaveURL(/\/#walkthrough$/);
+    await expect(page.locator(FRAME)).toBeInViewport();
   });
 
-  test('hero tap and the ClassDojo link both land on the walkthrough', async ({ page }) => {
-    await page.goto('/');
-    await page.getByRole('link', { name: /See how it works/ }).click();
-    await expect(page.locator(FRAME)).toBeInViewport();
-
+  test('the ClassDojo link lands on the walkthrough', async ({ page }) => {
     await page.goto('/classdojo-alternative');
     await page.getByRole('link', { name: 'Want to see it first? Watch the 6-minute walkthrough.' }).click();
     await expect(page.locator(FRAME)).toBeInViewport();

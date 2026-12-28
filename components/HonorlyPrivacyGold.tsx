@@ -1,5 +1,5 @@
-// The one place for the Honorly Privacy Gold mark and its link, used on the
-// homepage, /for-schools and /press. Plain text until Honorly gives permission
+// The one place for the Honorly Privacy Gold mark and its link, used on
+// /for-schools and /press. The homepage uses the link only. Plain text until Honorly gives permission
 // to host the badge artwork here. To swap it in, replace the span below with a
 // next/image of a file in /public (alt "Honorly Privacy Gold"). Never load the
 // badge from honorlyai.com: that would send every visitor's request to them.
