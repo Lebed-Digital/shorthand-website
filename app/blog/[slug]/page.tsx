@@ -150,8 +150,8 @@ const RESOURCE_OFFERS: Record<
     href: '/behavior-tracking-app-checklist.pdf',
     linkText: 'One page, compare up to three choices',
     blurb:
-      'Trying a few of these? This free checklist scores up to three side by side on privacy, cost, and how each one holds up in a ten-minute test. Paper counts as a choice too.',
-    buttonLabel: 'Download the app checklist',
+      'Pick up to three options. Give one column to whatever you already use, even if that’s a clipboard.',
+    buttonLabel: 'Download the free Behavior Tracking App Checklist',
   },
   'sample-emails-to-parents-about-missing-homework': {
     source: 'missing-homework-post',

@@ -148,6 +148,7 @@ Across those 8 SERPs, the pattern in where we rank organically:
 - **Avoid:** "behavior management apps" (cluster 6), "student observation apps" (cluster 7), "special education software" (cluster 8)
 - **Recommendation:** see app-roundup consolidation plan below before editing.
 - **2026-11-15:** added a "Quick picks by use case" list near the top (each app's existing "Best for" line, ranked list unchanged, no title/H1 change) and softened the first FAQ answer from "ShortHand is the best..." to "a good fit for individual classroom teachers". Evidence: GSC 2026-08-15 to 11-13, 7,977 imp, pos 7.5, CTR 1.83%, "student behavior tracking app" 106 imp at pos 2.6 with 0 clicks, and ShortHand listed fifth of five. Check CTR 2026-12-14.
+- **2026-12-27:** PR #225 (`1e32dcb`) rewrote the post from Greg's approved copy: new title and H1 ("Best Behavior Tracking Apps for Teachers in 2027: Five Compared"), new comparison table, FAQ and excerpt. Slug, publication date and the `#1-classdojo` to `#5-shorthand` heading ids are unchanged. Query ownership is unchanged. Eight posts still link here with "in 2026" as the link text.
 
 ## 6. Behavior management apps
 

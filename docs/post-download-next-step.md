@@ -97,3 +97,4 @@ Read it as a description, in time order, page by page. Conference season drives 
 | --- | --- | --- |
 | 2026-12-26 | PR #221: call planner card on `/resources`, linked from six posts | `/resources`, positive email post |
 | 2026-12-27, 11:56 ET | PR #223: everything above, and `/resources` went from one narrow list to a card grid (3, 2 or 1 across) | All pages in the table, and `/resources` |
+| 2026-12-27, 19:10 ET | PR #225: the behavior tracking app comparison rewritten for 2027 (new title, table, FAQ). Same PDF, same `tracking-apps-post` id, offer still under the comparison, with new text and a new button label | `/blog/best-behavior-tracking-apps-for-teachers-2026` |

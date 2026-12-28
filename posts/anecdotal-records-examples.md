@@ -187,6 +187,8 @@ The quickest way to improve your anecdotal notes is to notice when you've writte
 
 Interpretations aren't bad. You need them to plan instruction. They just belong on their own line, after the facts, so the facts can stand on their own when you reread them in March.
 
+If you'd like to practice the difference, the free [Observation Coach](/tools/observation-coach) walks you through two short fictional scenes. There's nothing to type and no sign-up.
+
 ## Common Anecdotal Record Mistakes (and How to Avoid Them)
 
 **Mixing interpretation into the observation.** "Jayden was upset and stopped working" blends a guess with a fact. Write "Jayden put his head down and stopped writing," then add your interpretation separately if you have one.

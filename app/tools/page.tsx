@@ -69,6 +69,17 @@ const tools = [
     signals: ['Free to use', 'No sign-up required', 'Print-ready'],
   },
   {
+    title: 'Observation Coach',
+    description:
+      'Practice writing a factual classroom note with two short fictional scenes. Choose a note and get coaching, or read a worked example first.',
+    href: '/tools/observation-coach',
+    label: 'Open Tool',
+    accent: '#4338ca', // white text 7.9:1
+    bg: '#eef2ff',
+    tag: 'Free Practice',
+    signals: ['Free to use', 'No sign-up required', 'Nothing to type'],
+  },
+  {
     title: 'AI Seating Chart Prompt',
     description:
       'Snap a photo of your empty classroom, paste this prompt into ChatGPT, and get a clean seating chart to start from.',
@@ -117,7 +128,7 @@ export default function ToolsPage() {
 
         {tools.map((tool, index) => (
           <Fragment key={tool.href}>
-          {index === 3 && <h2 style={{ fontSize: '1.25rem', margin: '40px 0 16px' }}>Prompts to use with ChatGPT</h2>}
+          {index === tools.findIndex((t) => t.tag === 'Free ChatGPT Prompt') && <h2 style={{ fontSize: '1.25rem', margin: '40px 0 16px' }}>Prompts to use with ChatGPT</h2>}
           <div style={{ background: tool.bg, borderRadius: 16, padding: 24, marginBottom: 12, boxShadow: '0 1px 3px rgba(23,45,41,0.12)', borderLeft: `4px solid ${tool.accent}` }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8 }}>
               <span style={{ fontSize: 11, fontWeight: 700, color: tool.accent, textTransform: 'uppercase', letterSpacing: '0.08em' }}>{tool.tag}</span>

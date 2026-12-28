@@ -37,6 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/report-card-comment-library`, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${base}/back-to-school-toolkit`, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${base}/tools/parent-communication-log`, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${base}/tools/observation-coach`, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${base}/free-seating-chart-prompt`, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${base}/week-at-a-glance`, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${base}/chatgpt-teacher-freebies`, changeFrequency: 'monthly', priority: 0.7 },
