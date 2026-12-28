@@ -139,7 +139,7 @@ for (const width of [390, 1440]) {
     const menu = page.getByRole('button', { name: 'Menu' });
     if (width === 390) await menu.click();
     await expect(nav.getByRole('link')).toHaveText(['How it works', 'Features', 'Pricing', 'Blog', 'Tools', 'Resources', 'FAQ', 'Sign in']);
-    await expect(page.locator('footer').getByRole('link')).toHaveText(['ShortHand', 'Free tools', 'Resources', 'Blog', 'For schools', 'Press & Mentions', 'Support', 'Privacy', 'Terms']);
+    await expect(page.locator('footer').getByRole('link')).toHaveText(['ShortHand', 'Walkthrough', 'Free tools', 'Resources', 'Blog', 'For schools', 'Press & Mentions', 'Support', 'Privacy', 'Terms']);
     for (const [area, name, path] of [['nav', 'Tools', '/tools'], ['nav', 'Resources', '/resources'], ['footer', 'Free tools', '/tools'], ['footer', 'Resources', '/resources'], ['footer', 'Press & Mentions', '/press']]) {
       await page.goto('/');
       if (area === 'nav' && width === 390) await menu.click();

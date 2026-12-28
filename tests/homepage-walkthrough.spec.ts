@@ -78,6 +78,159 @@ test('walkthrough player does not load until clicked, then plays and fires video
   ]);
 });
 
+// --- The two links on the homepage itself ---------------------------------------
+
+const LINKS = {
+  hero: (page: Page) => page.locator('main').getByRole('link', { name: 'Watch the full walkthrough (6 min)', exact: true }),
+  footer: (page: Page) => page.locator('footer').getByRole('link', { name: 'Walkthrough', exact: true }),
+};
+/** Waits for the page's smooth scrolling to end. Without it, goBack() mid-scroll does not
+ *  return to the old position, on any link here: Chrome drops that restore. */
+const settle = (page: Page) => page.evaluate(() => new Promise<void>((done) => {
+  let y = window.scrollY, still = 0;
+  const tick = () => { still = window.scrollY === y ? still + 1 : 0; y = window.scrollY; if (still > 20) done(); else requestAnimationFrame(tick); };
+  tick();
+}));
+/** The section is at the top of the window, less the page's 20px scroll padding. The 60px allows for the page
+ *  settling by a few lines while it scrolls; opening or closing the video moves it about 470px. */
+async function expectAt(page: Page, id: string) {
+  await expect.poll(() => page.locator(`#${id}`).evaluate((el) => Math.abs(el.getBoundingClientRect().top - 20))).toBeLessThan(60);
+  await settle(page);
+}
+
+for (const device of ['mouse', 'keyboard', 'touch'] as const) {
+  test.describe(`homepage walkthrough links by ${device}`, () => {
+    test.use(device === 'touch' ? { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true } : {});
+
+    for (const place of ['hero', 'footer'] as const) {
+      test(`${place} link shows the video, works again, and goes back`, async ({ page }) => {
+        const events = await captureEvents(page);
+        const youtube = await recordYouTube(page);
+        const clicks = () => eventsNamed(events, 'cta_click');
+        const sent = { cta_source: 'homepage', cta_destination: `${place}_walkthrough`, link_url: '#walkthrough', cta_page: '/' };
+        const link = LINKS[place](page);
+        const activate = async () => {
+          if (device === 'keyboard') await link.focus();
+          else await link.scrollIntoViewIfNeeded();
+          await settle(page);
+          await (device === 'touch' ? link.tap() : device === 'keyboard' ? page.keyboard.press('Enter') : link.click());
+        };
+
+        await page.goto('/?utm_source=test');
+        await expect(page.locator(FRAME)).toHaveCount(0);
+        await activate();
+
+        // The address keeps its query, the video is in view and next in line for Tab.
+        await expect(page).toHaveURL(/\/\?utm_source=test#walkthrough$/);
+        await expect(page.locator(FRAME)).toBeInViewport();
+        await expectAt(page, 'walkthrough');
+        await expect(page.locator('#walkthrough')).toBeFocused();
+        const play = page.locator('#walkthrough').getByRole('button', { name: 'Play ShortHand full walkthrough' });
+        await page.keyboard.press('Tab');
+        await expect(play).toBeFocused();
+        expect(clicks()).toEqual([sent]);
+
+        // The address already ends in #walkthrough.
+        await activate();
+        await expectAt(page, 'walkthrough');
+        await expect(page.locator('#walkthrough')).toBeFocused();
+        expect(clicks()).toEqual([sent, sent]);
+
+        // Nothing has been played or asked of YouTube's player.
+        expect(youtube).toEqual([]);
+        expect(eventsNamed(events, 'video_play')).toEqual([]);
+
+        await page.goBack();
+        await expect(page).toHaveURL(/\/\?utm_source=test$/);
+        await expect(page.locator(FRAME)).toHaveCount(0);
+        await expect(link).toBeInViewport();
+        await page.goForward();
+        await expect(page.locator(FRAME)).toBeInViewport();
+        expect(clicks()).toHaveLength(2);
+      });
+    }
+  });
+}
+
+test('the hero link sits between the store badges and the recognition lines', async ({ page }) => {
+  for (const width of [320, 390, 768, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto('/');
+    const [badge, link, recognition] = await Promise.all([page.getByRole('link', { name: 'Get it on Google Play' }), LINKS.hero(page), page.locator('#recognition')].map((l) => l.boundingBox()));
+    expect(link!.y).toBeGreaterThanOrEqual(badge!.y + badge!.height);
+    expect(link!.y + link!.height).toBeLessThanOrEqual(recognition!.y);
+    expect(link!.height).toBe(44); // one line, and big enough to tap
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  }
+});
+
+for (const width of [390, 1440]) {
+  test(`with the walkthrough open, the top bar links land on their sections at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto('/');
+    await LINKS.hero(page).click();
+    await expect(page.locator(FRAME)).toBeInViewport();
+    for (const [name, id] of [['How it works', 'story'], ['Features', 'features'], ['Pricing', 'pricing']]) {
+      if (width === 390) await page.getByRole('button', { name: 'Menu' }).click();
+      await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name }).click();
+      await expectAt(page, id);
+    }
+    await page.getByRole('link', { name: 'Try the free demo' }).first().click();
+    await expect(page.getByRole('button', { name: 'Log a note for Biscuit' })).toBeFocused();
+    await LINKS.footer(page).click();
+    await expectAt(page, 'walkthrough');
+  });
+}
+
+for (const width of [390, 1440]) {
+  test(`Back from another page returns to the walkthrough at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto('/');
+    await LINKS.hero(page).click();
+    await page.locator('footer').getByRole('link', { name: 'Press & Mentions' }).click();
+    await expect(page).toHaveURL(/\/press$/);
+    await page.goBack();
+    await expect(page).toHaveURL(/\/#walkthrough$/);
+    await expect(page.locator(FRAME)).toBeVisible();
+    await page.goBack();
+    await expect(page.locator(FRAME)).toHaveCount(0);
+    await expect(LINKS.hero(page)).toBeVisible();
+  });
+}
+
+test('opened after a top bar link, the walkthrough hides again on Back', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Pricing' }).click();
+  await expectAt(page, 'pricing');
+  await LINKS.footer(page).click();
+  await expectAt(page, 'walkthrough');
+  await page.goBack();
+  await expect(page).toHaveURL(/#pricing$/);
+  await expect(page.locator(FRAME)).toHaveCount(0);
+  await expectAt(page, 'pricing');
+  // The same address again, but asked for while the video is open: it stays.
+  await page.goForward();
+  await expectAt(page, 'walkthrough');
+  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Pricing' }).click();
+  await expectAt(page, 'pricing');
+  await expect(page.locator(FRAME)).toHaveCount(1);
+});
+
+test('a playing walkthrough keeps playing when the visitor follows another link on the page', async ({ page }) => {
+  const events = await captureEvents(page);
+  await recordYouTube(page);
+  await page.goto('/');
+  await LINKS.hero(page).click();
+  await page.locator(FRAME).getByRole('button').click();
+  const player = await page.locator(`${FRAME} iframe`).elementHandle();
+  await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Pricing' }).click();
+  await expect(page).toHaveURL(/#pricing$/);
+  await LINKS.footer(page).click();
+  await expectAt(page, 'walkthrough');
+  expect(await player!.evaluate((el) => el.isConnected)).toBe(true);
+  expect(eventsNamed(events, 'video_play')).toHaveLength(1);
+});
+
 test('/how-it-works redirects to the walkthrough', async ({ request }) => {
   const res = await request.get('/how-it-works', { maxRedirects: 0 });
   expect(res.status()).toBe(307);
