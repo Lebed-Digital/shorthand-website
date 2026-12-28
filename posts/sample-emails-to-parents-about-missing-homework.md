@@ -2,7 +2,7 @@
 title: "Missing Homework Email to Parents: 3 Copy-Paste Templates"
 subtitle: "Copy-paste email templates for a first missed assignment, a chronic pattern, or a student who has checked out."
 date: "2026-06-06"
-lastModified: "2026-09-03"
+lastModified: "2026-12-27"
 author: "Gregory Lebed"
 relatedPosts:
   - "sample-emails-to-parents-about-student-behavior"
@@ -26,9 +26,27 @@ It is 4:15 PM on a Thursday. You are sitting at your small kidney-shaped table w
 
 I have been there. In my years teaching third grade and working as a Registered Behavior Technician (RBT), I have written this exact parent email about missing assignments hundreds of times. In my early years, I either waited too long to reach out or sent emails that sounded too accusatory. Neither worked. When I used RBT principles of objective data and clear behavioral expectations, the responses changed. The parents stopped getting defensive and started helping.
 
-If you are struggling with missing work in your classroom, you do not have to guess at what works. Below are three copy-paste email templates, one for the first missed assignment, one for a chronic pattern, and one for a student who has checked out completely, along with the strategy behind when to send each one.
+If you are struggling with missing work in your classroom, you do not have to guess at what works. Below is a quick version you can copy right now, then three full copy-paste email templates, one for the first missed assignment, one for a chronic pattern, and one for a student who has checked out completely, along with the strategy behind when to send each one. I also had a fractions joke for you, but I only turned in half of it. Please do not email my mom.
 
 RESOURCEOFFERMARKER
+
+### Missing assignments email to parents
+
+Short on time? Use this quick version when a third assignment goes missing, or as a short follow-up to an earlier email. If you need to explain the grade or your late work policy, use one of the [three full templates](#3-copy-paste-templates-for-missing-homework) further down.
+
+Subject: Missing assignments for [Student], due Friday
+
+> Hi [Family],
+>
+> I'm still missing three assignments from [Student]: the fractions page, the reading log, and the map.
+>
+> I can send new copies home on Monday. Please have [Student] return all three by Friday, or let me know if you need more time. I'll check back that Friday afternoon.
+>
+> Thanks for your help!
+>
+> [Your Name]
+
+Before you send it, swap in your own assignments and days, including the day in the subject line. Leave a few school days between the new copies and the due date, and make it a deadline you will really use.
 
 ### The Mistake of the First Offense: When to Email
 
