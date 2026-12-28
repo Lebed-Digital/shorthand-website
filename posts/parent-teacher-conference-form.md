@@ -2,6 +2,7 @@
 title: "Free Parent Teacher Conference Form (Printable Notes Sheet)"
 subtitle: "One page per student: what to fill in before, what to write down during, and what to do after."
 date: "2026-09-28"
+lastModified: "2026-12-27"
 author: "Gregory Lebed"
 excerpt: "Download a free parent teacher conference form, then see what to write before, during, and after each conference."
 relatedPosts:
@@ -25,13 +26,23 @@ You might have 15 minutes with one family, a few minutes before the next one arr
 
 I remember how nervous I was for my first parent-teacher conferences during my first year. I didn't have any student work samples ready to show parents, and by the end of the night, I was even forgetting some of my students' names.
 
-That is one reason I like having one simple parent teacher conference form for each student. Fill in the top sections before the meeting, use the bottom sections for your parent teacher conference notes during the conversation, then take one minute afterward to mark the follow-up. This one is free, printable, and does not require a sign-up.
+That is one reason I like having one simple parent teacher conference form for each student. Fill in the top sections before the meeting, use the bottom sections for your parent teacher conference notes during the conversation, then take one minute afterward to mark the follow-up. This one is free, printable, and does not require a sign-up. By the third conference, it may also be the only one of us still in good form.
 
 RESOURCEOFFERMARKER
 
 ![Free printable parent teacher conference form with sections for student strengths, academic concerns, behavior concerns, parent questions, and an action plan](/blog-illustrations/parent-teacher-conference-form-screenshot.webp)
 
 Dreading one conference in particular? There is a [practice prompt for ChatGPT's voice mode](#practice-prompt) further down this page.
+
+## Spring conference example: what to write on the form
+
+At a spring conference, you may already have a fall plan to check. Pull out that sheet, then write three short things on a new one. This example is fictional, not a real student or family.
+
+- **Fall plan** (goes in Academic Concerns): "Read together 10 minutes on school nights."
+- **Spring check** (goes in Parent Questions & Input): "Family recorded reading on 14 of the last 20 school nights. Parent says shorter books get finished and longer ones are hard to fit in before bed."
+- **Next step** (goes in Action Plan): "Teacher sends home two shorter books Monday and checks back Friday."
+
+The parent's comment explains the next step. The reading routine is working on most nights, so the plan stays and only the books change. If you do not have a fall plan, skip that line and start with what you are seeing now.
 
 ## What's on this parent teacher conference form
 
