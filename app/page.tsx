@@ -203,7 +203,7 @@ export default function Home() {
           </section>
           <footer>
             <a href="#top" className={styles.brand}><Image src="/branding/shorthand/sh-teachers-icon.png" width={36} height={36} alt="" />ShortHand</a>
-            <div className={styles.footLinks}><Link href="/tools">Free tools</Link><Link href="/blog">Blog</Link><Link href="/for-schools">For schools</Link><Link href="/support">Support</Link><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link></div>
+            <div className={styles.footLinks}><Link href="/tools">Free tools</Link><Link href="/resources">Resources</Link><Link href="/blog">Blog</Link><Link href="/for-schools">For schools</Link><Link href="/press">Press &amp; Mentions</Link><Link href="/support">Support</Link><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link></div>
             <small>All students shown are fictional. © 2026 Lebed Digital LLC</small>
           </footer>
         </div>

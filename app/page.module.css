@@ -213,10 +213,10 @@ header .btn{min-height:46px;font-size:16px;border-radius:12px;padding:9px 18px;g
 .end h2{max-width:660px}
 :where(.page) footer{display:flex;flex-wrap:wrap;align-items:center;gap:12px 30px;margin-top:42px;border-top:1px solid #ffffff88;padding-top:20px;font-size:16px}
 footer .brand{font-size:25px;gap:9px}
-.footLinks{display:flex;flex-wrap:wrap;gap:4px 22px;font-weight:600}
+.footLinks{display:flex;flex-wrap:wrap;gap:4px 20px;font-weight:600}
 .footLinks a{text-decoration:none;padding:6px 0}
 .footLinks a:hover{text-decoration:underline}
-:where(.page) footer small{font-size:14px;margin-left:auto}
+:where(.page) footer small{font-size:14px;flex-basis:100%}
 
 /* The pencil and plane move in Pencil.tsx. Everything ends within five seconds. */
 @media(prefers-reduced-motion:no-preference){
@@ -269,10 +269,9 @@ footer .brand{font-size:25px;gap:9px}
  .examples,.features,.questions{padding-block:56px}
  .examples{gap:50px}
  .end h2{max-width:58%}
- :where(.page) footer small{margin-left:0;flex-basis:100%}
 }
-/* Below this the six links, the name and the button no longer fit side by side. */
-@media(max-width:940px){
+/* Below this the eight links, the name and the button no longer fit side by side. */
+@media(max-width:1220px){
  .menu{display:flex;align-items:center;justify-content:center;width:44px;height:44px}
  .menu .icon{width:29px;height:29px}
  header>.wrap{gap:8px}
