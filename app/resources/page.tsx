@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import BlogNav from '../../components/BlogNav';
 import AfterDownload from '../../components/AfterDownload';
 import styles from './resources.module.css';
 
@@ -217,23 +218,10 @@ const resources = [
 export default function ResourcesPage() {
   return (
     <div style={{ minHeight: '100vh', background: 'var(--bg)' }}>
-
-      <div style={{ background: 'var(--surface)', borderBottom: '1px solid var(--border)', padding: '6px 20px' }}>
-        <Link href="/" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, textDecoration: 'none', fontFamily: 'var(--font-fredoka, sans-serif)', fontWeight: 700, fontSize: 22, letterSpacing: '0.02em' }}>
-          <span style={{ color: 'var(--text-dim)', fontSize: 14, fontFamily: 'sans-serif', fontWeight: 400 }}>←</span>
-          {['S','h','o','r','t','H','a','n','d'].map((letter, i) => (
-            <span key={i} style={{ color: ['#E5484D','#0E9A60','#C27A00','#3B82F6','#A855F7','#E5484D','#0E9A60','#C27A00','#3B82F6'][i] }}>{letter}</span>
-          ))}
-        </Link>
-      </div>
+      <BlogNav showLibraryCta={false} />
 
       <div style={{ background: 'var(--hero-bg)', padding: '48px 24px 40px' }}>
         <div style={{ maxWidth: 560, margin: '0 auto', textAlign: 'center' }}>
-          <Link href="/" style={{ display: 'inline-flex', alignItems: 'center', marginBottom: 24, textDecoration: 'none', fontFamily: 'var(--font-fredoka, sans-serif)', fontWeight: 700, fontSize: 48, letterSpacing: '0.02em' }}>
-            {['S','h','o','r','t','H','a','n','d'].map((letter, i) => (
-              <span key={i} style={{ color: ['#E5484D','#0E9A60','#C27A00','#3B82F6','#A855F7','#E5484D','#0E9A60','#C27A00','#3B82F6'][i] }}>{letter}</span>
-            ))}
-          </Link>
           <h1 style={{ fontSize: 28, fontWeight: 600, color: 'var(--text)', margin: '0 0 10px', letterSpacing: '-0.01em', lineHeight: 1.3 }}>
             Free Teacher Resources
           </h1>
