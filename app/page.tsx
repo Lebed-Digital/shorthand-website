@@ -9,6 +9,7 @@ import HomeHeader from './HomeHeader';
 import HomeSymbols from './HomeSymbols';
 import Pencil from './Pencil';
 import QuickNoteHome from './QuickNoteHome';
+import WalkthroughLink from './WalkthroughLink';
 import WalkthroughVideo from './WalkthroughVideo';
 import styles from './page.module.css';
 
@@ -89,6 +90,10 @@ export default function Home() {
                 <TrackedLink href={PLAY_STORE_URL} label="google_play_badge" className={styles.play}><Image src="/badges/google-play-badge.png" alt="Get it on Google Play" width={162} height={63} /></TrackedLink>
               </div>
             </div>
+            <WalkthroughLink label="hero_walkthrough" className={`${styles.textBtn} ${styles.watch}`}>
+              <svg className={styles.icon} viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m10 8 6 4-6 4Z" fill="currentColor" /></svg>
+              Watch the full walkthrough (6&nbsp;min)
+            </WalkthroughLink>
             <ul className={styles.recognition} id="recognition">
               <li>Featured in <a href={TECH_LEARNING_URL} target="_blank" rel="noopener noreferrer"><b>Tech &amp; Learning’s Edtech Show &amp; Tell</b></a></li>
               <li>Rated <b>Privacy Gold</b>{' '}by the <a {...honorlyLink}>Honorly K-12 AI Index</a></li>
@@ -203,7 +208,7 @@ export default function Home() {
           </section>
           <footer>
             <a href="#top" className={styles.brand}><Image src="/branding/shorthand/sh-teachers-icon.png" width={36} height={36} alt="" />ShortHand</a>
-            <div className={styles.footLinks}><Link href="/tools">Free tools</Link><Link href="/resources">Resources</Link><Link href="/blog">Blog</Link><Link href="/for-schools">For schools</Link><Link href="/press">Press &amp; Mentions</Link><Link href="/support">Support</Link><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link></div>
+            <div className={styles.footLinks}><WalkthroughLink label="footer_walkthrough">Walkthrough</WalkthroughLink><Link href="/tools">Free tools</Link><Link href="/resources">Resources</Link><Link href="/blog">Blog</Link><Link href="/for-schools">For schools</Link><Link href="/press">Press &amp; Mentions</Link><Link href="/support">Support</Link><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link></div>
             <small>All students shown are fictional. © 2026 Lebed Digital LLC</small>
           </footer>
         </div>

@@ -61,6 +61,7 @@ header .btn{min-height:46px;font-size:16px;border-radius:12px;padding:9px 18px;g
 .try .btn{margin-right:3px}
 .try .fine{text-wrap:balance}
 .fine{font-size:15px;color:#495466;font-weight:500}
+.watch{width:fit-content;font-size:15px;margin:10px 0 -10px}
 .recognition{margin-top:22px;font-size:16px;line-height:1.45;color:var(--body)}
 .recognition li+li{margin-top:2px}
 .recognition b{color:var(--ink);font-weight:650}
@@ -83,7 +84,9 @@ header .btn{min-height:46px;font-size:16px;border-radius:12px;padding:9px 18px;g
 .demo :is(h2,h3){font-family:inherit;text-wrap:wrap}
 .demo>div{--slate-400:#576779;margin-bottom:0}
 
-/* Only for visitors who followed a link to the walkthrough (WalkthroughVideo.tsx) */
+/* Only for visitors who followed a link to the walkthrough (WalkthroughVideo.tsx).
+   The section itself takes focus then, so the next Tab is the play button. */
+:where(.page) section:focus{outline:none}
 .walkthrough{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px 45px;align-items:center;padding-block:56px}
 .walkthrough p{margin-top:20px;color:var(--body);font-size:20px}
 
