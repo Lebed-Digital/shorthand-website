@@ -128,6 +128,7 @@ Across those 8 SERPs, the pattern in where we rank organically:
 
 - **Primary:** `/blog/sample-emails-to-parents-about-student-behavior` (2,375 imp, pos 6.7, 58 clicks — site's #1 page)
 - **Supporting:** `how-to-write-behavior-emails-to-parents` (how-to intent), `how-to-email-parents-about-bad-behavior`, `positive-behavior-email-to-parents-template`, `sample-emails-to-parents-about-missing-homework`, `how-to-email-parents-about-academic-concerns`, `email-to-parents-about-fight-at-school`, `parent-email-after-difficult-phone-call`, `free-parent-email-templates-for-teachers`
+- **2026-12-27, missing homework:** PR #229 (`6b77b61`) added a quick message under the heading "Missing assignments email to parents" to `sample-emails-to-parents-about-missing-homework`, above the advice. Title, slug, date and the three numbered templates are unchanged. **Copy counts:** in `blog_example_copied`, `example_number` for this post means something new from this release on. The quick message is 1 and Templates 1 to 3 are 2 to 4. Before it, Templates 1 to 3 were 1 to 3. Do not add the two periods together by number.
 - **Primary owns:** sample emails to parents about behavior, email to parent about student behavior, how to write an email to a parent about their child's behavior
 - **Avoid:** none critical; the samples/how-to split is intentional and working
 - **Cannibalization:** none observed
@@ -208,6 +209,7 @@ Across those 8 SERPs, the pattern in where we rank organically:
 - **Avoid:** "checklist" in form-page headings, comment lists or scripts on the form page, IEP meeting notes phrasing (owned by `iep-meeting-notes-template`), sign-up/scheduling sheets (nobody owns these, don't chase them).
 - **Why the form page exists:** OpenSEO (US, 2026-09-28) shows "parent teacher conference form" at ~1,600/mo peaking at ~6,600 in October (that figure groups close variants together), "template" at 880, and "notes" at 170, all KD 0. GSC showed zero site impressions for any form/notes/template query before this page. The SERP mixes marketplaces (Canva, TpT, Pinterest, Etsy) with teacher blogs offering free forms, with an image pack at #1.
 - **The same PDF sits on three pages on purpose** (`conference-form-post`, `conference-prep-post`, `conference-comments-post`), so page vs asset can be compared. Do not rename those source ids.
+- **2026-12-27:** PR #229 (`6b77b61`) added "Spring conference example: what to write on the form" to the form page: a fictional fall plan, spring check and next step. Title, slug, date, PDF and query ownership are unchanged. Next read is spring conference season (March to April 2027).
 
 
 ## 13. Parent communication log (added 2026-11-15)
