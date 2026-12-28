@@ -1,228 +1,352 @@
-.page{background:#f8f7f2;color:#172d29;font-family:var(--font-body),system-ui,sans-serif;line-height:1.5;padding-top:100px}
-.page a{color:inherit;text-decoration:none}
-.page a:focus-visible{outline:3px solid #ba582f;outline-offset:6px}
-.page em{font-family:Georgia,serif;font-weight:400;color:#476d56;letter-spacing:-.01em}
-.page section[id]{scroll-margin-top:110px}
+/* The homepage ("Little notes. Big picture.", 2026-12-28).
+   Plain element rules are written as `:where(.page) h2`: they stay on this
+   page and keep the low weight of a bare `h2`, so any class still wins. That
+   also lets the shared Quick Grid keep its own styles. */
+.page{--ink:#182335;--blue:#224fe0;--paper:#fff9ea;--sun:#ffcd38;--rule:2px solid var(--ink);--body:#344052;--quiet:#535f74}
+:global(html):has(.page){scroll-padding-top:20px;-webkit-text-size-adjust:100%}
+.page{background:var(--paper);color:var(--ink);font:18px/1.5 "Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+/* Undo what app/globals.css sets on these elements for the other pages. */
+:where(.page) section,:where(.page) nav,:where(.page) footer{position:static;z-index:auto;padding:0;border:0;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;text-align:left}
+:where(.page) svg{display:block;overflow:visible;flex:none}
+:where(.page) img{display:block;height:auto;max-width:100%}
+:where(.page) ul,:where(.page) ol{list-style:none}
+:where(.page) fieldset{border:0;min-width:0}
+:where(.page) [hidden]{display:none!important}
+.symbols{position:absolute;width:0;height:0;overflow:hidden}
+.icon{width:1.28em;height:1.28em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+:where(.page) button,:where(.page) textarea,:where(.page) input{color:inherit;font:inherit}
+:where(.page) a,:where(.page) button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+:where(.page) button,:where(.page) summary{cursor:pointer}
+:where(.page) button{background:none;border:0}
+:where(.page) a{color:inherit;text-underline-offset:.2em}
+:where(.page) :focus-visible{outline:3px solid #aa3489;outline-offset:4px}
+.end :focus-visible,.btn:focus-visible{outline:3px solid var(--sun);box-shadow:0 0 0 7px var(--ink)}
+:where(.page) h1,:where(.page) h2,:where(.page) h3,.brand,.price{font-family:Arial,sans-serif;font-weight:700;letter-spacing:-.058em;line-height:1.04}
+:where(.page) h2{font-size:clamp(40px,4vw,58px);text-wrap:balance}
+:where(.page) h3{font-size:26px;letter-spacing:-.04em}
+.wrap,.narrow{width:min(1200px,89%);margin-inline:auto}
+.row,.brand,.btn,.textBtn,:where(.page) nav,.noteHead,:where(.page) summary{display:flex;align-items:center}
+.between,:where(.page) summary{justify-content:space-between}
+.brand{font-size:32px;gap:11px;letter-spacing:-.063em;white-space:nowrap;text-decoration:none}
+.brand img{border-radius:10px}
+.skip{position:fixed;top:8px;left:8px;background:#fff;padding:10px;z-index:9;transform:translateY(-160%)}
+.skip:focus{transform:none}
 
-/* Fixed nav; overrides the legacy global nav treatment. */
-.page .nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:24px 40px;font-size:14px;background:#f8f7f2;color:#172d29;border-bottom:1px solid #d9dfd3;box-sizing:border-box;box-shadow:0 3px 18px #172d2908;backdrop-filter:none}
-.page .nav a:hover{color:#476d56}
-.logo{font-size:23px;font-weight:700;letter-spacing:-.03em;display:flex;align-items:center;gap:12px}
-.links{display:flex;gap:32px}
-.navRight{display:flex;align-items:center;gap:16px}
-.menuButton{display:none;align-items:center;justify-content:center;width:40px;height:40px;padding:0;background:none;border:1px solid #d9dfd3;border-radius:10px;color:#172d29;cursor:pointer}
-.menuButton:focus-visible{outline:3px solid #ba582f;outline-offset:3px}
-.mobileMenu{position:absolute;top:100%;left:0;right:0;display:flex;flex-direction:column;background:#f8f7f2;border-bottom:1px solid #d9dfd3;box-shadow:0 12px 24px #172d2914;padding:8px 20px 12px}
-.mobileMenu a{padding:14px 0;font-size:16px;border-bottom:1px solid #d9dfd3}
-.mobileMenu a:last-child{border-bottom:none}
+/* header */
+:where(.page) header{position:relative;z-index:3}
+header>.wrap{height:92px}
+:where(.page) nav{gap:clamp(20px,2.6vw,42px);font-size:16px;font-weight:650}
+:where(.page) nav a{text-decoration:none;white-space:nowrap}
+:where(.page) nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.menu{display:none}
+.btn{justify-content:center;gap:14px;min-height:59px;background:var(--blue);color:#fff;font-weight:700;font-size:19px;line-height:1.2;text-decoration:none;border-radius:14px;border:var(--rule);box-shadow:3px 4px 0 var(--ink);padding:12px 23px;transition:transform .14s,box-shadow .14s}
+header .btn{min-height:46px;font-size:16px;border-radius:12px;padding:9px 18px;gap:10px;box-shadow:2px 3px var(--ink);white-space:nowrap}
+.btn:hover{transform:translate(-1px,-2px);box-shadow:4px 6px var(--ink)}
+.btn:active{transform:translate(2px,3px);box-shadow:none}
+.textBtn{font-weight:650;font-size:16px;gap:7px;min-height:44px;color:var(--blue)}
+.textBtn:hover{text-decoration:underline;text-underline-offset:4px}
 
-.eyebrow{font-size:11px;font-weight:700;letter-spacing:2px;display:inline-flex;gap:10px;align-items:center}
-.eyebrow>span{width:7px;height:7px;border-radius:50%;background:#be613e}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 456px;gap:0 5%;align-items:center;padding:14px 0 56px}
+.intro{position:relative;isolation:isolate}
+:where(.page) h1{font-size:clamp(66px,7.22vw,105px);line-height:.98;letter-spacing:-.064em;}
+/* The headline is thickened with a stroke. Windows draws ghost lines inside smaller letters, so only the big headline keeps it. */
+@media(min-width:1121px){:where(.page) h1{-webkit-text-stroke:.029em}}
+.big{color:var(--blue);position:relative;display:inline-block}
+.swoop{position:absolute;width:93%;height:.24em;left:4%;bottom:-.16em;z-index:-1}
+.burst{position:absolute;width:.56em;height:.65em;right:-.6em;top:-.1em}
+.intro p{font-size:clamp(20px,1.58vw,23px);line-height:1.43;letter-spacing:-.022em;color:var(--body);max-width:495px;margin:34px 0 28px}
+/* The badges set the first column's width and the button fills it. Its 3px shadow is part of what you see, so it stays inside too. */
+.try{display:grid;grid-template-columns:minmax(0,max-content) minmax(0,1fr);gap:20px 18px;align-items:center}
+.try .btn{margin-right:3px}
+.try .fine{text-wrap:balance}
+.fine{font-size:15px;color:#495466;font-weight:500}
+.recognition{margin-top:22px;font-size:16px;line-height:1.45;color:var(--body)}
+.recognition li+li{margin-top:2px}
+.recognition b{color:var(--ink);font-weight:650}
+.badges{--h:44px;display:flex;flex-wrap:wrap;gap:12px;grid-column:1}
+.badges a{display:flex;border-radius:7px}
+.badges img{width:auto;height:var(--h);max-width:none}
+/* The Play picture has clear space built in. Sized and pulled in so both badges look the same height. */
+.badges .play img{height:calc(var(--h)*250/168);margin:calc(var(--h)*-41/168)}
+.pencil{display:block;border-radius:18px}
+.pencil svg{width:100%;height:auto}
+.pencil:disabled{cursor:default}
+.scene{width:92%;max-width:480px;margin:18px 0 0}
+.mini{display:none}
 
-/* Primary CTA: brand orange with dark text, so it is the loudest thing on the page. */
-.page .button{display:inline-flex;justify-content:space-between;gap:28px;align-items:center;padding:17px 26px;background:#f28c52;color:#172d29;border-radius:10px;font-weight:700;box-shadow:0 8px 24px #e0702f40;transition:background .2s,transform .2s}
-.page .button:hover{background:#ec7a3a;transform:translateY(-1px)}
+/* The real component sits on a taped-up page. Only its surroundings are styled. */
+.demo{position:relative;isolation:isolate;background:#fffef9;border:2.5px solid var(--ink);border-radius:26px;padding:20px 24px 14px;min-height:700px;
+  --text:var(--ink);--text-dim:#495466;--accent:#b93f1d;--accent-dim:#ffe9dc;--accent-border:#b93f1d66;--quick-grid-on-accent:#102d27}
+.demo::before{content:"";position:absolute;z-index:-2;inset:4px -8px -5px 8px;background:#ffda61;border:var(--rule);border-radius:26px;transform:rotate(3deg)}
+.demo::after{content:"";position:absolute;z-index:-1;inset:0;background:inherit;border-radius:23px;box-shadow:7px 8px 0 var(--ink)}
+.demo :is(h2,h3){font-family:inherit;text-wrap:wrap}
+.demo>div{--slate-400:#576779;margin-bottom:0}
 
-/* Hero: headline left, live demo right. Badges sit under the copy on desktop, after the demo on phones. */
-.hero{max-width:1240px;margin:auto;padding:70px 40px 40px;display:grid;grid-template-columns:1.1fr 1fr;grid-template-areas:"copy demo" "badges demo" "press demo";column-gap:64px;align-items:start}
-.heroCopy{grid-area:copy;padding-top:30px}
-.heroDemo{grid-area:demo}
-.badges{grid-area:badges;display:flex;gap:14px;align-items:center;margin-top:28px}
-.badges img{display:block;height:44px;width:auto}
-.press{grid-area:press;scroll-margin-top:110px;margin:18px 0 0;font-size:13px;font-weight:400;color:#4d5f58}
-.press b{font-weight:600}
-.page .press a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
-.hero h1{font-size:clamp(42px,5.2vw,72px);line-height:1.05;letter-spacing:-.04em;font-weight:600;margin:24px 0}
-.heroCopy>p{max-width:520px;font-size:18px;color:#58645e}
-.actions{display:flex;align-items:center;gap:28px;margin:30px 0 18px;font-size:15px;font-weight:600}
-.checks{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13px;color:#58645e}
-.checks li::before{content:"✓";color:#476d56;font-weight:700;margin-right:6px}
+/* Only for visitors who followed a link to the walkthrough (WalkthroughVideo.tsx) */
+.walkthrough{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px 45px;align-items:center;padding-block:56px}
+.walkthrough p{margin-top:20px;color:var(--body);font-size:20px}
 
-/* Keep the shared demo readable on the light background. */
-.demo{--text:#172d29;--text-dim:#58645e;--quick-grid-on-accent:#102d27;--accent:#a74415}
-.demo>div{--slate-400:#576779}
+/* one week */
+.story{background:#dae9ff;border-block:var(--rule);padding:70px 0 84px}
+.storyTop{display:grid;grid-template-columns:37% 61%;justify-content:space-between;align-items:center;margin-bottom:34px}
+.story h2+p{margin-top:20px;max-width:450px;color:var(--body);font-size:20px}
+.kids{width:100%}
+.sheet{position:relative;padding:30px 36px 28px;background:#fffef9;border:var(--rule);border-radius:8px;box-shadow:6px 7px var(--ink)}
+.tape{position:absolute;background:repeating-linear-gradient(45deg,#ffda5ae6 0 9px,#f9be34d9 9px 12px);height:35px;width:139px;top:-18px;left:calc(50% - 69px);transform:rotate(-4deg);clip-path:polygon(0 0,100% 0,98% 20%,100% 40%,98% 60%,100% 80%,98% 100%,0 100%,2% 75%,0 55%,2% 40%,0 25%,2% 10%)}
+.noteHead{gap:6px 20px;padding-bottom:10px;border-bottom:var(--rule)}
+.noteHead h3{display:flex;gap:11px;align-items:center}
+.noteHead h3 .icon{color:var(--blue)}
+.today{margin-left:auto;font-size:16px;color:var(--quiet)}
+.panes{display:grid;grid-template-columns:43% 51%;justify-content:space-between;margin-top:22px}
+.range{display:flex;border:var(--rule);border-radius:13px;background:#fff;margin-top:32px;position:relative}
+.range legend{position:absolute;top:-34px;left:0;font-weight:700;font-size:17px}
+.range label{flex:1;position:relative}
+.range label+label{border-left:var(--rule)}
+.range input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.range span{display:grid;place-items:center;min-height:46px;font-weight:650;font-size:17px}
+.range label:first-of-type span{border-radius:10px 0 0 10px}
+.range label:last-of-type span{border-radius:0 10px 10px 0}
+.range input:hover+span{background:#eaf1ff}
+.range input:checked+span{background:var(--blue);color:#fff}
+.range input:focus-visible+span{outline:3px solid #aa3489;outline-offset:4px}
+/* High contrast mode replaces the blue, so the chosen dates get the system's own selected colors. */
+@media(forced-colors:active){.range input:checked+span{forced-color-adjust:none;background:Highlight;color:HighlightText}}
+.count{font-weight:650;font-size:16px;margin:12px 0 8px}
+.notes{display:grid;gap:8px}
+.notes li{display:flex;gap:14px;align-items:flex-start;padding:10px 14px 11px;border:1.7px dashed #9aa5b6;border-radius:12px;color:#566176;transition:background .2s}
+.notes li svg{width:44px;height:44px;margin-top:3px;opacity:.5}
+.notes div{flex:1;min-width:0}
+.notes b{font-size:17px;letter-spacing:-.02em;margin-right:10px}
+.notes em{font-style:normal;font-size:14px;font-weight:600}
+.notes p{line-height:1.4;font-size:17px}
+.notes .in{background:#ffeeb0;border:1.7px solid #d9a514;color:var(--ink)}
+.notes .in svg{opacity:1}
+.notes .in em{color:#684b00}
+.from{flex-wrap:wrap;gap:2px 14px;min-height:27px}
+.from label{font-weight:700;font-size:17px}
+.from span{font-size:15px;color:var(--quiet)}
+/* QuickNoteHome.tsx sets the exact height. These are close to it, so the page barely moves when it does. */
+:where(.page) textarea{display:block;resize:none;overflow:hidden;margin:12px 0 0;width:100%;min-height:200px;height:378px;font:19px/1.65 Georgia,serif;padding:0 4px;border:0;border-radius:0;background:repeating-linear-gradient(transparent 0 calc(1.65em - 1px),#dbe2ee calc(1.65em - 1px) 1.65em)}
+.ruler{position:absolute;visibility:hidden;height:0;min-height:0;margin:0}
+.say{margin:12px 0;font-size:16px;line-height:1.4;color:var(--quiet);min-height:calc(2.8em + 8px);display:flex;align-items:center}
+.say.ask{color:var(--ink);font-weight:600;background:#ffeeb0;border-left:5px solid #d9a514;padding:4px 12px}
+.acts{gap:8px 22px;flex-wrap:wrap;min-height:50px}
+.acts .btn{min-height:50px;font-size:17px;padding:9px 18px;border-radius:12px}
+.letter small{display:block;font-size:14px;color:var(--quiet);margin-top:14px}
 
-.features{max-width:1200px;margin:auto;padding:110px 40px}
-.sectionIntro h2,.walkthrough h2,.closing h2,.faq h2{font-size:clamp(36px,4vw,56px);font-weight:600;letter-spacing:-.035em;line-height:1.12;margin:22px 0 40px}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.cards article{background:#edece5;border-radius:18px;padding:35px 35px 0;overflow:hidden}
-.cards article:nth-child(2){background:#f0e3d9}
-.number{font-size:10px;letter-spacing:1.5px;font-weight:700}
-.cards h3{font-size:32px;line-height:1.15;font-weight:600;letter-spacing:-.03em;margin:22px 0 16px}
-.cards p{font-size:15px;color:#58645e;max-width:370px}
-.cards a{display:inline-block;font-weight:700;font-size:13px;margin:20px 0 30px}
-.allFeatures{margin-top:56px}
-.allFeatures ul{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
-.allFeatures a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;border-radius:14px;background:#edece5;font-weight:600;font-size:15px;text-decoration:none;color:inherit;transition:background .2s}
-.allFeatures a:hover{background:#e3e2d8}
-.allFeatures a span{font-size:13px;opacity:.6}
-.cardImage{height:280px;overflow:hidden;border-radius:12px 12px 0 0;background:white;padding:8px}
-.cardImage img{width:100%;height:auto;border-radius:8px}
+/* Ethan and Maya */
+.examples{padding-block:72px;display:grid;gap:62px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) 500px;gap:0 7%;align-items:center}
+.pair.flip{grid-template-columns:440px minmax(0,1fr)}
+.pair h2{font-size:clamp(38px,3.7vw,53px)}
+.pair img{width:100%;border-radius:18px;border:var(--rule);box-shadow:5px 6px var(--ink)}
+.pair figcaption{margin:0 0 9px 4px;font-size:16px;font-weight:600;line-height:1.35;color:var(--body)}
+.pair ol{margin-top:22px;display:grid;gap:10px}
+.pair li{padding-left:18px;border-left:5px solid #ff886f}
+.pair li:nth-child(2){border-color:var(--sun)}
+.pair li:nth-child(3){border-color:#54c392}
+.pair b{display:block}
+.pair :is(li,p){color:var(--body)}
+.pair li b{color:var(--ink)}
+.pair p{margin-top:20px;max-width:31em}
+.array{width:168px;margin-top:24px}
 
-.walkthrough{max-width:1200px;margin:auto;padding:0 40px 100px;display:grid;grid-template-columns:1fr 1.2fr;align-items:center;gap:45px}
-.walkthrough p{color:#58645e}
+/* Gregory on the left, Dana on the right, each on their own color */
+.people{border-block:var(--rule);background:var(--sun);overflow:clip}
+.people .narrow{display:grid;grid-template-columns:38% 62%}
+.creator,.dana{display:flex;align-items:center;gap:22px;padding:22px 0}
+.creator{padding-right:36px}
+.creator img{width:112px;height:112px;flex:none;border-radius:50%;border:var(--rule)}
+.creator p{font-size:20px;line-height:1.35;letter-spacing:-.015em}
+.creator a{white-space:nowrap}
+.dana{position:relative;isolation:isolate;padding-left:40px}
+.dana::before{content:"";position:absolute;z-index:-1;inset:0 -50vw 0 0;background:#fffef9;border-left:var(--rule)}
+.dana img{width:88px;height:88px;flex:none;border-radius:50%;border:var(--rule)}
+.dana blockquote{font:20px/1.45 Georgia,serif;text-wrap:pretty}
+.dana figcaption{margin-top:6px;font-size:16px;color:var(--body)}
+.dana figcaption b{color:var(--ink)}
 
-.faq{max-width:760px;margin:auto;padding:0 40px 100px}
-.faq details{border-bottom:1px solid #d9dfd3;padding:20px 0}
-.faq summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:#be613e;font-size:22px;line-height:1}
-.faq details[open] summary::after{content:"−"}
-.faq details p{margin:12px 0 0;color:#58645e;font-size:15px;line-height:1.7}
-.faq details p a{color:#a74415;text-decoration:underline}
+/* directory */
+.features{padding-block:72px;display:grid;grid-template-columns:27% 66%;justify-content:space-between}
+.features h2{font-size:clamp(36px,3.3vw,47px)}
+.apple{width:190px;height:155px;margin-top:34px}
+.features ul{display:grid;grid-template-columns:1fr 1fr;gap:12px 38px}
+/* One link fills the whole entry, from its colored rule to the space under the text. */
+.features li a{display:block;height:100%;border-top:4px solid #e5463a;padding:9px 0 13px;text-decoration:none;transition:background .15s,box-shadow .15s}
+.features li:nth-child(4n+2) a{border-color:var(--blue)}
+.features li:nth-child(4n+3) a{border-color:#f2b600}
+.features li:nth-child(4n) a{border-color:#1f9d6b}
+.features li b{font-size:20px;letter-spacing:-.025em;line-height:1.3}
+.features li b::after{content:"→";display:inline-block;margin-left:7px;color:var(--blue);transition:transform .15s}
+.features i{font-style:normal;font-size:14px;font-weight:700;color:var(--blue);margin-left:5px}
+.features li span{display:block;font-size:17px;line-height:1.4;color:var(--body);margin-top:2px}
+.features li a:is(:hover,:focus-visible,:active){background:#fff;box-shadow:0 0 0 7px #fff}
+.features li a:is(:hover,:focus-visible) b{text-decoration:underline;text-decoration-thickness:2px}
+.features li a:is(:hover,:focus-visible) b::after{transform:translateX(4px)}
+.features li a:focus-visible{outline-offset:4px;border-radius:2px;position:relative;z-index:1}
 
-.closing{text-align:center;background:#e5e9db;padding:90px 24px}
-.closing h2{font-size:clamp(42px,5vw,70px);margin-bottom:30px}
-.closing p{font-size:13px;color:#58645e;margin-top:24px}
+/* plans and privacy */
+.split{display:grid;grid-template-columns:repeat(3,1fr);margin-top:30px;border:var(--rule);background:#fff;border-radius:21px;overflow:hidden;box-shadow:5px 6px var(--ink)}
+.plan{padding:28px 30px}
+.plan+.plan{border-left:var(--rule);background:#e5f4e7}
+.plan.privacy{background:#dae9ff}
+.price{font-size:50px;margin:12px 0}
+.price small{font:600 17px "Segoe UI",Arial,sans-serif;letter-spacing:-.02em}
+.plan p{color:var(--body);font-size:17px;line-height:1.45}
+.privacy p{margin-top:12px}
+.privacy a{margin-right:16px;font-weight:650}
+.more{margin-top:22px;font-weight:650}
 
-/* Nav demo button: smaller sibling of .button, always visible (phones too). */
-.page .nav .navCta{display:inline-flex;align-items:center;padding:10px 18px;border-radius:10px;background:linear-gradient(135deg,#f8a874,#ee7a3c);color:#172d29;font-weight:700;font-size:14px;white-space:nowrap;box-shadow:inset 0 1px 0 #ffffff80,0 6px 16px #e0702f40;transition:background .2s,transform .2s}
-.page .nav .navCta:hover{color:#172d29;background:linear-gradient(135deg,#f7a06a,#e86f2f);transform:translateY(-1px)}
+/* questions */
+.questions{display:grid;grid-template-columns:36% 58%;justify-content:space-between;padding-block:72px}
+:where(.page) details{border-bottom:1.5px solid var(--ink)}
+:where(.page) summary{padding:17px 0;font-weight:700;letter-spacing:-.03em;font-size:20px;line-height:1.3;list-style:none;gap:20px}
+:where(.page) summary::-webkit-details-marker{display:none}
+:where(.page) summary::after{content:"+";font:28px/1 Arial;color:var(--blue)}
+:where(.page) details[open] summary::after{content:"−"}
+:where(.page) details p{padding:0 27px 20px 0;font-size:17px;color:var(--body)}
 
-/* Teacher quote + creator, then pricing + privacy: two compact two-card rows. */
-.duo{max-width:1200px;margin:auto;padding:0 40px 32px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.duo+.duo{padding-bottom:100px}
-.duo h2{font-size:28px;line-height:1.2;font-weight:600;letter-spacing:-.03em;margin:14px 0 12px}
-.duo p,.duo li span{font-size:15px;color:#58645e;font-weight:400}
-.duo a{display:inline-block;font-weight:700;font-size:13px;color:#a74415;margin-top:18px}
-.quoteCard,.creatorCard,.infoCard{border-radius:18px;padding:32px 35px;margin:0;border:1px solid #ffffffb3;box-shadow:0 1px 0 #fff inset,0 20px 50px -30px #172d2940}
-.quoteCard{background:#f7ece3;display:flex;flex-direction:column}
-.quoteCard blockquote{margin:18px 0 22px;font-family:Georgia,serif;font-style:italic;font-size:22px;line-height:1.5;color:#172d29}
-.quoteCard figcaption{margin-top:auto;display:flex;align-items:center;gap:14px;font-size:14px;color:#58645e}
-.quoteCard figcaption img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid #fff}
-.quoteCard figcaption b{display:block;font-weight:700;color:#172d29}
-.creatorCard{background:linear-gradient(160deg,#f3f2ea,#e6eadb);display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:start}
-.creatorPhoto{width:120px;height:156px;object-fit:cover;border-radius:12px}
-.duo .creatorMeta{font-size:13px;margin-top:10px}
-.infoCard{background:linear-gradient(160deg,#f3f2ea,#e6eadb)}
-.planList{list-style:none;padding:0;margin:4px 0 0;display:flex;flex-direction:column;gap:12px}
-.planList b{display:block;font-size:15px;font-weight:700;color:#172d29}
-.cardLinks{display:flex;flex-wrap:wrap;gap:0 24px}
-.honorly{margin-top:18px;padding-top:18px;border-top:1px solid #172d2924;scroll-margin-top:110px}
-.honorly a{margin-top:6px}
+/* close */
+.end{background:var(--blue);color:#fff;padding:52px 0 26px;border-top:var(--rule)}
+.end .btn{background:var(--sun);color:var(--ink);flex:none}
+.end h2{max-width:660px}
+:where(.page) footer{display:flex;flex-wrap:wrap;align-items:center;gap:12px 30px;margin-top:42px;border-top:1px solid #ffffff88;padding-top:20px;font-size:16px}
+footer .brand{font-size:25px;gap:9px}
+.footLinks{display:flex;flex-wrap:wrap;gap:4px 22px;font-weight:600}
+.footLinks a{text-decoration:none;padding:6px 0}
+.footLinks a:hover{text-decoration:underline}
+:where(.page) footer small{font-size:14px;margin-left:auto}
 
-/* Shared <Footer />: its colors come from the :root tokens. These rules only
-   undo `.page a{color:inherit}` for its links. */
-.page :global(.site-footer) a{color:var(--text-dim)}
-.page :global(.site-footer .footer-logo){color:var(--text)}
-.page :global(.site-footer-bottom) a{color:var(--text-fine)}
-.page :global(.site-footer) a:hover{color:var(--accent)}
-
-@media(max-width:900px){
-  .page{padding-top:80px}
-  .page section[id]{scroll-margin-top:85px}
-  .page .nav{padding:18px 20px}
-  .links{display:none}
-  .menuButton{display:flex}
-  .hero{grid-template-columns:1fr;grid-template-areas:"copy" "demo" "badges" "press";padding:36px 20px 20px}
-  .heroCopy{padding-top:0;margin-bottom:36px}
-  .hero h1{letter-spacing:-.035em}
-  .heroCopy>p{font-size:16px}
-  .actions{gap:20px;font-size:14px}
-  .badges{justify-content:center}
-  .press{text-align:center}
-  .features{padding:65px 20px}
-  .cards{grid-template-columns:1fr}
-  .cards article{padding:28px 24px 0}
-  .walkthrough{grid-template-columns:1fr;padding:0 20px 60px;gap:15px}
-  .walkthrough h2{margin-bottom:20px}
-  .faq{padding:0 20px 60px}
-  .closing{padding:65px 20px}
-  .duo{grid-template-columns:1fr;padding:0 20px 20px;gap:20px}
-  .duo+.duo{padding-bottom:60px}
-  .quoteCard,.creatorCard,.infoCard{padding:28px 24px}
-  .quoteCard blockquote{font-size:19px}
-  .navRight{gap:12px}
+/* The pencil and plane move in Pencil.tsx. Everything ends within five seconds. */
+@media(prefers-reduced-motion:no-preference){
+ :global(html):has(.page){scroll-behavior:smooth}
+ .swoop{animation:swipe .7s .35s cubic-bezier(.45,.05,.3,1) backwards}
+ @keyframes swipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
 }
-/* Narrow phones: logo, demo button and menu stay; Sign in moves into the menu. */
-@media(max-width:520px){
-  .navSignIn{display:none}
-  .page .nav .logo{font-size:19px;gap:8px}
-  .page .nav .logo img{width:32px;height:32px}
-  .navRight{gap:10px}
-  .page .nav .navCta{padding:9px 12px;font-size:13px}
-  .creatorCard{display:block}
-  .creatorCard::after{content:"";display:block;clear:both}
-  .creatorPhoto{float:left;width:84px;height:109px;margin:4px 16px 8px 0}
+@media(prefers-reduced-motion:reduce){:where(.page) *,:where(.page) *::before,:where(.page) *::after{animation:none!important;transition:none!important}}
+
+@media(max-width:1120px){
+ .hero{grid-template-columns:minmax(0,1fr) 420px;gap:0 4%}
+ .demo{padding-inline:16px}
+ .sheet{padding-inline:26px}
+ .panes{grid-template-columns:44% 52%}
+ :where(.page) textarea{height:440px}
+ .pair{grid-template-columns:minmax(0,1fr) 46%;gap:0 5%}
+ .pair.flip{grid-template-columns:43% minmax(0,1fr)}
+ .people .narrow{grid-template-columns:42% 58%}
+ .creator{padding-right:22px}
+ .creator img{width:96px;height:96px}
+ .dana{padding-left:24px;gap:18px}
+ .dana blockquote{font-size:18px}
+ .features{grid-template-columns:28% 68%}
+ .plan{padding:24px 22px}
+ .price{font-size:42px}
+}
+@media(max-width:940px){
+ header>.wrap{height:80px}
+ .brand{font-size:27px;gap:9px}
+ .hero{grid-template-columns:minmax(0,1fr);gap:40px}
+ .hero .demo{width:100%;max-width:470px;margin-inline:auto}
+ :where(.page) h1{font-size:clamp(40px,12vw,84px);line-height:1.02}
+ .intro p{max-width:52%;margin:26px 0 22px;font-size:20px}
+ .recognition{margin-top:18px}
+ .try{max-width:64%}
+ .scene,.burst{display:none}
+ .people .narrow{grid-template-columns:minmax(0,1fr)}
+ .creator{padding-right:0}
+ .dana{padding-left:0}
+ .dana::before{inset:0 -50vw;border-left:0;border-top:var(--rule)}
+ .mini{display:block;position:absolute;right:0;bottom:-10px;width:36%;max-width:270px}
+ .story{padding:56px 0 64px}
+ .panes,.walkthrough{grid-template-columns:minmax(0,1fr);gap:28px}
+ :where(.page) textarea{height:378px}
+ .features{grid-template-columns:minmax(0,1fr);gap:28px}
+ .features>div{display:flex;justify-content:space-between;align-items:end;gap:24px}
+ .apple{width:120px;height:98px;margin:0}
+ .split{grid-template-columns:1fr 1fr}
+ .plan.privacy{grid-column:1/-1;border-left:0;border-top:var(--rule)}
+ .examples,.features,.questions{padding-block:56px}
+ .examples{gap:50px}
+ .end h2{max-width:58%}
+ :where(.page) footer small{margin-left:0;flex-basis:100%}
+}
+/* Below this the six links, the name and the button no longer fit side by side. */
+@media(max-width:940px){
+ .menu{display:flex;align-items:center;justify-content:center;width:44px;height:44px}
+ .menu .icon{width:29px;height:29px}
+ header>.wrap{gap:8px}
+ header .btn{margin-left:auto}
+ :where(.page) nav{display:none;position:absolute;top:calc(100% - 4px);right:5.5%;background:#fff;padding:7px 20px;width:min(89%,340px);border:var(--rule);border-radius:15px;box-shadow:3px 4px var(--ink)}
+ nav.open{display:grid;gap:0}
+ :where(.page) nav a{padding:12px 0}
+ :where(.page) nav a+a{border-top:1px solid #ccd1d9}
+}
+@media(max-width:640px){
+ :where(.page) h2,.pair h2,.features h2{font-size:clamp(34px,9.4vw,46px)}
+ header>.wrap{height:70px}
+ header .brand{font-size:23px;gap:7px}
+ header .brand img{width:36px}
+ header .btn{gap:6px;padding:7px 11px;font-size:14px;min-height:40px;border-radius:10px}
+ .hero{padding:16px 0 46px;gap:32px}
+ .intro p{max-width:none;font-size:18px;line-height:1.4;margin:21px 0 19px}
+ .mini{width:32%;right:-3%;top:-3px;bottom:auto}
+ .try .btn{min-height:50px;font-size:16px;gap:8px;padding:9px 14px;border-radius:11px}
+ .try .fine{font-size:14px}
+ .try{max-width:none;row-gap:16px}
+ .demo{padding:16px 10px 12px;border-radius:21px;min-height:700px}
+ .demo::before{inset:3px -3px -4px 3px;border-radius:21px;transform:rotate(1.6deg)}
+ .demo::after{border-radius:18px;box-shadow:5px 6px var(--ink)}
+ .story{padding:44px 0 50px}
+ .storyTop{grid-template-columns:minmax(0,1fr);gap:18px;margin-bottom:34px}
+ .story h2+p{margin-top:14px;font-size:18px}
+ .kids{width:112.36%;max-width:none;margin-inline:-6.18%}
+ .sheet{padding:20px 15px 18px;margin-inline:-6px;box-shadow:4px 5px var(--ink)}
+ .noteHead{flex-wrap:wrap}
+ .noteHead h3{font-size:23px;gap:8px}
+ .today{order:3;margin:0;flex-basis:100%}
+ .noteHead .textBtn{margin-left:auto}
+ .notes li{padding:9px 11px 10px;gap:11px}
+ .notes li svg{width:36px;height:36px}
+ .notes em{display:block}
+ .from span{flex-basis:100%}
+ :where(.page) textarea{font-size:18px;height:507px}
+ .examples,.features,.questions{padding-block:46px}
+ .pair,.pair.flip{grid-template-columns:minmax(0,1fr);gap:24px}
+ .pair.flip>img{order:2}
+ .pair img{border-radius:15px;box-shadow:4px 5px var(--ink)}
+ .array{display:none}
+ .recognition{font-size:15px}
+ .creator,.dana{gap:16px;padding:18px 0}
+ .creator p{font-size:18px}
+ .dana{align-items:flex-start}
+ .dana img{width:64px;height:64px;margin-top:3px}
+ .features ul{grid-template-columns:minmax(0,1fr);gap:8px}
+ .apple{width:84px;height:69px}
+ .split{grid-template-columns:minmax(0,1fr);margin-top:24px}
+ .plan{padding:20px}
+ .plan+.plan{border-left:0;border-top:var(--rule)}
+ .questions{grid-template-columns:minmax(0,1fr);gap:16px}
+ :where(.page) summary{font-size:18px;padding:15px 0}
+ .end{padding:40px 0 22px}
+ .end .row{display:block}
+ .end h2{max-width:none;margin-bottom:24px}
+ .end .btn{width:fit-content;min-height:52px;font-size:17px}
+ :where(.page) footer{margin-top:34px}
+}
+@media(max-width:440px){
+ .try{grid-template-columns:minmax(0,max-content);row-gap:12px}
 }
 @media(max-width:360px){
-  .page .nav{padding:16px 14px}
-  .page .nav .logo{font-size:17px;gap:6px}
-  .page .nav .logo img{width:28px;height:28px}
-  .navRight{gap:8px}
+ header>.wrap{gap:6px}
+ header .brand{font-size:18px;gap:6px}
+ header .brand img{width:29px}
+ header .btn{padding-inline:8px;font-size:13px}
+ header .btn .icon{display:none}
+ .badges{--h:40px}
+ .demo{padding-inline:7px}
+ .range span{font-size:16px}
+ .acts{gap:8px 14px}
+ .acts :is(.btn,.textBtn){font-size:15px;padding-inline:10px}
+ .edit,.discard{padding-inline:0}
 }
-@media(prefers-reduced-motion:reduce){.page .button,.page .nav .navCta{transition:none}.page .button:hover,.page .nav .navCta:hover{transform:none}}
-/* The site's global body text is light weight; use regular for readability. Play badge PNG has built-in padding. */
-.heroCopy>p,.checks,.cards p,.walkthrough p,.faq p,.closing p{font-weight:400}
-.badges a:last-child img{height:62px;margin:-9px -6px}
-
-/* ---------- Premium layer: glow, glass, gradient, motion ---------- */
-.page{overflow-x:clip}
-.page .nav{background:#f8f7f2eb;backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom-color:#d9dfd380}
-
-/* Drifting color glow behind the hero, full viewport width. */
-.hero{position:relative;isolation:isolate}
-.hero::before{content:"";position:absolute;z-index:-1;top:-140px;bottom:-60px;left:50%;width:100vw;transform:translateX(-50%);pointer-events:none;
-  background:radial-gradient(38% 46% at 78% 30%,#f7b98d8c,transparent 70%),radial-gradient(34% 42% at 12% 22%,#bfe0a8a6,transparent 70%),radial-gradient(30% 36% at 55% 85%,#a9d8cf73,transparent 70%);
-  filter:blur(20px);animation:drift 18s ease-in-out infinite alternate}
-@keyframes drift{0%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-48%) scale(1.06) rotate(1.5deg)}100%{transform:translateX(-52%) scale(1.02) rotate(-1.5deg)}}
-
-/* Gradient on the italic accent words. */
-.hero h1 em,.sectionIntro em,.closing em{background:linear-gradient(100deg,#3f7a5c 0%,#2f8f7a 45%,#e0743c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
-
-/* Hero copy has no entrance animation on purpose: the headline and CTA must be readable on first paint. */
-
-/* Eyebrow becomes a small glass pill. */
-.eyebrow{background:#ffffff8c;border:1px solid #ffffffd9;border-radius:999px;padding:8px 14px;box-shadow:0 2px 10px #172d290d}
-.eyebrow>span{background:linear-gradient(135deg,#e0743c,#2f8f7a);box-shadow:0 0 0 4px #e0743c22}
-
-/* Glossy CTA with a shine sweep. */
-.page .button{position:relative;overflow:hidden;background:linear-gradient(135deg,#f8a874,#ee7a3c);box-shadow:inset 0 1px 0 #ffffff80,0 10px 30px #e0702f55,0 2px 6px #e0702f40}
-.page .button:hover{background:linear-gradient(135deg,#f7a06a,#e86f2f);box-shadow:inset 0 1px 0 #ffffff80,0 14px 36px #e0702f66,0 2px 6px #e0702f40}
-.page .button::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,#ffffff8c,transparent);transform:skewX(-20deg);transition:left .7s ease}
-.page .button:hover::after{left:130%}
-
-/* Demo on a floating glass panel. */
-.heroDemo{position:relative;padding:28px 24px 18px;border-radius:32px;background:#ffffff66;border:1px solid #ffffffcc;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
-  box-shadow:0 40px 80px -20px #2f5a4a40,0 12px 30px -10px #e0743c33,inset 0 1px 0 #fff}
-@keyframes bob{50%{transform:translateY(-8px)}}
-.float{position:absolute;z-index:2;display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:14px;font-size:13px;font-weight:700;white-space:nowrap;
-  background:#ffffffe6;border:1px solid #fff;box-shadow:0 14px 30px -8px #172d2933;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);animation:bob 6s ease-in-out infinite}
-.float b{display:grid;place-items:center;width:24px;height:24px;border-radius:8px;font-size:13px;color:#102d27}
-.floatA{top:120px;left:-58px;animation-delay:-2s}.floatA b{background:#bfe8cf}
-.floatB{bottom:90px;right:-48px;animation-delay:-4s}.floatB b{background:#fbd3b6}
-
-/* Cards: glass, lift on hover, image depth. */
-.cards article{border:1px solid #ffffffb3;box-shadow:0 1px 0 #fff inset,0 20px 50px -30px #172d2940;transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s}
-.cards article:hover{transform:translateY(-6px);box-shadow:0 1px 0 #fff inset,0 34px 60px -30px #172d2959}
-.cards article{background:linear-gradient(160deg,#f3f2ea,#e6eadb)}
-.cards article:nth-child(2){background:linear-gradient(160deg,#f7ece3,#efd9c8)}
-.cardImage{box-shadow:0 -10px 30px -12px #172d2933}
-/* Card 2 pairs the family note button with its link, so it is the taller card.
-   Card 1's screenshot grows to match and both cards still end flush. */
-.cards article{display:flex;flex-direction:column;align-items:flex-start}
-.cards .number{height:24px;padding-top:7px}
-.cardImage{flex:1 0 280px;width:100%;height:auto;contain:size}
-.cardActions{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin:24px 0 30px;font-size:15px}
-.cardActions a{margin:0}
-.cardActions button{border:0;font:inherit;font-weight:700;cursor:pointer}
-.cardActions button:focus-visible{outline:3px solid #ba582f;outline-offset:4px}
-@media(max-width:900px){.cardImage{flex:none;height:280px}}
-@media(max-width:520px){.cardActions button{width:100%;text-align:left}}
-
-/* Closing band: layered gradient glow. */
-.closing{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(160deg,#e3ecd6,#f4e2d3)}
-.closing::before{content:"";position:absolute;z-index:-1;inset:-30%;background:radial-gradient(30% 40% at 30% 40%,#bfe0a8aa,transparent 70%),radial-gradient(30% 40% at 72% 60%,#f7b98d99,transparent 70%);filter:blur(30px);animation:drift2 16s ease-in-out infinite alternate}
-@keyframes drift2{to{transform:translate(4%,-3%) scale(1.08)}}
-
-@media(max-width:900px){
-  .float{display:none}
-  .heroDemo{padding:18px 12px 12px;border-radius:26px}
-}
-@media(prefers-reduced-motion:reduce){
-  .hero::before,.closing::before,.heroDemo,.float{animation:none}
-  .page .button::after{display:none}
-  .cards article,.cards article:hover{transition:none;transform:none}
-}
-.floatB{bottom:200px}
-@media(max-width:900px){.hero .eyebrow{font-size:10px;letter-spacing:1.2px}}

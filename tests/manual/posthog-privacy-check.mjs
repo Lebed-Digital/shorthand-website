@@ -790,32 +790,28 @@ for (const path of ['/', '/blog/sample-emails-to-parents-about-student-behavior'
   check('quick grid forged event: arrives once, with exactly {"demo":"quick_grid"}', props.length === 1 && props[0] === '{"demo":"quick_grid"}', props.join(' ; ') || 'none arrived');
 }
 
-// ---------- 2c. The homepage family note demo (components/FamilyNoteDemo.tsx) ----------
-// A visitor can type a real name into its draft, and the finished step shows
-// the draft as ordinary text, on a page whose text is otherwise readable. The
-// dialog is wrapped in ph-no-capture and ph-mask and sends no event of its own.
+// ---------- 2c. The homepage's Quick Note Home (app/QuickNoteHome.tsx) ----------
+// A visitor can type a real name into its letter, on a page whose text is
+// otherwise readable. The sheet is wrapped in ph-no-capture and ph-mask and
+// sends no event of its own.
 {
   const TYPED = 'CANARYFAMILYDRAFT';
   const s = await newSession(browser);
   const p = await s.context.newPage();
   await p.goto(`${ORIGIN}/`, { waitUntil: 'load' });
   await p.waitForTimeout(3000);
-  const demo = p.getByRole('dialog', { name: /.+/ });
-  const press = (name) => demo.getByRole('button', { name }).click();
-  await p.getByRole('button', { name: 'Try drafting a family note' }).click();
-  await press('Save');
-  await press(/^Teamwork/);
-  await press('Write a Quick Note Home');
-  await press('Generate Quick Note');
-  await demo.getByRole('textbox').pressSequentially(` ${TYPED}`);
+  const sheet = p.locator('#note-home');
+  const letter = sheet.getByRole('textbox');
+  await letter.pressSequentially(` ${TYPED}`);
   await p.waitForTimeout(1500);
-  await press('See the finished note');
-  const shown = await demo.getByText(TYPED).first().isVisible();
-  check('family note: the typed draft really is rendered as plain page text (the leak vector exists)', shown);
+  // Switching dates re-renders the letter, and Reset asks about the edits.
+  await sheet.getByRole('radio', { name: 'Today', exact: true }).check({ force: true });
+  await sheet.getByRole('radio', { name: '5 Days', exact: true }).check({ force: true });
+  await sheet.getByRole('button', { name: 'Reset Quick Note Home' }).click();
+  await sheet.getByRole('button', { name: 'Keep my edits' }).click();
+  check('note home: the typed letter really is on the page (the leak vector exists)', (await letter.inputValue()).includes(TYPED));
   await p.waitForTimeout(8000);
-  // Closed and reopened: the kept draft must stay out of a later recording too.
-  await p.keyboard.press('Escape');
-  await p.getByRole('button', { name: 'Try drafting a family note' }).click();
+  await letter.pressSequentially(` ${TYPED}`);
   await p.waitForTimeout(3000);
   await p.evaluate(() => window.dispatchEvent(new Event('pagehide')));
   await p.waitForTimeout(3000);
@@ -826,12 +822,12 @@ for (const path of ['/', '/blog/sample-emails-to-parents-about-student-behavior'
   const uploads = JSON.stringify(s.rec.uploads);
   const rrweb = events.filter((e) => e.event === '$snapshot').flatMap((e) => e.properties.$snapshot_data || []);
   const texts = replayTexts(rrweb);
-  check('family note: recording really ran on the page', rrweb.some((r) => r.type === 2), `${rrweb.length} replay events`);
-  check('family note: positive control, the card around the button is readable in the replay', texts.some((t) => t.includes('Turn the notes you’ve logged')));
-  check('family note: the typed draft appears nowhere in what PostHog would receive', !uploads.includes(TYPED));
-  const inside = ['Mira', 'Dear Family', 'paper plane', 'Quick Note Home'].filter((t) => uploads.includes(t));
-  check('family note: no other dialog text is recorded either', inside.length === 0, inside.join(', '));
-  check('family note: sends no event beyond pageviews and replay', names.every((n) => ['$pageview', '$pageleave', '$snapshot'].includes(n)), names.join(', '));
+  check('note home: recording really ran on the page', rrweb.some((r) => r.type === 2), `${rrweb.length} replay events`);
+  check('note home: positive control, the text above the sheet is readable in the replay', texts.some((t) => t.includes('Nobody emails home about a stopwatch')));
+  check('note home: the typed letter appears nowhere in what PostHog would receive', !uploads.includes(TYPED));
+  const inside = ['Dear Family', 'You launch this one', 'Quick Note Home', 'Draft for Mira'].filter((t) => uploads.includes(t));
+  check('note home: no other text from the sheet is recorded either', inside.length === 0, inside.join(', '));
+  check('note home: sends no event beyond pageviews and replay', names.every((n) => ['$pageview', '$pageleave', '$snapshot'].includes(n)), names.join(', '));
 }
 
 // ---------- 3. Gates: none of these may contact PostHog at all ----------

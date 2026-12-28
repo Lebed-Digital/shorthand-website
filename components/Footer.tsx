@@ -3,9 +3,8 @@ import Link from 'next/link';
 import { features } from './FeatureNav';
 
 // Shared site footer, organized into labeled columns. Colors come only from
-// the global tokens (--text, --text-dim, --text-fine, --border), so the same
-// markup works on the dark inner pages and on the light homepage, which sets
-// light token values around it in app/page.module.css.
+// the global tokens (--text, --text-dim, --text-fine, --border). The homepage
+// has its own footer in app/page.tsx.
 const COLUMNS: { heading: string; links: { href: string; label: string }[] }[] = [
   {
     heading: 'Features',

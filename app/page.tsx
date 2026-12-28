@@ -1,149 +1,213 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import TrackedLink from '../components/TrackedLink';
-import styles from './page.module.css';
 import QuickGridDemo from '../components/QuickGridDemo';
-import FamilyNoteDemo from '../components/FamilyNoteDemo';
-import ScrollMotion from './ScrollMotion';
-import MobileMenu from './MobileMenu';
-import WalkthroughVideo from './WalkthroughVideo';
-import SignInLink from './SignInLink';
-import Footer from '../components/Footer';
-import HonorlyPrivacyGold, { honorlyLink } from '../components/HonorlyPrivacyGold';
 import { features } from '../components/FeatureNav';
+import { honorlyLink } from '../components/HonorlyPrivacyGold';
+import DemoLink from './DemoLink';
+import HomeHeader from './HomeHeader';
+import HomeSymbols from './HomeSymbols';
+import Pencil from './Pencil';
+import QuickNoteHome from './QuickNoteHome';
+import WalkthroughVideo from './WalkthroughVideo';
+import styles from './page.module.css';
 
-// The homepage. It won the `homepage-modern` test (2026-11-25, results in
-// docs/experiments-review-2026-11-25.md). No metadata of its own: title,
-// description, canonical and JSON-LD come from app/layout.tsx.
+// The homepage, "Little notes. Big picture." (approved by Greg 2026-12-28).
+// No metadata of its own: title, description, canonical and JSON-LD come from
+// app/layout.tsx.
 //
-// GA4 cta_click labels (cta_source 'homepage') match the ones the previous
-// homepage used for the same buttons, so reports stay comparable.
+// The "Try the free demo" buttons go to the practice grid on this page, not to
+// the app, so their GA4 cta_click labels are new (nav_quick_grid,
+// hero_quick_grid, closing_quick_grid). See docs/funnel-decisions.md.
 
-const demo = 'https://app.getshorthandapp.com/?demo=true';
 const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.lebeddigital.shorthand';
 const APP_STORE_URL = 'https://apps.apple.com/us/app/shorthand-for-teachers/id6811725040';
 const TECH_LEARNING_URL = 'https://www.techlearning.com/learning/edtech/edtech-show-and-tell-november-2026';
 
+// One line for each entry in components/FeatureNav.tsx.
+const FEATURE_LINES: Record<string, { text: string; pro?: boolean }> = {
+  'quick-note': { text: 'See your whole class on one screen. Tap a student, tap what you saw, save.' },
+  'import-roster': { text: 'Paste your class list once. You choose how much of each name to keep.' },
+  'ai-reports': { text: 'Turn your notes into a progress report you can edit before you share it.' },
+  'parent-emails': { text: 'Start with a draft from your own notes. Send it from your own email.' },
+  'parent-communication-log': { text: 'Log calls, texts and emails with the date and what was said.' },
+  'behavior-tracking': { text: 'See how long it’s been since you last wrote about each student.' },
+  'accommodations': { text: 'Check IEP, 504 and classroom supports before you need them.' },
+  'ask-shorthand': { text: 'Ask a question and get an answer from the notes you’ve logged.', pro: true },
+  'student-documentation-report': { text: 'Export one student’s dated notes as a clean PDF, in your own words.', pro: true },
+  'meeting-prep-report': { text: 'Bring notes, family contact, goals and accommodations to the table, organized.', pro: true },
+};
+
 const FAQ: { q: string; a: React.ReactNode }[] = [
   {
-    q: 'Is student data safe?',
-    a: 'Yes. ShortHand was built by a teacher, for teachers. We use enterprise-grade encryption and Row Level Security so only you have access to your classroom data. No selling data, no advertising, no surveillance. We use a limited set of service providers to operate ShortHand, and our Privacy Policy explains the providers that handle account, student, payment, analytics, and AI data. AI features are processed by OpenAI, with Groq as a backup. Both are bound by data processing terms, and neither uses your data to train its models. Just your notes, locked to your account.',
-  },
-  {
     q: 'Will this add to my workload?',
-    a: 'No. If you can send a text, you can use ShortHand. Logging a note takes about 2 seconds. It saves you hours of drafting emails, writing IEP updates, and trying to remember what happened three weeks ago.',
+    a: 'It’s meant to do the opposite. If you can send a text, you can log a note. The payoff comes later, when you’re not trying to remember what happened three weeks ago.',
   },
   {
-    q: 'Can my whole grade level or school use this?',
-    a: (
-      <>
-        Yes. Any teacher can use ShortHand with their own free account, and each teacher&apos;s notes stay private to them. There are no shared school or team accounts yet. If your principal or district IT has privacy or approval questions, point them to{' '}
-        <Link href="/for-schools">ShortHand for Schools</Link>
-        , which has the data privacy agreement, security details, and a contact email.
-      </>
-    ),
+    q: 'What happens to student data?',
+    a: 'Notes are encrypted and tied to your account. A limited set of service providers help run ShortHand. AI features are processed by OpenAI, with Groq as a backup, and neither uses your data to train its models.',
+  },
+  {
+    q: 'Does ShortHand email parents for me?',
+    a: 'No. It gives you a draft. You review it, change it and send it from your own email.',
   },
   {
     q: 'Do I need to download anything?',
-    a: 'No. ShortHand works in your browser on any device, so there\'s nothing you have to install. If you prefer a regular app, you can get ShortHand from the App Store on iPhone or from Google Play on Android.',
+    a: <>No. ShortHand works in the browser on any device. If you prefer an app, there’s one for iPhone and one for Android. <Link href="/install">See your options</Link></>,
   },
   {
-    q: 'Is ShortHand free to use?',
-    a: 'Yes. Try the demo with sample students, no account needed. Create a free account to use ShortHand with your own class. Pro is optional at $4.99/month, and new Pro users get a 30-day trial with no credit card.',
+    q: 'Can my whole grade level use it?',
+    a: 'Yes, each teacher with their own free account. Notes stay separate. There are no shared school or team accounts yet.',
   },
 ];
 
 export default function Home() {
-  return <div className={styles.page}>
-    <nav className={styles.nav} aria-label="Main navigation">
-      <Link href="/" className={styles.logo}><Image src="/branding/shorthand/sh-teachers-icon.png" alt="" width={40} height={40} priority style={{ borderRadius: 9 }} /> ShortHand</Link>
-      <div className={styles.links}><a href="#features">Features</a><a href="#walkthrough">Walkthrough</a><Link href="/tools">Free tools</Link><Link href="/blog">Blog</Link></div>
-      <div className={styles.navRight}><span className={styles.navSignIn}><SignInLink /></span><TrackedLink href={demo} label="nav_get_shorthand" className={styles.navCta}>Get ShortHand</TrackedLink><MobileMenu /></div>
-    </nav>
-    <ScrollMotion><main>
-      <section className={styles.hero}>
-        <div className={styles.heroCopy}>
-          <div className={styles.eyebrow}><span /> K-12 · WORKS ON ANY DEVICE · FREE PLAN</div>
-          <h1>Never walk into a parent meeting <em>unprepared again.</em></h1>
-          <p>Log a behavior note in a few taps. Track patterns over weeks. Walk into any conference, IEP, or admin conversation with the full story, not just what you remember.</p>
-          <div className={styles.actions}><TrackedLink href={demo} label="hero_try_free_demo" className={styles.button}>Try the free demo <span>↗</span></TrackedLink><TrackedLink href="#walkthrough" label="hero_see_how_it_works">See how it works <span>↓</span></TrackedLink></div>
-          <ul className={styles.checks}><li>Use initials or nicknames</li><li>No-signup demo</li><li>No credit card required</li></ul>
-        </div>
-        <div className={`${styles.heroDemo} ${styles.demo}`}>
-          <span className={`${styles.float} ${styles.floatA}`} aria-hidden="true"><b>✓</b> Note saved</span>
-          <span className={`${styles.float} ${styles.floatB}`} aria-hidden="true"><b>✉</b> Parent email drafted</span>
-          <QuickGridDemo />
-        </div>
-        <div className={styles.badges}>
-          <TrackedLink href={APP_STORE_URL} label="app_store_badge"><Image src="/badges/app-store-badge.svg" alt="Download on the App Store" width={126} height={42} unoptimized /></TrackedLink>
-          <TrackedLink href={PLAY_STORE_URL} label="google_play_badge"><Image src="/badges/google-play-badge.png" alt="Get it on Google Play" width={162} height={63} /></TrackedLink>
-        </div>
-        <p id="recognition" className={styles.press}>
-          Featured in <a href={TECH_LEARNING_URL} target="_blank" rel="noopener noreferrer">Tech &amp; Learning&apos;s Edtech Show &amp; Tell</a><br />
-          Rated <b>Privacy Gold</b>{' '}by the <a {...honorlyLink}>Honorly K-12 AI Index</a>
-        </p>
-      </section>
-      <section id="features" className={styles.features}>
-        <div className={styles.sectionIntro} data-reveal><span className={styles.eyebrow}>FROM A QUICK NOTE TO A CLEAR PICTURE</span><h2>Your memory is doing enough.<br /><em>Give it some backup.</em></h2></div>
-        <div className={styles.cards}>
-          <article data-reveal><span className={styles.number}>01 / FIND THE THREAD</span><h3>The whole story.<br />In one place.</h3><p>Parent conversations, classroom observations, and follow-ups stay organized for the moments you need them.</p><Link href="/features/parent-communication-log">Explore communication logs ↗</Link><div className={styles.cardImage}><Image src="/parent-comms-log.png" alt="ShortHand parent communication log" width={700} height={700} /></div></article>
-          <article data-reveal><span className={styles.number}>02 / MAKE IT USEFUL</span><h3>Good notes become<br />better conversations.</h3><p>Turn the notes you’ve logged into a parent-ready draft. Review, edit, and send from your own email.</p><div className={styles.cardActions}><FamilyNoteDemo className={styles.button} /><Link href="/features/ai-reports">Explore reports ↗</Link></div><div className={styles.cardImage}><Image src="/3.png" alt="ShortHand generated parent report" width={700} height={700} /></div></article>
-        </div>
-        <div className={styles.allFeatures} data-reveal>
-          <span className={styles.eyebrow}>EVERY FEATURE</span>
-          <ul>{features.map(f => <li key={f.slug}><Link href={`/features/${f.slug}`}>{f.label} <span>↗</span></Link></li>)}</ul>
-        </div>
-      </section>
-      <section id="walkthrough" data-reveal className={styles.walkthrough}><div><span className={styles.eyebrow}>SEE IT IN ACTION</span><h2>A calmer workflow.<br /><em>Not another chore.</em></h2><p>See how ShortHand fits into the day you already have.</p></div><WalkthroughVideo /></section>
-      <section className={styles.duo} aria-label="What teachers say and who built ShortHand">
-        <figure className={styles.quoteCard} data-reveal>
-          <span className={styles.number}>WHAT TEACHERS SAY</span>
-          <blockquote>&ldquo;The app was quick and easy to learn, even for a not-so-techy teacher like me, and it saves so much time.&rdquo;</blockquote>
-          <figcaption><Image src="/Dana R..png" alt="" width={56} height={56} /><span><b>Dana R.</b>Elementary Teacher</span></figcaption>
-        </figure>
-        <article className={styles.creatorCard} data-reveal>
-          <Image src="/creator.jpg" alt="Gregory, creator of ShortHand" width={120} height={156} className={styles.creatorPhoto} />
+  return (
+    <div className={styles.page}>
+      <HomeSymbols />
+      <a className={styles.skip} href="#main">Skip to content</a>
+      <HomeHeader />
+
+      <main id="main">
+        <section className={`${styles.wrap} ${styles.hero}`} aria-labelledby="title">
+          <div className={styles.intro}>
+            <h1 id="title">
+              Little notes.<br />
+              <span className={styles.big}>
+                Big picture.
+                <svg className={styles.swoop} viewBox="0 0 480 25" preserveAspectRatio="none" aria-hidden="true"><path d="M3 17Q200-12 473 10L463 15 477 19Q211 7 6 25Z" fill="#ffca2d" /></svg>
+                <svg className={styles.burst} viewBox="0 0 60 68" aria-hidden="true"><path d="m8 35 6-27m6 33L46 16M29 53l24-6" fill="none" stroke="#182335" strokeLinecap="round" strokeWidth="5.5" /></svg>
+              </span>
+            </h1>
+            <Pencil />
+            <p>ShortHand helps teachers log classroom observations in a few taps and turn them into personal notes home and progress reports.</p>
+            <div className={styles.try}>
+              <DemoLink label="hero_quick_grid">Try the free demo</DemoLink>
+              <span className={styles.fine}>No&nbsp;signup needed.</span>
+              <div className={styles.badges}>
+                <TrackedLink href={APP_STORE_URL} label="app_store_badge"><Image src="/badges/app-store-badge.svg" alt="Download on the App Store" width={126} height={42} unoptimized /></TrackedLink>
+                <TrackedLink href={PLAY_STORE_URL} label="google_play_badge" className={styles.play}><Image src="/badges/google-play-badge.png" alt="Get it on Google Play" width={162} height={63} /></TrackedLink>
+              </div>
+            </div>
+            <ul className={styles.recognition} id="recognition">
+              <li>Featured in <a href={TECH_LEARNING_URL} target="_blank" rel="noopener noreferrer"><b>Tech &amp; Learning’s Edtech Show &amp; Tell</b></a></li>
+              <li>Rated <b>Privacy Gold</b>{' '}by the <a {...honorlyLink}>Honorly K-12 AI Index</a></li>
+            </ul>
+            <Pencil scene />
+          </div>
+          <div className={styles.demo} id="demo"><QuickGridDemo /></div>
+        </section>
+
+        <WalkthroughVideo />
+
+        <section className={styles.story} id="story" aria-labelledby="story-title">
+          <div className={styles.wrap}>
+            <div className={styles.storyTop}>
+              <div>
+                <h2 id="story-title">One week.<br />One note home.</h2>
+                <p>Nobody emails home about a stopwatch. But put Mira’s week in science together, and there’s something her family would love to hear.</p>
+              </div>
+              <Image className={styles.kids} src="/home/mira-paper-plane.webp" width={1500} height={844} sizes="(max-width: 640px) 100vw, (max-width: 1350px) 55vw, 740px" alt="Cartoon of three children in science. A girl holds up a stopwatch while Mira hands her paper airplane to a smiling classmate." />
+            </div>
+            <QuickNoteHome />
+          </div>
+        </section>
+
+        <section className={`${styles.narrow} ${styles.examples}`} id="examples" aria-label="Examples from the app">
+          <div className={styles.pair}>
+            <div>
+              <h2>Monday’s worry. Friday’s thank you.</h2>
+              <ol>
+                <li><b>Mom emails on Monday.</b>{' '}Ethan feels left out. He worked alone in science.</li>
+                <li><b>You call on Wednesday.</b>{' '}He’s team recorder now, and he runs the lab chart.</li>
+                <li><b>Mom texts on Friday.</b>{' '}He felt included, and he told them all about the lab.</li>
+              </ol>
+              <p>You log each call, text and email in Parent Comms, so the whole story is in one place.</p>
+            </div>
+            <figure>
+              <figcaption>Parent Comms · Newest first</figcaption>
+              <Image width={1216} height={1124} sizes="(max-width: 640px) 90vw, 500px" src="/home/parent-comms-ethan.png" alt="ShortHand Parent Comms with three entries for Ethan. May 15, 4:05 PM, incoming text: Thanks! He felt included. Mom: he told us all about the lab. May 13, 3:15 PM, outgoing call: Made Ethan team recorder. Told Mom he runs the lab chart now. May 11, 5:20 PM, incoming email: Ethan feels left out. Mom: he worked alone in science." />
+            </figure>
+          </div>
+          <div className={`${styles.pair} ${styles.flip}`}>
+            <Image width={1224} height={1132} sizes="(max-width: 640px) 90vw, 440px" src="/home/report-maya.png" alt="Strengths section of a ShortHand Detailed Report. On Monday, Maya needed several reminders to start her math. On Wednesday, she needed one. On Friday, Maya solved all eight problems on her own. Then she showed a classmate how to draw a 3 by 4 array." />
+            <div>
+              <h2>By Friday, Maya was the one explaining it.</h2>
+              <p>A Detailed Report turns three quick notes into strengths her family can picture. Read it over, change what you want, and bring it to the conference.</p>
+              <svg className={styles.array} viewBox="0 0 200 150" aria-hidden="true"><rect width="200" height="150" fill="url(#dot)" /></svg>
+            </div>
+          </div>
+        </section>
+
+        <section className={styles.people} id="people" aria-label="Who built ShortHand, and what one teacher says">
+          <div className={styles.narrow}>
+            <div className={styles.creator}>
+              <Image src="/home/creator.webp" width={112} height={112} alt="Gregory, creator of ShortHand" />
+              <p><b>Built by Gregory, a 3rd grade teacher</b>{' '}with 20+ years in education. <Link href="/about">Read the story</Link></p>
+            </div>
+            <figure className={styles.dana}>
+              <Image src="/home/dana.webp" width={88} height={88} alt="" />
+              <div>
+                <blockquote>“The app was quick and easy to learn, even for a not-so-techy teacher like me, and it saves so much time.”</blockquote>
+                <figcaption><b>Dana R.</b>, Elementary Teacher</figcaption>
+              </div>
+            </figure>
+          </div>
+        </section>
+
+        <section className={`${styles.narrow} ${styles.features}`} id="features" aria-labelledby="features-title">
           <div>
-            <span className={styles.number}>BUILT BY A TEACHER. FOR TEACHERS.</span>
-            <h2>A message from the creator</h2>
-            <p>I didn&apos;t build this app to give you more work. I built it because I was tired of drowning in paperwork while trying to keep my head above water.</p>
-            <p className={styles.creatorMeta}>Active 3rd Grade Teacher · 20+ Years in Education · Former RBT</p>
-            <Link href="/about">Read my story ↗</Link>
+            <h2 id="features-title">What else can ShortHand do?</h2>
+            <svg className={styles.apple} aria-hidden="true"><use href="#apple" /></svg>
           </div>
-        </article>
-      </section>
-      <section className={styles.duo} aria-label="Pricing and privacy">
-        <article className={styles.infoCard} data-reveal>
-          <span className={styles.number}>GETTING STARTED</span>
-          <h2>Demo, Free, and <em>Pro.</em></h2>
-          <ul className={styles.planList}>
-            <li><b>Demo</b><span>Open ShortHand with sample students and click through the app. No account needed.</span></li>
-            <li><b>Free</b><span>A free plan with no time limit for documenting your own class.</span></li>
-            <li><b>Pro</b><span>Optional, $4.99/month on the web. Adds reports and Ask ShortHand. Eligible accounts can start one 30-day Pro trial, with no credit card.</span></li>
+          <ul>
+            {features.map(({ slug, label }) => (
+              <li key={slug}>
+                <Link href={`/features/${slug}`}><b>{label}</b> {FEATURE_LINES[slug]?.pro && <><i>Pro</i> </>}<span>{FEATURE_LINES[slug]?.text}</span></Link>
+              </li>
+            ))}
           </ul>
-          <Link href="/pricing">See pricing ↗</Link>
-        </article>
-        <article className={styles.infoCard} data-reveal>
-          <span className={styles.number}>DATA &amp; PRIVACY</span>
-          <h2>Your classroom. <em>Your notes.</em></h2>
-          <ul className={styles.planList}>
-            <li><b>Use initials or nicknames</b><span>Full legal names and student IDs are not required.</span></li>
-            <li><b>No data selling</b><span>Your notes and student information are never sold or used for advertising.</span></li>
-            <li><b>Your notes, your account</b><span>Your classroom records are protected with encryption and account-level access controls. You can delete your account and notes when you stop using ShortHand.</span></li>
-          </ul>
-          <div id="honorly-privacy-gold" className={styles.honorly}>
-            <HonorlyPrivacyGold />
-            <p>9/12 from the Honorly K-12 AI Index for our public privacy documentation and written confirmations, reviewed December 15, 2026.</p>
-            <a {...honorlyLink}>Read the Honorly review ↗</a>
+        </section>
+
+        <section className={`${styles.narrow} ${styles.plans}`} id="pricing" aria-labelledby="plans-title">
+          <h2 id="plans-title">Start with a free classroom.</h2>
+          <div className={styles.split}>
+            <div className={styles.plan}>
+              <h3>Free</h3><div className={styles.price}>$0 <small>with no time limit</small></div>
+              <p>Log notes for your own class, keep a parent communication log, and draft notes home one student at a time.</p>
+            </div>
+            <div className={styles.plan}>
+              <h3>Pro</h3><div className={styles.price}>$4.99 <small>/ month on the web</small></div>
+              <p>Adds documentation and meeting reports, plus Ask ShortHand. Eligible accounts get one 30-day trial, no credit card.</p>
+            </div>
+            <div className={`${styles.plan} ${styles.privacy}`} id="privacy">
+              <h3>Initials are plenty.</h3>
+              <p>Full names and student IDs aren’t required. Your notes are never sold or used for advertising, and you can delete them with your account.</p>
+              <p><Link href="/privacy">Privacy policy</Link> <Link href="/for-schools">For schools</Link></p>
+            </div>
           </div>
-          <div className={styles.cardLinks}><Link href="/for-schools">For schools and district IT ↗</Link><Link href="/privacy">Privacy policy ↗</Link></div>
-        </article>
-      </section>
-      <section className={styles.faq} data-reveal><span className={styles.eyebrow}>COMMON QUESTIONS</span><h2>What teachers ask <em>first.</em></h2>
-        {FAQ.map(({ q, a }) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}
-      </section>
-      <section className={styles.closing} data-reveal><span className={styles.eyebrow}>BUILT BY A TEACHER. FOR YOUR REAL DAY.</span><h2>Let the little things<br /><em>add up to clarity.</em></h2><TrackedLink href={demo} label="cta_get_shorthand" className={styles.button}>Try the free demo ↗</TrackedLink><p>Start with the free demo. Keep core documentation free.<br />Optional Pro: $4.99/month, with a 30-day trial and no credit card.</p></section>
-    </main></ScrollMotion>
-    <Footer />
-  </div>;
+          <p className={styles.more}><Link href="/pricing">See everything in Free and Pro</Link></p>
+        </section>
+
+        <section className={`${styles.narrow} ${styles.questions}`} id="faq" aria-labelledby="qa-title">
+          <h2 id="qa-title">Questions from the classroom.</h2>
+          <div>{FAQ.map(({ q, a }) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div>
+        </section>
+      </main>
+
+      <div className={styles.end}>
+        <div className={styles.narrow}>
+          <section className={`${styles.row} ${styles.between}`} aria-labelledby="end-title">
+            <h2 id="end-title">Catch the little things you’d forget by Friday.</h2>
+            <DemoLink label="closing_quick_grid">Try the free demo</DemoLink>
+          </section>
+          <footer>
+            <a href="#top" className={styles.brand}><Image src="/branding/shorthand/sh-teachers-icon.png" width={36} height={36} alt="" />ShortHand</a>
+            <div className={styles.footLinks}><Link href="/tools">Free tools</Link><Link href="/blog">Blog</Link><Link href="/for-schools">For schools</Link><Link href="/support">Support</Link><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link></div>
+            <small>All students shown are fictional. © 2026 Lebed Digital LLC</small>
+          </footer>
+        </div>
+      </div>
+    </div>
+  );
 }
