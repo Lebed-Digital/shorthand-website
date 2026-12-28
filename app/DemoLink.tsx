@@ -12,11 +12,13 @@ export default function DemoLink({ label, children }: { label: string; children:
     fireCtaClick({ cta_source: 'homepage', cta_destination: label, link_url: '#demo' });
     if (opensElsewhere(e)) return;
     const demo = document.getElementById('demo');
-    // While a student's sheet is open the tiles are inert, so focus the sheet.
-    const target = demo?.querySelector<HTMLElement>('[role="dialog"]') ?? demo?.querySelector<HTMLElement>('[data-student]');
+    // While a student's sheet is open the tiles are inert, so go to the sheet.
+    const sheet = demo?.querySelector<HTMLElement>('[role="dialog"]');
+    const target = sheet ?? demo?.querySelector<HTMLElement>('[data-student]');
     if (!demo || !target) return;
     e.preventDefault();
-    demo.scrollIntoView({ block: demo.offsetHeight < window.innerHeight ? 'center' : 'start' });
+    const view = sheet ?? demo;
+    view.scrollIntoView({ block: view.offsetHeight < window.innerHeight ? 'center' : 'start' });
     target.focus({ preventScroll: true });
   }
   return (

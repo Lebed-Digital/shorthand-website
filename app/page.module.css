@@ -110,6 +110,8 @@ header .btn{min-height:46px;font-size:16px;border-radius:12px;padding:9px 18px;g
 .range input:hover+span{background:#eaf1ff}
 .range input:checked+span{background:var(--blue);color:#fff}
 .range input:focus-visible+span{outline:3px solid #aa3489;outline-offset:4px}
+/* High contrast mode replaces the blue, so the chosen dates get the system's own selected colors. */
+@media(forced-colors:active){.range input:checked+span{forced-color-adjust:none;background:Highlight;color:HighlightText}}
 .count{font-weight:650;font-size:16px;margin:12px 0 8px}
 .notes{display:grid;gap:8px}
 .notes li{display:flex;gap:14px;align-items:flex-start;padding:10px 14px 11px;border:1.7px dashed #9aa5b6;border-radius:12px;color:#566176;transition:background .2s}
@@ -269,7 +271,8 @@ footer .brand{font-size:25px;gap:9px}
  .end h2{max-width:58%}
  :where(.page) footer small{margin-left:0;flex-basis:100%}
 }
-@media(max-width:820px){
+/* Below this the six links, the name and the button no longer fit side by side. */
+@media(max-width:940px){
  .menu{display:flex;align-items:center;justify-content:center;width:44px;height:44px}
  .menu .icon{width:29px;height:29px}
  header>.wrap{gap:8px}

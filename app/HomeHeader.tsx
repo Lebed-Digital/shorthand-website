@@ -7,13 +7,14 @@ import TrackedLink from '../components/TrackedLink';
 import DemoLink from './DemoLink';
 import styles from './page.module.css';
 
-// The homepage's top bar. Under 820px the links fold into the Menu button.
+// The homepage's top bar. Up to 940px the links fold into the Menu button.
 export default function HomeHeader() {
   const [open, setOpen] = useState(false);
   const menu = useRef<HTMLButtonElement>(null);
   const links = useRef<HTMLElement>(null);
 
   // Any click closes the menu, on a link or anywhere else, and so does Escape.
+  // Tabbing out of the header closes it too (onBlur below).
   useEffect(() => {
     if (!open) return;
     links.current?.querySelector('a')?.focus();
@@ -32,7 +33,7 @@ export default function HomeHeader() {
   }, [open]);
 
   return (
-    <header id="top">
+    <header id="top" onBlur={e => { if (e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) setOpen(false); }}>
       <div className={`${styles.wrap} ${styles.row} ${styles.between}`}>
         <a href="#top" className={styles.brand}><Image src="/branding/shorthand/sh-teachers-icon.png" width={44} height={44} alt="" priority />ShortHand</a>
         <nav ref={links} id="links" aria-label="Main" className={open ? styles.open : undefined}>

@@ -61,7 +61,7 @@ test('every link inside the page has a target', async ({ page }) => {
   const missing = await page.evaluate(() => [...document.querySelectorAll<HTMLAnchorElement>('a[href^="#"]')].map((a) => a.hash).filter((h) => !document.querySelector(h)));
   expect(missing).toEqual([]);
   // Linked from other pages, the blog and next.config.ts redirects.
-  for (const id of ['features', 'walkthrough', 'pricing', 'faq', 'recognition']) await expect(page.locator(`#${id}`)).toHaveCount(1);
+  for (const id of ['features', 'note-home', 'walkthrough', 'pricing', 'faq', 'recognition']) await expect(page.locator(`#${id}`)).toHaveCount(1);
 });
 
 test('"Try the free demo" goes to the first student in the grid', async ({ page }) => {
@@ -76,6 +76,34 @@ test('"Try the free demo" goes to the first student in the grid', async ({ page 
   await page.getByRole('link', { name: 'Try the free demo' }).last().click();
   await expect(page.getByRole('button', { name: 'Log a note for Biscuit' })).toBeInViewport();
   expect(cta.at(-1)).toMatchObject({ cta_destination: 'closing_quick_grid' });
+});
+
+test('with a student open, "Try the free demo" goes to the open sheet', async ({ page }) => {
+  await page.setViewportSize({ width: 844, height: 320 });
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Log a note for Comet', exact: true }).click();
+  await page.getByRole('link', { name: 'Try the free demo' }).last().click();
+  const sheet = page.getByRole('dialog');
+  await expect(sheet).toBeFocused();
+  await expect(sheet.getByRole('heading', { name: 'Comet' })).toBeInViewport();
+});
+
+for (const width of [821, 940, 941, 1024]) {
+  test(`top bar controls never overlap or leave the page at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto('/');
+    // scrollWidth: a squeezed name spills out of its own box.
+    const boxes = await page.locator('header > div > *').evaluateAll((els) => els.map((el) => ({ el, r: el.getBoundingClientRect() })).filter(({ r }) => r.width).map(({ el, r }) => [r.left, Math.max(r.right, r.left + el.scrollWidth)]));
+    for (let i = 1; i < boxes.length; i++) expect(boxes[i][0]).toBeGreaterThanOrEqual(boxes[i - 1][1]);
+    expect(boxes.at(-1)![1]).toBeLessThanOrEqual(width);
+  });
+}
+
+test('the behavior apps post still leads to the editable family message', async ({ page }) => {
+  await page.goto('/blog/best-behavior-tracking-apps-for-teachers-2026');
+  await page.getByRole('link', { name: 'Try the guided example on the homepage' }).click();
+  await expect(page).toHaveURL(/\/#note-home$/);
+  await expect(page.locator('#note-home')).toBeInViewport();
 });
 
 test('store, sign-in and press links open the real addresses', async ({ page }) => {
@@ -119,6 +147,19 @@ test('phone menu: Blog is in it, Escape closes it, a link closes it', async ({ p
   await menu.click();
   await nav.getByRole('link', { name: 'Blog' }).click();
   await expect(page).toHaveURL(/\/blog$/);
+});
+
+test('phone menu closes when Tab leaves the top bar', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 740 });
+  await page.goto('/');
+  const nav = page.getByRole('navigation', { name: 'Main' });
+  await page.getByRole('button', { name: 'Menu' }).press('Enter');
+  await expect(nav.getByRole('link', { name: 'How it works' })).toBeFocused();
+  for (let i = 0; i < 7; i++) await page.keyboard.press('Tab');
+  await expect(page.getByRole('button', { name: 'Menu' })).toBeFocused();
+  await expect(nav).toBeVisible();
+  await page.keyboard.press('Tab');
+  await expect(nav).toBeHidden();
 });
 
 test('the pencil plays once, settles, and replays on click', async ({ page }) => {
