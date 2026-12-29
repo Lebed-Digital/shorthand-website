@@ -2,6 +2,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
 import AnimatedLogo from '../../components/AnimatedLogo';
+import AppLink from '../../components/AppLink';
 import { useState } from 'react';
 import { motion, AnimatePresence, useReducedMotion } from 'framer-motion';
 import Footer from '../../components/Footer';
@@ -53,7 +54,7 @@ export default function InstallPage() {
           <div className="nav-left">
             <AnimatedLogo />
           </div>
-          <a href="https://app.getshorthandapp.com?demo=true" className="btn-primary">Open App →</a>
+          <AppLink href="https://app.getshorthandapp.com" className="btn-primary">Open App →</AppLink>
         </div>
       </nav>
 
@@ -137,7 +138,7 @@ export default function InstallPage() {
       <div className="detail-cta-section">
         <h2 className="detail-cta-heading">Ready to open the app?</h2>
         <p className="detail-cta-sub">Free plan with no time limit. Use it in your browser or the app.</p>
-        <a href="https://app.getshorthandapp.com?demo=true" className="btn-primary">Open ShortHand →</a>
+        <AppLink href="https://app.getshorthandapp.com" className="btn-primary">Open ShortHand →</AppLink>
       </div>
 
       <Footer />
