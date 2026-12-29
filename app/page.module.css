@@ -59,8 +59,8 @@ header .btn{min-height:46px;font-size:16px;border-radius:12px;padding:9px 18px;g
 /* The badges set the first column's width and the button fills it. Its 3px shadow is part of what you see, so it stays inside too. */
 .try{display:grid;grid-template-columns:minmax(0,max-content) minmax(0,1fr);gap:20px 18px;align-items:center}
 .try .btn{margin-right:3px}
-.try .fine{text-wrap:balance}
-.fine{font-size:15px;color:#495466;font-weight:500}
+.fine{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;font-size:15px;color:#495466;font-weight:500}
+.fine a{color:var(--blue);min-height:24px;display:flex;align-items:center}
 .watch{width:fit-content;font-size:15px;margin:10px 0 -10px}
 .recognition{margin-top:22px;font-size:16px;line-height:1.45;color:var(--body)}
 .recognition li+li{margin-top:2px}
@@ -231,6 +231,7 @@ footer .brand{font-size:25px;gap:9px}
 
 @media(max-width:1120px){
  .hero{grid-template-columns:minmax(0,1fr) 420px;gap:0 4%}
+ .try .fine{grid-column:1/-1}
  .demo{padding-inline:16px}
  .sheet{padding-inline:26px}
  .panes{grid-template-columns:44% 52%}
@@ -337,7 +338,7 @@ footer .brand{font-size:25px;gap:9px}
  :where(.page) footer{margin-top:34px}
 }
 @media(max-width:440px){
- .try{grid-template-columns:minmax(0,max-content);row-gap:12px}
+ .try{gap:12px 0}
 }
 @media(max-width:360px){
  header>.wrap{gap:6px}

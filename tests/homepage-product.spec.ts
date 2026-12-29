@@ -112,6 +112,7 @@ test('store, sign-in and press links open the real addresses', async ({ page }) 
   const cta = await sandbox(page);
   for (const [name, url, label] of [
     ['Sign in', 'https://app.getshorthandapp.com/?lp=%2F', 'nav_sign_in'],
+    ['Start my free classroom', 'https://app.getshorthandapp.com/?signup=1&lp=%2F', 'hero_start_free_classroom'],
     ['Download on the App Store', 'https://apps.apple.com/us/app/shorthand-for-teachers/id6811725040', 'app_store_badge'],
     ['Get it on Google Play', 'https://play.google.com/store/apps/details?id=com.lebeddigital.shorthand', 'google_play_badge'],
   ]) {
