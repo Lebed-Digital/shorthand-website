@@ -12,7 +12,7 @@ Three app entry links, each opening a different first screen:
 
 - `?demo=true`: live demo with sample students, no account (blog, the homepage's practice Quick Grid, most content pages)
 - `?signup=1`: Create Account tab (body "Get Started Free" / "Create a free account" buttons)
-- bare URL: Sign In tab (nav "Get ShortHand" on feature pages and `/classdojo-alternative`)
+- bare URL: Sign In tab (nav "Get ShortHand" on feature pages and `/classdojo-alternative`, both buttons on `/install` since PR #235, `79da7d7`, 2026-12-28)
 
 The demo is free play with seeded data (the guided tour was removed in 2026-10).
 
