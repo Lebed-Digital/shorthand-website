@@ -84,7 +84,10 @@ export default function Home() {
             <p>ShortHand helps teachers log classroom observations in a few taps and turn them into personal notes home and progress reports.</p>
             <div className={styles.try}>
               <DemoLink label="hero_quick_grid">Try the free demo</DemoLink>
-              <span className={styles.fine}>No&nbsp;signup needed.</span>
+              <div className={styles.fine}>
+                <span>No&nbsp;signup needed.</span>
+                <TrackedLink href="https://app.getshorthandapp.com/?signup=1" label="hero_start_free_classroom">Start my free classroom</TrackedLink>
+              </div>
               <div className={styles.badges}>
                 <TrackedLink href={APP_STORE_URL} label="app_store_badge"><Image src="/badges/app-store-badge.svg" alt="Download on the App Store" width={126} height={42} unoptimized /></TrackedLink>
                 <TrackedLink href={PLAY_STORE_URL} label="google_play_badge" className={styles.play}><Image src="/badges/google-play-badge.png" alt="Get it on Google Play" width={162} height={63} /></TrackedLink>
@@ -203,7 +206,7 @@ export default function Home() {
       <div className={styles.end}>
         <div className={styles.narrow}>
           <section className={`${styles.row} ${styles.between}`} aria-labelledby="end-title">
-            <h2 id="end-title">Catch the little things you’d forget by Friday.</h2>
+            <h2 id="end-title">Notice it today. Remember it Friday.</h2>
             <DemoLink label="closing_quick_grid">Try the free demo</DemoLink>
           </section>
           <footer>
