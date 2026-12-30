@@ -9,7 +9,7 @@ import Footer from '../../../components/Footer';
 import { ExampleText, FeatureDemoCta, FeatureExample, FeatureFaq } from '../../../components/FeatureExtras';
 
 export const metadata: Metadata = {
-  title: 'Parent Communication Log | ShortHand',
+  title: 'Free Parent Contact Log App for Teachers | ShortHand',
   description: 'Log every parent call, email, and meeting in seconds. Your full communication history is always ready, so if admin asks, you\'re covered.',
   alternates: { canonical: 'https://getshorthandapp.com/features/parent-communication-log' },
   openGraph: {
@@ -40,9 +40,9 @@ export default function ParentCommunicationLogPage() {
         <h1 className="detail-title">Parent Communication <em>Log</em></h1>
         <FeatureDemoCta slug="parent-communication-log" />
         <p className="detail-desc">
-          Keep every phone call, email, and meeting organized by student, with the date,
-          contact type, and a short summary all in one place. No more searching through
-          sent emails or trying to remember when you last reached out.
+          ShortHand is a free parent contact log app for teachers. Document phone calls, emails,
+          texts and meetings, set follow-up reminders, and keep every conversation organized by
+          student.
         </p>
         <p className="detail-desc">
           When you need to review a family&apos;s communication history, everything is easy
